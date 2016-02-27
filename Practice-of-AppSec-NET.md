@@ -1,0 +1,13 @@
+# Михаил Щербаков «Практика Application Security .NET»
+
+В докладе будет рассмотрена практическая составляющая предметной области Application Security для .NET-разработчиков. Будут рассмотрены многочисленные примеры уязвимого кода, демонстрирующие недостатки, позволяющие атакующему нарушить защищенность системы с помощью различных типов атак: XSS, XXE, CSRF, Session Fixation, атак на уязвимости бизнес-логики и т.п. Посмотрим на ограниченность встроенных в .NET механизмов валидации запросов и данных.
+
+---
+
+Доклад был представлен [[Михаилом Щербаковым|Mikhail Shcherbakov]] в рамках [[Встречи №2|Meetup-2]].
+
+## Слайды
+[![Слайды](http://cdn.slidesharecdn.com/ss_thumbnails/practiceofappsecdotnet-150627143226-lva1-app6891-thumbnail-4.jpg)](http://www.slideshare.net/yu5k3/practice-of-appsec-net)
+
+## Видео
+[![Видео](http://i.ytimg.com/vi/EzLRTVV0qp8/sddefault.jpg)](https://www.youtube.com/watch?v=EzLRTVV0qp8)
