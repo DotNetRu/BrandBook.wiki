@@ -1,0 +1,13 @@
+# Дмитрий Нестерук «Обзор C# 6»
+
+В этом докладе мы посмотрим на некоторые фичи C#6
+
+---
+
+Доклад был представлен [[Дмитрием Нестеруком|Dmitri Nesteruk]] в рамках [[Встречи №4|Meetup-4]].
+
+## Слайды
+[![Слайды](http://cdn.slidesharecdn.com/ss_thumbnails/whatsnewincsharp6-150827171329-lva1-app6892-thumbnail-4.jpg)](http://www.slideshare.net/yu5k3/whats-new-in-c-6-52144075)
+
+## Видео
+[![Видео](http://i.ytimg.com/vi/cseN8coWvfo/sddefault.jpg)](https://www.youtube.com/watch?v=cseN8coWvfo)
