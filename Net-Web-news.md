@@ -6,5 +6,7 @@
 
 Доклад был представлен [[Антоном Шабановым|Anton Shabanov]] в рамках [[Встречи №1|Meetup-1]].
 
+:movie_camera: Видео нет
+
 ## Слайды
 [![Слайды](http://cdn.slidesharecdn.com/ss_thumbnails/asp-150609075825-lva1-app6891-thumbnail-4.jpg)](http://www.slideshare.net/yu5k3/aspnet5)
