@@ -6,5 +6,7 @@
 
 Доклад был представлен [[Никитой Козловым|Nikita Kozlov]] в рамках [[Встречи №1|Meetup-1]].
 
+:movie_camera: Видео нет
+
 ## Слайды
 [![Слайды](http://cdn.slidesharecdn.com/ss_thumbnails/dsl-150609065959-lva1-app6892-thumbnail-4.jpg)](http://www.slideshare.net/yu5k3/dsl-49157368)
