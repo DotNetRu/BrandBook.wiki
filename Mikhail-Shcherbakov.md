@@ -4,9 +4,9 @@
 
 Организатор встреч SPB .NET Community. Ранее занимался разработкой анализатора кода в Positive Technologies, работал team lead'ом в Acronis, Luxoft и Cezurity. Профессиональные интересы: статический и динамический анализ кода, информационная безопасность, автоматизация отладки кода, исследование внутреннего устройства .NET CLR.
 
-## Контакты:
+## Контакты
 Twitter: https://twitter.com/yu5k3
 
-## Доклады:
+## Доклады
 - [[Практика Application Security .NET|Practice of AppSec NET]] (25 июня 2015)
 - [[Sandboxing in .NET CLR|Sandboxing in Net CLR]] (28 ноября 2015)
