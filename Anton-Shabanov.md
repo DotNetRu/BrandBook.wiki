@@ -1,0 +1,10 @@
+# Антон Шабанов
+
+Работает в компании [WaveAccess](http://www.waveaccess.ru/)
+
+## Контакты
+- Twitter: https://twitter.com/ShabanovAnton
+
+## Доклады
+- [[Обзор технологических новинок в .Net с точки зрения Web-программиста|Net-Web-news]] (6 июня 2015)
+- [[Использование Apache Cordova в реальном проекте|Using Apache Cordova]] (28 ноября 2015)
