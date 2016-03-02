@@ -1,5 +1,7 @@
 # Антон Шабанов
 
+![Photo](./Anton-Shabanov/Anton-Shabanov-small.jpg)
+
 Работает в компании [WaveAccess](http://www.waveaccess.ru/)
 
 ## Контакты
