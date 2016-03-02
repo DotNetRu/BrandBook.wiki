@@ -1,5 +1,7 @@
 # Всеволод Иванов
 
+![Photo](./Vsevolod-Ivanov/Vsevolod-Ivanov-small.jpg)
+
 Работает в компании [Touch Instinct](http://touchin.ru/)
 
 Технический директор компании Touch Instinct.
