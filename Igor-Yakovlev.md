@@ -1,5 +1,7 @@
 # Игорь Яковлев
 
+![Photo](./Igor-Yakovlev/Igor-Yakovlev-small.jpg)
+
 Работает в компании [Positive Technologies](http://www.ptsecurity.ru/)
 
 Игорь работает в компании Positive Technologies в команде .NET ядра PT Application Inspector, анализатора исходного кода веб-приложений для поиска уязвимостей. Является аспирантом Математико-Механического факультета СПбГУ.
