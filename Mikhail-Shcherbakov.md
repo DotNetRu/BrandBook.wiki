@@ -1,5 +1,7 @@
 # Михаил Щербаков
 
+![Photo](./Mikhail-Shcherbakov/Mikhail-Shcherbakov-small.jpg)
+
 Работает в компании [IntelliEgg](http://intelliegg.com/)
 
 Организатор встреч SPB .NET Community. Ранее занимался разработкой анализатора кода в Positive Technologies, работал team lead'ом в Acronis, Luxoft и Cezurity. Профессиональные интересы: статический и динамический анализ кода, информационная безопасность, автоматизация отладки кода, исследование внутреннего устройства .NET CLR.
