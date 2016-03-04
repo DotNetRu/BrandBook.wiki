@@ -9,3 +9,8 @@
 [Санкт-Петербург, пр. Медиков д.3, КДЦ «Club House»](https://maps.yandex.ru/-/CVHJv4NC)
 
 [подробный маршрут :point_right:](http://piter-united.ru/itgm/map.html)
+
+## Встречи
+
+- [[Встреча №1 (6 июня 2015)|Meetup-1]]
+- [[Встреча №7 (28 ноября 2015)|Meetup-7]]
