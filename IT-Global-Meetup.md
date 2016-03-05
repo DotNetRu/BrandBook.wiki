@@ -1,6 +1,6 @@
 # IT Global Meetup
 
-[![Logo](./Piter-United/Piter-United-small.jpg)](./Piter-United/Piter-United.jpg) [![Logo](./Piter-United/IT-Global-Meetup-small.png)](./Piter-United/IT-Global-Meetup.png)
+[![Logo](./Friends/Piter-United-small.jpg)](./Friends/Piter-United.jpg) [![Logo2](./Friends/IT-Global-Meetup-small.png)](./Friends/IT-Global-Meetup.png)
 
 [IT Global Meetup](http://piter-united.ru/itgm/itgm.html) — это ежеквартальное мероприятие, проводимое в рамках инициативы [Piter United](http://piter-united.ru/).
 
