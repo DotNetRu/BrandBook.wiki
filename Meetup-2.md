@@ -8,7 +8,8 @@
 - [[Михаил Щербаков|Mikhail Shcherbakov]] [[«Практика Application Security .NET»|Practice of AppSec NET]]
 
 ## Публикации
-[Исключительно простые задачи по AppSec .NET](https://habrahabr.ru/post/260875/)
+
+- [[Михаил Щербаков|Mikhail Shcherbakov]] [«Исключительно простые задачи по AppSec .NET»](https://habrahabr.ru/post/260875/)
 
 ## Место
 
