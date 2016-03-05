@@ -4,7 +4,7 @@
 
 ---
 
-Доклад был представлен [[Владимиром Кочетковым|Vladimir Kochetkov]] в рамках [[Встречи №2|Meetup-2]].
+Доклад был представлен [[Владимиром Кочетковым|Vladimir Kochetkov]] в рамках [[Встречи №2|Meetup 2]].
 
 ## Слайды
 [![Слайды](http://cdn.slidesharecdn.com/ss_thumbnails/anexceptionallysimpletheoryofappsec-150627142202-lva1-app6892-thumbnail-4.jpg)](http://www.slideshare.net/yu5k3/an-exceptionally-simple-theory-of-appsec-net)

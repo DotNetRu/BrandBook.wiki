@@ -4,7 +4,7 @@
 
 ---
 
-Доклад был представлен [[Сергеем Балтийским|Sergey Baltiyskiy]] в рамках [[Встречи №7|Meetup-7]].
+Доклад был представлен [[Сергеем Балтийским|Sergey Baltiyskiy]] в рамках [[Встречи №7|Meetup 7]].
 
 ## Слайды
 [![Слайды](http://cdn.slidesharecdn.com/ss_thumbnails/nativeandcomvol2-151220144154-thumbnail-4.jpg)](http://www.slideshare.net/yu5k3/c-c-2-56315220)

@@ -4,7 +4,7 @@ Roslyn открывает возможности для появления мн�
 
 ---
 
-Доклад был представлен [[Анатолием Кулаковым|Anatoly Kulakov]] в рамках [[Встречи №4|Meetup-4]].
+Доклад был представлен [[Анатолием Кулаковым|Anatoly Kulakov]] в рамках [[Встречи №4|Meetup 4]].
 
 ## Слайды
 [![Слайды](http://cdn.slidesharecdn.com/ss_thumbnails/code-analysis-150827171723-lva1-app6891-thumbnail-4.jpg)](http://www.slideshare.net/yu5k3/roslyn-code-analysis)

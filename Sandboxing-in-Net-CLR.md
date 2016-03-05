@@ -6,7 +6,7 @@
 
 ---
 
-Доклад был представлен [[Михаилом Щербаковым|Mikhail Shcherbakov]] в рамках [[Встречи №7|Meetup-7]].
+Доклад был представлен [[Михаилом Щербаковым|Mikhail Shcherbakov]] в рамках [[Встречи №7|Meetup 7]].
 
 ## Слайды
 [![Слайды](http://cdn.slidesharecdn.com/ss_thumbnails/sandboxingdotnetclr-151220144621-thumbnail-4.jpg)](http://www.slideshare.net/yu5k3/sandboxing-in-net-clr-56315313)

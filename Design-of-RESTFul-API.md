@@ -4,7 +4,7 @@
 
 ---
 
-Доклад был представлен [[Вячеславом Михайловым|Vyacheslav Mikhaylov]] в рамках [[Встречи №8|Meetup-8]].
+Доклад был представлен [[Вячеславом Михайловым|Vyacheslav Mikhaylov]] в рамках [[Встречи №8|Meetup 8]].
 
 ## Слайды
 [![Слайды](http://cdn.slidesharecdn.com/ss_thumbnails/dotnext-restfulapi-rus-last-151229200114-thumbnail-4.jpg)](http://www.slideshare.net/yu5k3/restful-api-best-practices-versioning-design-documentation)

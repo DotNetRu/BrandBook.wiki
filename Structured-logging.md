@@ -4,7 +4,7 @@
 
 ---
 
-Доклад был представлен [[Анатолием Кулаковым|Anatoly Kulakov]] в рамках [[Встречи №8|Meetup-8]].
+Доклад был представлен [[Анатолием Кулаковым|Anatoly Kulakov]] в рамках [[Встречи №8|Meetup 8]].
 
 ## Демо
 :octocat: https://github.com/AnatolyKulakov/Samples/tree/spbdotnet/StructuredLogging/Demo

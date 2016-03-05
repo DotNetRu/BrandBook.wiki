@@ -4,7 +4,7 @@
 
 ---
 
-Доклад был представлен [[Андреем Акиньшиным|Andrey Akinshin]] в рамках [[Встречи №6|Meetup-6]].
+Доклад был представлен [[Андреем Акиньшиным|Andrey Akinshin]] в рамках [[Встречи №6|Meetup 6]].
 
 ## Слайды
 [![Слайды](http://cdn.slidesharecdn.com/ss_thumbnails/presentation-151123152200-lva1-app6892-thumbnail-4.jpg)](http://www.slideshare.net/yu5k3/net-55421533)

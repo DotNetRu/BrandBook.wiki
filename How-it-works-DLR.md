@@ -4,7 +4,7 @@
 
 ---
 
-Доклад был представлен [[Игорем Яковлевым|Igor Yakovlev]] в рамках [[Встречи №5|Meetup-5]].
+Доклад был представлен [[Игорем Яковлевым|Igor Yakovlev]] в рамках [[Встречи №5|Meetup 5]].
 
 ## Слайды
 [![Слайды](http://cdn.slidesharecdn.com/ss_thumbnails/dlr-151016084325-lva1-app6891-thumbnail-4.jpg)](http://www.slideshare.net/yu5k3/dlr-54012646)

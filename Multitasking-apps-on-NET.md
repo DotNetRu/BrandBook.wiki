@@ -4,7 +4,7 @@
 
 ---
 
-Доклад был представлен [[Дмитрием Ивановым|Dmitry Ivanov]] в рамках [[Встречи №3|Meetup-3]].
+Доклад был представлен [[Дмитрием Ивановым|Dmitry Ivanov]] в рамках [[Встречи №3|Meetup 3]].
 
 ## Демо
 :octocat: https://github.com/yuske/ParallelDemo

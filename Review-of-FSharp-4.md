@@ -4,7 +4,7 @@
 
 ---
 
-Доклад был представлен [[Дмитрием Власовым|Dmitry Vlasov]] в рамках [[Встречи №4|Meetup-4]].
+Доклад был представлен [[Дмитрием Власовым|Dmitry Vlasov]] в рамках [[Встречи №4|Meetup 4]].
 
 ## Слайды
 [![Слайды](http://i.ytimg.com/vi/iOItE4hR6jg/sddefault.jpg)](http://dmitriyvlasov.github.io/Presentations/review-fsharp-4.html)

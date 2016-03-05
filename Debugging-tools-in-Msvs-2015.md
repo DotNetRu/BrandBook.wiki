@@ -4,7 +4,7 @@
 
 ---
 
-Доклад был представлен [[Михаилом Щербаковым|Mikhail Shcherbakov]] в рамках [[Встречи №4|Meetup-4]].
+Доклад был представлен [[Михаилом Щербаковым|Mikhail Shcherbakov]] в рамках [[Встречи №4|Meetup 4]].
 
 ## Слайды
 [![Слайды](http://cdn.slidesharecdn.com/ss_thumbnails/vs2015diagnosticdebuggingtools-150827172214-lva1-app6891-thumbnail-4.jpg)](http://www.slideshare.net/yu5k3/visual-studio-2015-diagnostic-and-debugging-tools)

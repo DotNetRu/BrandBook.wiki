@@ -4,7 +4,7 @@
 
 ---
 
-Доклад был представлен [[Михаилом Щербаковым|Mikhail Shcherbakov]] в рамках [[Встречи №2|Meetup-2]].
+Доклад был представлен [[Михаилом Щербаковым|Mikhail Shcherbakov]] в рамках [[Встречи №2|Meetup 2]].
 
 ## Слайды
 [![Слайды](http://cdn.slidesharecdn.com/ss_thumbnails/practiceofappsecdotnet-150627143226-lva1-app6891-thumbnail-4.jpg)](http://www.slideshare.net/yu5k3/practice-of-appsec-net)

@@ -4,7 +4,7 @@
 
 ---
 
-Доклад был представлен [[Дмитрием Нестеруком|Dmitri Nesteruk]] в рамках [[Встречи №4|Meetup-4]].
+Доклад был представлен [[Дмитрием Нестеруком|Dmitri Nesteruk]] в рамках [[Встречи №4|Meetup 4]].
 
 ## Слайды
 [![Слайды](http://cdn.slidesharecdn.com/ss_thumbnails/whatsnewincsharp6-150827171329-lva1-app6892-thumbnail-4.jpg)](http://www.slideshare.net/yu5k3/whats-new-in-c-6-52144075)

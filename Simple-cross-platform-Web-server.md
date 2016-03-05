@@ -7,7 +7,7 @@
 
 ---
 
-Доклад был представлен [[Александром Ивановым|Alexander Ivanov]] и [[Романом Правуком|Roman Pavuk]] в рамках [[Встречи №7|Meetup-7]].
+Доклад был представлен [[Александром Ивановым|Alexander Ivanov]] и [[Романом Правуком|Roman Pavuk]] в рамках [[Встречи №7|Meetup 7]].
 
 ## Слайды
 [![Слайды](http://cdn.slidesharecdn.com/ss_thumbnails/epam-aspnet-netcoreowin-151220150356-thumbnail-4.jpg)](http://www.slideshare.net/yu5k3/web-net-56315595)
