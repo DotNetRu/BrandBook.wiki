@@ -1,6 +1,6 @@
 # Luxoft
 
-[![Logo](./Luxoft/Luxoft-small.png)](./Luxoft/Luxoft.png)
+[![Logo](./Friends/Luxoft-small.png)](./Friends/Luxoft.png)
 
 [Luxoft](https://www.luxoft.ru/) — международная компания, занимающаяся разработкой программного обеспечения и экспортом ИТ-услуг, в которой работает более 10 000 человек.
 
