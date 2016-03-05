@@ -18,7 +18,7 @@
 
 ## Публикации
 
-[Видео докладов от SPB .NET Community](https://habrahabr.ru/post/270737/)
+- [[Михаил Щербаков|Mikhail Shcherbakov]] [«Видео докладов от SPB .NET Community»](https://habrahabr.ru/post/270737/)
 
 ## Друзья
 
