@@ -1,5 +1,7 @@
 # IT Global Meetup
 
+[![Logo](./Piter-United/Piter-United-small.jpg)](./Piter-United/Piter-United.jpg) [![Logo](./Piter-United/IT-Global-Meetup-small.png)](./Piter-United/IT-Global-Meetup.png)
+
 [IT Global Meetup](http://piter-united.ru/itgm/itgm.html) — это ежеквартальное мероприятие, проводимое в рамках инициативы [Piter United](http://piter-united.ru/).
 
 Основной целью Piter United является создание благоприятной экосистемы для развития IT-сообществ в Санкт-Петербурге, которая позволяет IT-специалистам вне зависимости от их специализации и места работы регулярно встречаться, обмениваться профессиональным опытом, знаниями и мнениями.
