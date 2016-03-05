@@ -7,6 +7,10 @@
 - [[Сергей Шкредов|Sergey Shkredov]] [[«Project Rider»|Project Rider]]
 - [[Сергей Балтийский|Sergey Baltiyskiy]] [[«Когда в C# не хватает C++» (часть 3 из 3)|Lack of CPlusPlus in CSharp 3]]
 
+## Публикации
+
+- [[Михаил Щербаков|Mikhail Shcherbakov]] [«Митап SPB .NET Community #9»](https://habrahabr.ru/company/jugru/blog/276621/)
+
 ## Место
 
 Встреча прошла в гостях у компании [[JetBrains]]
