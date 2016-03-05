@@ -1,6 +1,6 @@
 # Михаил Щербаков
 
-![Photo](./Mikhail-Shcherbakov/Mikhail-Shcherbakov-small.jpg)
+![Photo](./Mikhail-Shcherbakov/Mikhail-Shcherbakov-small.jpg) ![Photo](./Mikhail-Shcherbakov/Mikhail-Shcherbakov-2-small.jpg)
 
 Работает в компании [IntelliEgg](http://intelliegg.com/)
 
