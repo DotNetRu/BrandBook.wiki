@@ -18,6 +18,7 @@
 
 ## Публикации
 
+- [[Анатолий Кулаков|Anatoly Kulakov]] [«Итоги первых встреч группы»](http://spbdotnet.blogspot.ru/2015/07/first-report.html)
 - [[Михаил Щербаков|Mikhail Shcherbakov]] [«Видео докладов от SPB .NET Community»](https://habrahabr.ru/post/270737/)
 
 ## Друзья
