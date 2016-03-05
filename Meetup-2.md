@@ -7,6 +7,9 @@
 - [[Владимир Кочетков|Vladimir Kochetkov]] [[«Теория Application Security .NET»|Theory of AppSec Net]]
 - [[Михаил Щербаков|Mikhail Shcherbakov]] [[«Практика Application Security .NET»|Practice of AppSec NET]]
 
+## Публикации
+[Исключительно простые задачи по AppSec .NET](https://habrahabr.ru/post/260875/)
+
 ## Место
 
 Встреча прошла в гостях у компании [[DataArt]]
