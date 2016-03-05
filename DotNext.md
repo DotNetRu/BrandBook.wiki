@@ -1,6 +1,8 @@
 # DotNext
 
-[![Logo](./Friends/JetBrains-small.png)](./Friends/JetBrains.png)
+[![Logo](./Friends/DotNext-small.png)](./Friends/DotNext.png)
+
+http://dotnext.ru
 
 - крупнейшая .NET-конференция в России;
 - только технические доклады, только хардкор!
