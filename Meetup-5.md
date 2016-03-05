@@ -10,3 +10,7 @@
 ## Место
 
 Встреча прошла в гостях у компании [[JetBrains]]
+
+## Фото
+
+[![Photo-1](./Meetup-5/Meetup-5-1-small.jpg)](./Meetup-5/Meetup-5-1.jpg)
