@@ -1,6 +1,6 @@
 # JetBrains
 
-[![Logo](./JetBrains/JetBrains-small.png)](./JetBrains/JetBrains.png)
+[![Logo](./Friends/JetBrains-small.png)](./Friends/JetBrains.png)
 
 [JetBrains](http://jetbrains.ru/) производит профессиональные инструменты разработки программного обеспечения, которые поддерживают самые передовые технологии, фреймворки и языки программирования. Команды JetBrains работают в Санкт-Петербурге, Москве, Праге, Мюнхене и Бостоне. Компания насчитывает примерно 500 человек.
 
