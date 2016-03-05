@@ -19,4 +19,4 @@
 
 ## Друзья
 
-[![JetBrains](./Friends/JetBrains-small.png)](./JetBrains)
+[![JetBrains](./wiki/Friends/JetBrains-small.png)](./JetBrains)
