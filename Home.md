@@ -34,4 +34,4 @@ SpbDotNet тесно сотрудничает с командой [[DotNext]]. �
 
 ## Друзья
 
-[![JetBrains](./wiki/Friends/JetBrains-small.png)](./JetBrains) [![Piter United](./wiki/Friends/Piter-United-small.jpg)](./IT-Global-Meetup) [![IT Global Meetup](./wiki/Friends/IT-Global-Meetup-small.png)](./IT-Global-Meetup) [![DataArt](./wiki/Friends/DataArt-small.jpg)](./DataArt) [![Luxoft](./wiki/Friends/Luxoft-small.png)](./Luxoft) [![EMC](./wiki/Friends/EMC-small.jpg)](./EMC)
+[![DotNext](./wiki/Friends/DotNext-small.png)](./DotNext) [![JetBrains](./wiki/Friends/JetBrains-small.png)](./JetBrains) [![Piter United](./wiki/Friends/Piter-United-small.jpg)](./IT-Global-Meetup) [![IT Global Meetup](./wiki/Friends/IT-Global-Meetup-small.png)](./IT-Global-Meetup) [![DataArt](./wiki/Friends/DataArt-small.jpg)](./DataArt) [![Luxoft](./wiki/Friends/Luxoft-small.png)](./Luxoft) [![EMC](./wiki/Friends/EMC-small.jpg)](./EMC)
