@@ -10,3 +10,7 @@
 ## Место
 
 Встреча прошла в гостях у компании [[DataArt]]
+
+## Фото
+
+[![Photo-1](./Meetup-8/Meetup-8-1-small.jpg)](./Meetup-8/Meetup-8-1.jpg) [![Photo-1](./Meetup-8/Meetup-8-2-small.jpg)](./Meetup-8/Meetup-8-2.jpg) [![Photo-1](./Meetup-8/Meetup-8-3-small.jpg)](./Meetup-8/Meetup-8-3.jpg) [![Photo-1](./Meetup-8/Meetup-8-4-small.jpg)](./Meetup-8/Meetup-8-4.jpg)
