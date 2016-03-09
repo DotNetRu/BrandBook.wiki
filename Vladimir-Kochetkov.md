@@ -1,6 +1,6 @@
 # Владимир Кочетков
 
-![Photo](./Vladimir-Kochetkov/Vladimir-Kochetkov-small.jpg)
+[![Photo](./Vladimir-Kochetkov/Vladimir-Kochetkov-small.jpg)](./Vladimir-Kochetkov/Vladimir-Kochetkov.jpg)
 
 Работает в компании [Positive Technologies](http://www.ptsecurity.ru/)
 
