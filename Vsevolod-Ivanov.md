@@ -1,6 +1,6 @@
 # Всеволод Иванов
 
-[![Photo](./Vsevolod-Ivanov/Vsevolod-Ivanov-small.jpg)](./Vsevolod-Ivanov/Vsevolod-Ivanov-small.jpg)
+[![Photo](./Vsevolod-Ivanov/Vsevolod-Ivanov-small.jpg)](./Vsevolod-Ivanov/Vsevolod-Ivanov.jpg)
 
 Работает в компании [Touch Instinct](http://touchin.ru/)
 
