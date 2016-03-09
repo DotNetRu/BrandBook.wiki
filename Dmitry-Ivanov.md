@@ -1,6 +1,6 @@
 # Дмитрий Иванов
 
-![Photo](./Dmitry-Ivanov/Dmitry-Ivanov-small.jpg)
+[![Photo](./Dmitry-Ivanov/Dmitry-Ivanov-small.jpg)](./Dmitry-Ivanov/Dmitry-Ivanov.jpg)
 
 Работает в компании [JetBrains](https://www.jetbrains.com/)
 
