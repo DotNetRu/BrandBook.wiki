@@ -1,6 +1,6 @@
 # Андрей Акиньшин
 
-![Photo](./Andrey-Akinshin/Andrey-Akinshin-small.jpg)
+[![Photo](./Andrey-Akinshin/Andrey-Akinshin-small.jpg)](./Andrey-Akinshin/Andrey-Akinshin.jpg)
 
 Работает в компании [JetBrains](https://www.jetbrains.com/)
 
