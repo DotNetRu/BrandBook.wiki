@@ -1,6 +1,6 @@
 # Анатолий Кулаков
 
-![Photo](./Anatoly-Kulakov/Anatoly-Kulakov-small.jpg)
+[![Photo](./Anatoly-Kulakov/Anatoly-Kulakov-small.jpg)](./Anatoly-Kulakov/Anatoly-Kulakov.jpg)
 
 Работает в компании [Paladyne Systems](http://www.paladynesys.com/)
 
