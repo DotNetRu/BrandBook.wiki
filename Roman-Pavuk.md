@@ -1,6 +1,6 @@
 # Роман Правук
 
-![Photo](./Roman-Pavuk/Roman-Pavuk-small.jpg)
+[![Photo](./Roman-Pavuk/Roman-Pavuk-small.jpg)](./Roman-Pavuk/Roman-Pavuk.jpg)
 
 Работает в компании [EPAM](http://www.epam-group.ru/)
 
