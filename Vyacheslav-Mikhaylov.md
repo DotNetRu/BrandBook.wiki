@@ -1,6 +1,6 @@
 # Вячеслав Михайлов
 
-![Photo](./Vyacheslav-Mikhaylov/Vyacheslav-Mikhaylov-small.jpg)
+[![Photo](./Vyacheslav-Mikhaylov/Vyacheslav-Mikhaylov-small.jpg)](./Vyacheslav-Mikhaylov/Vyacheslav-Mikhaylov.jpg)
 
 Работает в компании [DataArt](http://dataart.ru/)
 
