@@ -1,6 +1,6 @@
 # Александр Иванов
 
-![Photo](./Alexander-Ivanov/Alexander-Ivanov-small.jpg)
+[![Photo](./Alexander-Ivanov/Alexander-Ivanov-small.jpg)](./Alexander-Ivanov/Alexander-Ivanov.jpg)
 
 Работает в компании [EPAM](http://www.epam-group.ru/)
 
