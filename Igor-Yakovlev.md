@@ -1,6 +1,6 @@
 # Игорь Яковлев
 
-![Photo](./Igor-Yakovlev/Igor-Yakovlev-small.jpg)
+[![Photo](./Igor-Yakovlev/Igor-Yakovlev-small.jpg)](./Igor-Yakovlev/Igor-Yakovlev.jpg)
 
 Работает в компании [Positive Technologies](http://www.ptsecurity.ru/)
 
