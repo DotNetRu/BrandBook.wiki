@@ -1,6 +1,6 @@
 # Никита Козлов
 
-![Photo](./Nikita-Kozlov/Nikita-Kozlov-small.jpg)
+[![Photo](./Nikita-Kozlov/Nikita-Kozlov-small.jpg)](./Nikita-Kozlov/Nikita-Kozlov.jpg)
 
 Работает в компании [MySale Group](http://www.mysalegroup.com/)
 
