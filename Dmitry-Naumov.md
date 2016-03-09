@@ -1,6 +1,6 @@
 # Дмитрий Наумов
 
-![Photo](./Dmitry-Naumov/Dmitry-Naumov-small.jpg)
+[![Photo](./Dmitry-Naumov/Dmitry-Naumov-small.jpg)](./Dmitry-Naumov/Dmitry-Naumov.jpg)
 
 Работает в компании [Paladyne Systems](http://www.paladynesys.com/)
 
