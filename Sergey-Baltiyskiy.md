@@ -1,6 +1,6 @@
 # Сергей Балтийский
 
-![Photo](./Sergey-Baltiyskiy/Sergey-Baltiyskiy-small.jpg)
+[![Photo](./Sergey-Baltiyskiy/Sergey-Baltiyskiy-small.jpg)](./Sergey-Baltiyskiy/Sergey-Baltiyskiy.jpg)
 
 Работает в компании [JetBrains](https://www.jetbrains.com/)
 
