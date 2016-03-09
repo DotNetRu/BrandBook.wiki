@@ -1,6 +1,6 @@
 # Дмитрий Власов
 
-![Photo](./Dmitry-Vlasov/Dmitry-Vlasov-small.jpg)
+[![Photo](./Dmitry-Vlasov/Dmitry-Vlasov-small.jpg)](./Dmitry-Vlasov/Dmitry-Vlasov.jpg)
 
 Работает в компании [БТК групп](http://www.btcgroup.ru/)
 
