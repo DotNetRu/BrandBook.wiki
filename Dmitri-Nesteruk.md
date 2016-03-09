@@ -1,6 +1,6 @@
 # Дмитрий Нестерук
 
-![Photo](./Dmitri-Nesteruk/Dmitri-Nesteruk-small.jpg)
+[![Photo](./Dmitri-Nesteruk/Dmitri-Nesteruk-small.jpg)](./Dmitri-Nesteruk/Dmitri-Nesteruk.jpg)
 
 Работает в компании [JetBrains](https://www.jetbrains.com/)
 
