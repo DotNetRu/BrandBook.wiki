@@ -8,7 +8,7 @@ SpbDotNet - независимое сообщество .NET разработч�
 - https://twitter.com/spbdotnet
 - https://vk.com/spbdotnet
 - https://spbdotnet.timepad.ru
-- [Санкт-Петербург](https://maps.google.com/maps/place?q=%D0%B3%D0%BE%D1%80%D0%BE%D0%B4+%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3&ftid=0x4696378cc74a6f9d:0xfa47ca5a4725c9e4&hl=ru)
+- https://www.youtube.com/playlist?list=PLAFX7TSEV7SMFrUtYekj4UX8cLxLX0bDq
 
 ## Цели
 
@@ -33,7 +33,7 @@ SpbDotNet тесно сотрудничает с командой [[DotNext]]. �
 
 ### TODO: _раздобыть_
 
-- описание спикеров: Никита Козлов, Антон Шабанов, Роман Правук
+- описание спикеров: Никита Козлов, Антон Шабанов, Роман Правук, Всеволод Иванов
 
 ## Публикации
 
