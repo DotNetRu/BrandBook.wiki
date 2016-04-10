@@ -16,3 +16,4 @@
 
 ## Фото
 
+[![Photo-1](./Meetup-10/Meetup-10-1-small.jpg)](./Meetup-10/Meetup-10-1.jpg) [![Photo-1](./Meetup-10/Meetup-10-2-small.jpg)](./Meetup-10/Meetup-10-2.jpg) [![Photo-1](./Meetup-10/Meetup-10-3-small.jpg)](./Meetup-10/Meetup-10-3.jpg) [![Photo-1](./Meetup-10/Meetup-10-4-small.jpg)](./Meetup-10/Meetup-10-4.jpg) [![Photo-1](./Meetup-10/Meetup-10-5-small.jpg)](./Meetup-10/Meetup-10-5.jpg)
