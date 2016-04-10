@@ -12,3 +12,7 @@
 ## Место
 
 Встреча прошла в гостях у [[IT Global Meetup]]
+
+## Фото
+
+[![Photo-1](./Meetup-7/Meetup-7-1-small.jpg)](./Meetup-7/Meetup-7-1.jpg)
