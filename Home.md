@@ -21,6 +21,7 @@ SpbDotNet тесно сотрудничает с командой [[DotNext]]. �
 
 ## Встречи
 
+- [[Встреча №10 (2 апреля 2016)|Meetup 10]]: _[[Роман Неволин|Roman Nevolin]]_, _[[Владимир Кошелев|Vladimir Koshelev]]_, _[[Валерий Игнатьев|Valery Ignatyev]]_, _[[Владимир Кочетков|Vladimir Kochetkov]]_, _[[Александр Шведов|Alexander Shvedov]]_, _[[Артём Борзилов|Artem Borzilov]]_, _[[Игорь Лабутин|Igor Labutin]]_
 - [[Встреча №9 (9 февраля 2016)|Meetup 9]]: _[[Сергей Шкредов|Sergey Shkredov]]_, _[[Сергей Балтийский|Sergey Baltiyskiy]]_
 - [[Встреча №8 (22 декабря 2015)|Meetup 8]]: _[[Вячеслав Михайлов|Vyacheslav Mikhaylov]]_, _[[Анатолий Кулаков|Anatoly Kulakov]]_
 - [[Встреча №7 (28 ноября 2015)|Meetup 7]]: _[[Сергей Балтийский|Sergey Baltiyskiy]]_, _[[Михаил Щербаков|Mikhail Shcherbakov]]_, _[[Антон Шабанов|Anton Shabanov]]_, _[[Александр Иванов|Alexander Ivanov]]_, _[[Роман Правук|Roman Pavuk]]_
