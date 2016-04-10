@@ -1,0 +1,11 @@
+# Владимир Кошелев
+
+[![Photo](./Vladimir-Koshelev/Vladimir-Koshelev-small.jpg)](./Vladimir-Koshelev/Vladimir-Koshelev.jpg)
+
+Работает в [ИСП РАН](http://www.ispras.ru/)
+
+Является младшим научным сотрудником ИСП РАН. В течение последних трех лет занимался разработкой статического анализатора для языков C/C++, C#, Java.
+
+## Доклады
+
+- [[На что способны современные статические анализаторы для C#|Modern static analyzers]] (2 апреля 2016)
