@@ -1,6 +1,6 @@
 # Артём Борзилов
 
-[![Photo](./Artem-Borzilov/Artem-Borzilov-small.jpg)](./Artem-Borzilov/Artem-Borzilov-small.jpg)
+[![Photo](./Artem-Borzilov/Artem-Borzilov-small.jpg)](./Artem-Borzilov/Artem-Borzilov.jpg)
 
 Работает в [ИСП РАН](http://www.ispras.ru/)
 
