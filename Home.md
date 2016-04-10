@@ -8,7 +8,7 @@ SpbDotNet - независимое сообщество .NET разработч�
 - https://twitter.com/spbdotnet
 - https://vk.com/spbdotnet
 - https://spbdotnet.timepad.ru
-- https://www.youtube.com/playlist?list=PLAFX7TSEV7SMFrUtYekj4UX8cLxLX0bDq
+- [Все наши видео](https://www.youtube.com/playlist?list=PLAFX7TSEV7SMFrUtYekj4UX8cLxLX0bDq)
 
 ## Цели
 
