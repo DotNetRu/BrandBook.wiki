@@ -14,4 +14,4 @@
 
 ## Фото
 
-[![Photo-1](./Meetup-9/Meetup-9-1-small.jpg)](./Meetup-9/Meetup-9-1.jpg) [![Photo-2](./Meetup-9/Meetup-9-2-small.jpg)](./Meetup-9/Meetup-9-2.jpg)
+[![Photo-1](./Meetup-11/Meetup-11-1-small.jpg)](./Meetup-11/Meetup-11-1.jpg) [![Photo-2](./Meetup-11/Meetup-11-2-small.jpg)](./Meetup-11/Meetup-11-2.jpg) [![Photo-3](./Meetup-11/Meetup-11-3-small.jpg)](./Meetup-11/Meetup-11-3.jpg) [![Photo-4](./Meetup-11/Meetup-11-4-small.jpg)](./Meetup-11/Meetup-11-4.jpg) [![Photo-5](./Meetup-11/Meetup-11-5-small.jpg)](./Meetup-11/Meetup-11-5.jpg)
