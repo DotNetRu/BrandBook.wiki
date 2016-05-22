@@ -21,6 +21,7 @@ SpbDotNet тесно сотрудничает с командой [[DotNext]]. �
 
 ## Встречи
 
+- [[Встреча №11 (20 мая 2016)|Meetup 11]]: _[[Яков Жданов|Yakov Zhdanov]]_, _[[Владимир Озеров|Vladimir Ozerov]]_, _[[Павел Тупицын|Pavel Tupitsin]]_
 - [[Встреча №10 (2 апреля 2016)|Meetup 10]]: _[[Роман Неволин|Roman Nevolin]]_, _[[Владимир Кошелев|Vladimir Koshelev]]_, _[[Валерий Игнатьев|Valery Ignatyev]]_, _[[Владимир Кочетков|Vladimir Kochetkov]]_, _[[Александр Шведов|Alexander Shvedov]]_, _[[Артём Борзилов|Artem Borzilov]]_, _[[Игорь Лабутин|Igor Labutin]]_
 - [[Встреча №9 (9 февраля 2016)|Meetup 9]]: _[[Сергей Шкредов|Sergey Shkredov]]_, _[[Сергей Балтийский|Sergey Baltiyskiy]]_
 - [[Встреча №8 (22 декабря 2015)|Meetup 8]]: _[[Вячеслав Михайлов|Vyacheslav Mikhaylov]]_, _[[Анатолий Кулаков|Anatoly Kulakov]]_
@@ -31,10 +32,6 @@ SpbDotNet тесно сотрудничает с командой [[DotNext]]. �
 - [[Встреча №3 (22 июля 2015)|Meetup 3]]: _[[Дмитрий Иванов|Dmitry Ivanov]]_, _[[Дмитрий Наумов|Dmitry Naumov]]_
 - [[Встреча №2 (25 июня 2015)|Meetup 2]]: _[[Владимир Кочетков|Vladimir Kochetkov]]_, _[[Михаил Щербаков|Mikhail Shcherbakov]]_
 - [[Встреча №1 (6 июня 2015)|Meetup 1]]: _[[Андрей Акиньшин|Andrey Akinshin]]_, _[[Никита Козлов|Nikita Kozlov]]_, _[[Дмитрий Нестерук|Dmitri Nesteruk]]_, _[[Антон Шабанов|Anton Shabanov]]_
-
-### TODO: _раздобыть_
-
-- описание спикеров: Никита Козлов, Антон Шабанов, Роман Правук, Всеволод Иванов
 
 ## Публикации
 
