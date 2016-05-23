@@ -7,7 +7,7 @@
 Доклад был представлен [[Игорем Лабутиным|Igor Labutin]] в рамках [[Встречи №10|Meetup 10]].
 
 ## Слайды
-Ждём...
+[![Слайды](http://cdn.slidesharecdn.com/ss_thumbnails/wcf-160407161225-thumbnail-4.jpg)](http://www.slideshare.net/yu5k3/wcf-60618162)
 
 ## Видео
-Ждём...
+[![Видео](http://i.ytimg.com/vi/_6MQ_TfrjBA/sddefault.jpg)](https://www.youtube.com/watch?v=_6MQ_TfrjBA)
