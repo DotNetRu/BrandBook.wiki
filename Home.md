@@ -21,6 +21,7 @@ SpbDotNet тесно сотрудничает с командой [[DotNext]]. �
 
 ## Встречи
 
+- [[Встреча №12 (2 июня 2016)|Meetup 12]]: _[[Сергей Щегрикович|Sergey Shchegrikovich]]_, _[[Саша Голдштейн|Sasha Goldshtein]]_
 - [[Встреча №11 (20 мая 2016)|Meetup 11]]: _[[Яков Жданов|Yakov Zhdanov]]_, _[[Владимир Озеров|Vladimir Ozerov]]_, _[[Павел Тупицын|Pavel Tupitsin]]_
 - [[Встреча №10 (2 апреля 2016)|Meetup 10]]: _[[Роман Неволин|Roman Nevolin]]_, _[[Владимир Кошелев|Vladimir Koshelev]]_, _[[Валерий Игнатьев|Valery Ignatyev]]_, _[[Владимир Кочетков|Vladimir Kochetkov]]_, _[[Александр Шведов|Alexander Shvedov]]_, _[[Артём Борзилов|Artem Borzilov]]_, _[[Игорь Лабутин|Igor Labutin]]_
 - [[Встреча №9 (9 февраля 2016)|Meetup 9]]: _[[Сергей Шкредов|Sergey Shkredov]]_, _[[Сергей Балтийский|Sergey Baltiyskiy]]_
@@ -40,4 +41,4 @@ SpbDotNet тесно сотрудничает с командой [[DotNext]]. �
 
 ## Друзья
 
-[![DotNext](./wiki/Friends/DotNext-small.png)](./DotNext) [![JetBrains](./wiki/Friends/JetBrains-small.png)](./JetBrains) [![Piter United](./wiki/Friends/Piter-United-small.jpg)](./IT-Global-Meetup) [![IT Global Meetup](./wiki/Friends/IT-Global-Meetup-small.png)](./IT-Global-Meetup) [![DataArt](./wiki/Friends/DataArt-small.jpg)](./DataArt) [![Luxoft](./wiki/Friends/Luxoft-small.png)](./Luxoft) [![EMC](./wiki/Friends/EMC-small.jpg)](./EMC)
+[![DotNext](./wiki/Friends/DotNext-small.png)](./DotNext) [![JetBrains](./wiki/Friends/JetBrains-small.png)](./JetBrains) [![Piter United](./wiki/Friends/Piter-United-small.jpg)](./IT-Global-Meetup) [![IT Global Meetup](./wiki/Friends/IT-Global-Meetup-small.png)](./IT-Global-Meetup) [![Luxoft](./wiki/Friends/Luxoft-small.png)](./Luxoft) [![DataArt](./wiki/Friends/DataArt-small.jpg)](./DataArt) [![EMC](./wiki/Friends/EMC-small.jpg)](./EMC)
