@@ -7,7 +7,7 @@
 Доклад был представлен [[Владимиром Озеровым|Vladimir Ozerov]] в рамках [[Встречи №11|Meetup 11]].
 
 ## Слайды
-Ждём :hourglass:
+[![Слайды](http://cdn.slidesharecdn.com/ss_thumbnails/dotnetcommunity-160613101418-thumbnail-4.jpg)](http://www.slideshare.net/yu5k3/apache-ignite-net)
 
 ## Видео
 Ждём:hourglass:
