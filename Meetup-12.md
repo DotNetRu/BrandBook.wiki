@@ -1,0 +1,12 @@
+# Встреча №12
+
+Встреча №12 состоялась 2 июня 2016 г.
+
+## Доклады
+
+- [[Сергей Щегрикович|Sergey Shchegrikovich]] [[«CoreCLR: Brave new world»|Brave CoreCLR]]
+- [[Саша Голдштейн|Sasha Goldshtein]] [[«.NET Garbage Collection Performance Tips»|GC Tips]]
+
+## Место
+
+Встреча прошла в гостях у конференции [[DotNext]] по адресу: Санкт-Петербург, площадь Победы, 1, Гостиница «Park Inn by Radisson Пулковская».
