@@ -14,3 +14,7 @@
 ## Место
 
 Встреча прошла в гостях у конференции [[DotNext]] по адресу: Санкт-Петербург, площадь Победы, 1, Гостиница «Park Inn by Radisson Пулковская».
+
+## Фото
+
+[![Photo-1](./Meetup-12/Meetup-12-1-small.jpg)](./Meetup-12/Meetup-12-1.jpg) [![Photo-2](./Meetup-12/Meetup-12-2-small.jpg)](./Meetup-12/Meetup-12-2.jpg)
