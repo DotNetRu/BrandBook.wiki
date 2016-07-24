@@ -1,5 +1,6 @@
 ## Встречи
 
+- [[Встреча №13 (23 июля 2016)|Meetup 13]]: _[[Артём Журавлёв|Artem Zhuravlev]]_, _[[Анатолий Кулаков|Anatoly Kulakov]]_, _[[Никита Козлов|Nikita Kozlov]]_, _[[Иван Пащенко|Ivan Pashchenko]]_, _[[Михаил Щербаков|Mikhail Shcherbakov]]_
 - [[Встреча №12 (2 июня 2016)|Meetup 12]]: _[[Сергей Щегрикович|Sergey Shchegrikovich]]_, _[[Саша Голдштейн|Sasha Goldshtein]]_
 - [[Встреча №11 (20 мая 2016)|Meetup 11]]: _[[Яков Жданов|Yakov Zhdanov]]_, _[[Владимир Озеров|Vladimir Ozerov]]_, _[[Павел Тупицын|Pavel Tupitsin]]_
 - [[Встреча №10 (2 апреля 2016)|Meetup 10]]: _[[Роман Неволин|Roman Nevolin]]_, _[[Владимир Кошелев|Vladimir Koshelev]]_, _[[Валерий Игнатьев|Valery Ignatyev]]_, _[[Владимир Кочетков|Vladimir Kochetkov]]_, _[[Александр Шведов|Alexander Shvedov]]_, _[[Артём Борзилов|Artem Borzilov]]_, _[[Игорь Лабутин|Igor Labutin]]_
