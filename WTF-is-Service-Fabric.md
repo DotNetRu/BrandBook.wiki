@@ -9,7 +9,7 @@ Service Fabric - весьма свежее решение, увидевшее с
 Доклад был представлен [[Никитой Козловым|Nikita Kozlov]], [[Иваном Пащенко|Ivan Pashchenko]] в рамках [[Встречи №13|Meetup 13]].
 
 ## Слайды
-Ждём...
+[![Слайды](http://cdn.slidesharecdn.com/ss_thumbnails/sf-160903163722-thumbnail-4.jpg)](http://www.slideshare.net/SpbDotNet/wtf-is-service-fabric)
 
 ## Видео
 :movie_camera: Видео нет
