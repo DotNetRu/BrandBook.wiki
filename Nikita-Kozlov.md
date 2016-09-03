@@ -6,3 +6,4 @@
 
 ## Доклады
 - [[DSL без купюр|DSL unexpurgated]] (6 июня 2015)
+- [[«WTF is Service Fabric»|WTF is Service Fabric]] (23 июля 2016)
