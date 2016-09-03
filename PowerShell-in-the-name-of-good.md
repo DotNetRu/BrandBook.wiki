@@ -10,7 +10,7 @@
 Доклад был представлен [[Анатолием Кулаковым|Anatoly Kulakov]] в рамках [[Встречи №13|Meetup 13]].
 
 ## Слайды
-[![Слайды](http://cdn.slidesharecdn.com/ss_thumbnails/powershell-in-the-name-of-good-160903161222-thumbnail-4.jpg?cb=1472919226)](http://www.slideshare.net/SpbDotNet/windows-powershell-65660441)
+[![Слайды](http://cdn.slidesharecdn.com/ss_thumbnails/powershell-in-the-name-of-good-160903161222-thumbnail-4.jpg)](http://www.slideshare.net/SpbDotNet/windows-powershell-65660441)
 
 ## Видео
 :movie_camera: Видео нет
