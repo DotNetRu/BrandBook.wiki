@@ -12,3 +12,4 @@
 ## Доклады
 - [[Практика Application Security .NET|Practice of AppSec NET]] (25 июня 2015)
 - [[Sandboxing in .NET CLR|Sandboxing in Net CLR]] (28 ноября 2015)
+- [[«Что может быть проще: делегаты и события»|Delegates and Events]] (23 июля 2016)
