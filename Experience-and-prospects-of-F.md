@@ -7,7 +7,7 @@
 Доклад был представлен [[Дмитрием Нестеруком|Dmitri Nesteruk]] в рамках [[Встречи №14|Meetup 14]].
 
 ## Слайды
-[![Слайды](ttp://cdn.slidesharecdn.com/ss_thumbnails/spbdotnetfperspectives-160921205313-thumbnail-4.jpg)](http://www.slideshare.net/SpbDotNet/f-66275448)
+[![Слайды](http://cdn.slidesharecdn.com/ss_thumbnails/spbdotnetfperspectives-160921205313-thumbnail-4.jpg)](http://www.slideshare.net/SpbDotNet/f-66275448)
 
 ## Видео
 [![Видео](http://i.ytimg.com/vi/a4fD2Nl7R0A/sddefault.jpg)](https://www.youtube.com/watch?v=a4fD2Nl7R0A)
