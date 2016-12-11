@@ -6,6 +6,7 @@
 
 - [[Роман Неволин|Roman Nevolin]] [[«Функциональный .NET»|Functional NET]]
 - [[Дмитрий Нестерук|Dmitri Nesteruk]] [[«F#: Опыт и Перспективы»|Experience and prospects of F]]
+- [[Роман Неволин|Roman Nevolin]], [[Дмитрий Нестерук|Dmitri Nesteruk]] [[«F# Battle: За и Против»|F Battle]]
 
 ## Место
 
