@@ -1,4 +1,4 @@
-# DataArt
+# SEMrush
 
 [![Logo](./Friends/SEMrush-small.jpg)](./Friends/SEMrush.jpg)
 
