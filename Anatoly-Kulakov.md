@@ -13,4 +13,4 @@
 - [[Roslyn Code Analysis|Roslyn Code Analysis]] (25 августа 2015)
 - [[Structured logging|Structured logging]] (22 декабря 2015)
 - [[Windows PowerShell во имя добра|PowerShell in the name of good]] (23 июля 2016)
-
+- [[Octopus Deploy во имя добра|Octopus in the name of good]] (3 декабря 2016)
