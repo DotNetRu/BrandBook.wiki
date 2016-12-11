@@ -4,7 +4,7 @@
 
 ## Доклады
 
-- [[Дмитрий Нестерук|Dmitri Nesteruk]] [[«Automatic Input/output Matching in .NET»|Automatic Input Output Matching]]
+- [[Дмитрий Нестерук|Dmitri Nesteruk]] [[«Automatic Input/Output Matching in .NET»|Automatic Input Output Matching]]
 - [[Андрей Акиньшин|Andrey Akinshin]], [[Михаил Филиппов|Mikhail Filippov]] [[«Rider: разговоры про внутренности и кроссплатформенность»|Rider Internals]]
 
 ## Место
