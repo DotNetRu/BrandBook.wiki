@@ -15,4 +15,4 @@
 - [[Обзор C# 6|Review of CSharp 6]] (25 августа 2015)
 - [[F#: Опыт и Перспективы|Experience and prospects of F]] (15 сентября 2016)
 - [[F# Battle: За и Против|F Battle]] (15 сентября 2016)
-- [[Automatic Input/output Matching in .NET|Automatic Input Output Matching]] (17 ноября 2016)
+- [[Automatic Input/Output Matching in .NET|Automatic Input Output Matching]] (17 ноября 2016)
