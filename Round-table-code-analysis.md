@@ -7,4 +7,4 @@
 Круглый стол был представлен экспертами [[Владимиром Кочетков|Vladimir Kochetkov]], [[Александром Шведов|Alexander Shvedov]], [[Владимиром Кошелев|Vladimir Koshelev]], [[Валерием Игнатьев|Valery Ignatyev]], [[Артёмом Борзиловым|Artem Borzilov]] в рамках [[Встречи №10|Meetup 10]].
 
 ## Видео
-Ждём...
+Ждём :hourglass:

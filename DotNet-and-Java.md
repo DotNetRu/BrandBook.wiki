@@ -10,4 +10,4 @@
 [![Слайды](http://cdn.slidesharecdn.com/ss_thumbnails/dotnetcommunity-160613101418-thumbnail-4.jpg)](http://www.slideshare.net/yu5k3/apache-ignite-net)
 
 ## Видео
-Ждём:hourglass:
+Ждём :hourglass:
