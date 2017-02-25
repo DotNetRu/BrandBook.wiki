@@ -12,4 +12,4 @@
 [![Слайды](https://cdn.slidesharecdn.com/ss_thumbnails/mythbusters-161217203450-thumbnail-4.jpg)](https://www.slideshare.net/yu5k3/mythbusters-web-application-security)
 
 ## Видео
-[![Видео](http://i.ytimg.com/vi/m9_aBxdKrRI/sddefault.jpg)](https://www.youtube.com/watch?v=m9_aBxdKrRI)
+[![Видео](http://i.ytimg.com/vi/MEKTiaeBzlo/sddefault.jpg)](https://www.youtube.com/watch?v=MEKTiaeBzlo)
