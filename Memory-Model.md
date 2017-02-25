@@ -10,4 +10,4 @@
 [![Слайды](https://cdn.slidesharecdn.com/ss_thumbnails/memorymodel-170212162712-thumbnail-4.jpg)](http://www.slideshare.net/SpbDotNet/net-72058691)
 
 ## Видео
-Ждём :hourglass:
+[![Видео](http://i.ytimg.com/vi/m9_aBxdKrRI/sddefault.jpg)](https://www.youtube.com/watch?v=m9_aBxdKrRI)
