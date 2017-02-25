@@ -9,7 +9,7 @@
 Доклад был представлен [[Михаилом Щербаковым|Mikhail Shcherbakov]] в рамках [[Встречи №17|Meetup 17]].
 
 ## Слайды
-Ждём :hourglass:
+[![Слайды](https://cdn.slidesharecdn.com/ss_thumbnails/mythbusters-161217203450-thumbnail-4.jpg)](https://www.slideshare.net/yu5k3/mythbusters-web-application-security)
 
 ## Видео
-Ждём :hourglass:
+[![Видео](http://i.ytimg.com/vi/m9_aBxdKrRI/sddefault.jpg)](https://www.youtube.com/watch?v=m9_aBxdKrRI)
