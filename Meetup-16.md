@@ -13,4 +13,4 @@
 
 ## Место
 
-Встреча прошла в гостях у [[IT Global Meetup]] по адресу: [Санкт-Петербург, пр. Медиков д.3, КДЦ «Club House»](https://maps.yandex.ru/-/CVHJv4NC).
+Встреча прошла в гостях у [[ITGM]] по адресу: [Санкт-Петербург, пр. Медиков д.3, КДЦ «Club House»](https://maps.yandex.ru/-/CVHJv4NC).

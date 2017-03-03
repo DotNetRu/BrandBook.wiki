@@ -25,4 +25,4 @@
 
 ## Друзья
 
-[![DotNext](./wiki/Friends/DotNext-small.png)](./DotNext) [![JetBrains](./wiki/Friends/JetBrains-small.png)](./JetBrains) [![Piter United](./wiki/Friends/Piter-United-small.jpg)](./IT-Global-Meetup) [![IT Global Meetup](./wiki/Friends/IT-Global-Meetup-small.png)](./IT-Global-Meetup) [![Luxoft](./wiki/Friends/Luxoft-small.png)](./Luxoft) [![DataArt](./wiki/Friends/DataArt-small.jpg)](./DataArt) [![EMC](./wiki/Friends/EMC-small.jpg)](./EMC) [![SEMrush](./wiki/Friends/SEMrush-small.png)](./SEMrush)
+[![DotNext](./wiki/Friends/DotNext-small.png)](./DotNext) [![JetBrains](./wiki/Friends/JetBrains-small.png)](./JetBrains) [![Piter United](./wiki/Friends/Piter-United-small.jpg)](./ITGM) [![IT Global Meetup](./wiki/Friends/ITGM-small.png)](./ITGM) [![Luxoft](./wiki/Friends/Luxoft-small.png)](./Luxoft) [![DataArt](./wiki/Friends/DataArt-small.jpg)](./DataArt) [![EMC](./wiki/Friends/EMC-small.jpg)](./EMC) [![SEMrush](./wiki/Friends/SEMrush-small.png)](./SEMrush)
