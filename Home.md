@@ -1,6 +1,6 @@
 ## Встречи
 
-- [[Встреча №18 (2 марта 2017)|Meetup 17]]: _[[Андрей Терехов|Andrey Terekhov]]_, _[[Роман Иовлев|Roman Iovlev]]_
+- [[Встреча №18 (2 марта 2017)|Meetup 18]]: _[[Андрей Терехов|Andrey Terekhov]]_, _[[Роман Иовлев|Roman Iovlev]]_
 - [[Встреча №17 (9 февраля 2017)|Meetup 17]]: _[[Валерий Петров|Valery Petrov]]_, _[[Михаил Щербаков|Mikhail Shcherbakov]]_
 - [[Встреча №16 (3 декабря 2016)|Meetup 16]]: _[[Роман Неволин|Roman Nevolin]]_, _[[Анатолий Кулаков|Anatoly Kulakov]]_, _[[Александр Шаповал|Alexander Shapoval]]_, _[[Александр Шелёмин|Alexander Shelemin]]_
 - [[Встреча №15 (17 ноября 2016)|Meetup 15]]: _[[Дмитрий Нестерук|Dmitri Nesteruk]]_, _[[Андрей Акиньшин|Andrey Akinshin]]_, _[[Михаил Филиппов|Mikhail Filippov]]_
