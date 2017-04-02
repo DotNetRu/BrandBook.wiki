@@ -7,7 +7,7 @@
 Доклад был представлен [[Романом Иовлевым|Roman Iovlev]] в рамках [[Встречи №18|Meetup 18]].
 
 ## Слайды
-Ждём :hourglass:
+[![Слайды](https://cdn.slidesharecdn.com/ss_thumbnails/jditests-170402155643-thumbnail-4.jpg)](https://www.slideshare.net/SpbDotNet/open-source-ui-automation-tests-on-c)
 
 ## Видео
 Ждём :hourglass:
