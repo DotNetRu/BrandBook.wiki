@@ -7,7 +7,7 @@
 Доклад был представлен [[Андреем Тереховым|Andrey Terekhov]] в рамках [[Встречи №18|Meetup 18]].
 
 ## Слайды
-Ждём :hourglass:
+[![Слайды](https://cdn.slidesharecdn.com/ss_thumbnails/insideefcore-170402155512-thumbnail-4.jpg)](https://www.slideshare.net/SpbDotNet/ef-core-74186664)
 
 ## Видео
 Ждём :hourglass:
