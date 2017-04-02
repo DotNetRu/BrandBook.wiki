@@ -22,7 +22,7 @@ DotNet.Ru тесно сотрудничает с командой [DotNext](http
 - [Полный видео архив выступлений](https://www.youtube.com/playlist?list=PLAFX7TSEV7SMFrUtYekj4UX8cLxLX0bDq)
 - [[Полная энциклопедия встреч|SpbDotNet]]
 
-## Москва
+### Москва
 
 - http://MskDotNet.org
 - https://twitter.com/MskDotNet
