@@ -1,13 +1,16 @@
-# Валерий Петров «Модель памяти .NET»
+﻿# Валерий Петров «Модель памяти .NET»
 
 Современный .NET становится по-настоящему кросс-платформенным, Microsoft купила Xamarin, современные платформы многоядерные, а порог вхождения в разработку на C# весьма низкий. Также почему-то в мире .NET не сложилось практики чтения спецификаций (их заменяют видоизменённые цитаты весьма авторитетных специалистов, вырванные из контекста), что может привести к печальным последствиям.
 
 ---
 
-Доклад был представлен [[Валерием Петровым|Valery Petrov]] в рамках [[Встречи №17|Meetup 17]].
+Доклад представил [[Валерий Петров|Valery-Petrov]] в рамках [[Встречи №17|Meetup-17]].
 
 ## Слайды
-[![Слайды](https://cdn.slidesharecdn.com/ss_thumbnails/memorymodel-170212162712-thumbnail-4.jpg)](http://www.slideshare.net/SpbDotNet/net-72058691)
+
+[![Слайды](https://cdn.slidesharecdn.com/ss_thumbnails/memorymodel-170212162712-thumbnail-4.jpg?cb=1486916892)](http://www.slideshare.net/SpbDotNet/net-72058691)
 
 ## Видео
-[![Видео](http://i.ytimg.com/vi/m9_aBxdKrRI/sddefault.jpg)](https://www.youtube.com/watch?v=m9_aBxdKrRI)
+
+[![Видео](https://i.ytimg.com/vi/m9_aBxdKrRI/sddefault.jpg)](https://www.youtube.com/watch?v=m9_aBxdKrRI)
+

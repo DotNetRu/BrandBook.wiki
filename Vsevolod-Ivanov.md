@@ -1,4 +1,4 @@
-# Всеволод Иванов
+﻿# Всеволод Иванов
 
 [![Photo](./Vsevolod-Ivanov/Vsevolod-Ivanov-small.jpg)](./Vsevolod-Ivanov/Vsevolod-Ivanov.jpg)
 
@@ -7,5 +7,5 @@
 Технический директор компании Touch Instinct.
 
 ## Доклады
-- [[Разработка мобильных приложений на С# с использованием Xamarin|Xamarin mobile apps]] (25 августа 2015)
 
+- [[Разработка мобильных приложений на С# с использованием Xamarin|Xamarin-mobile-apps]] (25 августа 2015 г.)

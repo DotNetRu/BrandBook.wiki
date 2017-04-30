@@ -1,4 +1,4 @@
-# Михаил Филиппов
+﻿# Михаил Филиппов
 
 [![Photo](./Mikhail-Filippov/Mikhail-Filippov-small.jpg)](./Mikhail-Filippov/Mikhail-Filippov.jpg)
 
@@ -12,4 +12,4 @@
 
 ## Доклады
 
-- [[Rider: разговоры про внутренности и кроссплатформенность|Rider Internals]] (17 ноября 2016)
+- [[Rider: разговоры про внутренности и кроссплатформенность|Rider-Internals]] (17 ноября 2016 г.)

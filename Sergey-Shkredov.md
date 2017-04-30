@@ -1,4 +1,4 @@
-# Сергей Шкредов
+﻿# Сергей Шкредов
 
 [![Photo](./Sergey-Shkredov/Sergey-Shkredov-small.jpg)](./Sergey-Shkredov/Sergey-Shkredov.jpg)
 
@@ -14,4 +14,4 @@
 
 ## Доклады
 
-- [[Project Rider|Project Rider]] (9 февраля 2016)
+- [[Project Rider|Project-Rider]] (9 февраля 2016 г.)

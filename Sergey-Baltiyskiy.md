@@ -1,4 +1,4 @@
-# Сергей Балтийский
+﻿# Сергей Балтийский
 
 [![Photo](./Sergey-Baltiyskiy/Sergey-Baltiyskiy-small.jpg)](./Sergey-Baltiyskiy/Sergey-Baltiyskiy.jpg)
 
@@ -9,7 +9,7 @@
 В JetBrains занимается разработкой Application Framework в ReSharper и смежных продуктах дотнет-семейства.
 
 ## Доклады
-- [[Когда в C# не хватает C++ (часть 1 из 3)|Lack of CPlusPlus in CSharp 1]] (14 октября 2015)
-- [[Когда в C# не хватает C++ (часть 2 из 3)|Lack of CPlusPlus in CSharp 2]] (28 ноября 2015)
-- [[Когда в C# не хватает C++ (часть 3 из 3)|Lack of CPlusPlus in CSharp 3]] (9 февраля 2016)
 
+- [[Когда в C# не хватает C++ (часть 1 из 3)|Lack-of-CPlusPlus-in-CSharp-1]] (14 октября 2015 г.)
+- [[Когда в C# не хватает C++ (часть 2 из 3)|Lack-of-CPlusPlus-in-CSharp-2]] (28 ноября 2015 г.)
+- [[Когда в C# не хватает C++ (часть 3 из 3)|Lack-of-CPlusPlus-in-CSharp-3]] (9 февраля 2016 г.)

@@ -1,4 +1,4 @@
-# Михаил Щербаков «Sandboxing in .NET CLR»
+﻿# Михаил Щербаков «Sandboxing in .NET CLR»
 
 Доклад для тех, кто разрабатывает или планирует разрабатывать чувствительные к безопасности приложения, задумывается над проектированием расширяемой плагинами системы. Или просто интересуется технологиями, на основе которых построена вся модель безопасности в .NET Framework.
 
@@ -6,10 +6,13 @@
 
 ---
 
-Доклад был представлен [[Михаилом Щербаковым|Mikhail Shcherbakov]] в рамках [[Встречи №7|Meetup 7]].
+Доклад представил [[Михаил Щербаков|Mikhail-Shcherbakov]] в рамках [[Встречи №7|Meetup-7]].
 
 ## Слайды
-[![Слайды](http://cdn.slidesharecdn.com/ss_thumbnails/sandboxingdotnetclr-151220144621-thumbnail-4.jpg)](http://www.slideshare.net/yu5k3/sandboxing-in-net-clr-56315313)
+
+[![Слайды](https://cdn.slidesharecdn.com/ss_thumbnails/sandboxingdotnetclr-151220144621-thumbnail-4.jpg?cb=1450623216)](http://www.slideshare.net/yu5k3/sandboxing-in-net-clr-56315313)
 
 ## Видео
-[![Видео](http://i.ytimg.com/vi/tyvquVdhWzA/sddefault.jpg)](https://www.youtube.com/watch?v=tyvquVdhWzA)
+
+[![Видео](https://i.ytimg.com/vi/tyvquVdhWzA/sddefault.jpg)](https://www.youtube.com/watch?v=tyvquVdhWzA)
+

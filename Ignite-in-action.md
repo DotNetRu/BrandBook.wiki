@@ -1,13 +1,16 @@
-#   Павел Тупицын «Apache Ignite.NET в действии»
+﻿# Павел Тупицын «Apache Ignite.NET в действии»
 
 Вместе со зрителями мы с чистого листа будем писать код, запускать кластер из разнородных машин и операционных систем, показывать, как машины в кластере обмениваются данными и запускают вычисления, попутно объясняя, что происходит «под капотом». В программе: работа с данными в кэше и детали работы сериализации; SQL и LINQ запросы и их внутренности; map-reduce вычисления и запуск пользовательского кода на удалённых машинах.
 
 ---
 
-Доклад был представлен [[Павлом Тупицыным|Pavel Tupitsin]] в рамках [[Встречи №11|Meetup 11]].
+Доклад представил [[Павел Тупицын|Pavel-Tupitsin]] в рамках [[Встречи №11|Meetup-11]].
 
 ## Слайды
-[![Слайды](http://cdn.slidesharecdn.com/ss_thumbnails/apacheignite-160613101649-thumbnail-4.jpg)](http://www.slideshare.net/yu5k3/apache-ignitenet)
+
+[![Слайды](https://cdn.slidesharecdn.com/ss_thumbnails/apacheignite-160613101649-thumbnail-4.jpg?cb=1465813093)](http://www.slideshare.net/yu5k3/apache-ignitenet)
 
 ## Видео
-[![Видео](http://i.ytimg.com/vi/V2847lMqObw/sddefault.jpg)](https://www.youtube.com/watch?v=V2847lMqObw)
+
+[![Видео](https://i.ytimg.com/vi/V2847lMqObw/sddefault.jpg)](https://www.youtube.com/watch?v=V2847lMqObw)
+

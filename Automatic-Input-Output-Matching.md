@@ -1,13 +1,16 @@
-# Дмитрий Нестерук «Automatic Input/Output Matching in .NET»
+﻿# Дмитрий Нестерук «Automatic Input/Output Matching in .NET»
 
 Наверное, многие из вас сталкивались с задачей, когда нужно преобразовать один набор данных в другой, но вы понятия не имеете, какой магический обряд нужно провести чтобы звезды сложились и на выходе было именно то, что нужно. Вместо того чтобы итеративно лезть на StackOverflow и пробовать разные варианты для достижения нужной цели, Дмитрий предлагает другой вариант: использовать reflection для автоматизированного поиска нужной цепочки вызовов на основе входных и выходных данных. В этом докладе он покажет проект CallSharp который реализует как раз этот подход для вывода правильных цепочек. Мы поговорим про reflection, подводные камни произвольных вызовов всего и вся, а также возможные оптимизации и пути развития проекта.
 
 ---
 
-Доклад был представлен [[Дмитрием Нестеруком|Dmitri Nesteruk]] в рамках [[Встречи №15|Meetup 15]].
+Доклад представил [[Дмитрий Нестерук|Dmitri-Nesteruk]] в рамках [[Встречи №15|Meetup-15]].
 
 ## Слайды
-[![Слайды](http://cdn.slidesharecdn.com/ss_thumbnails/dotnetioinstrumentation-161118160104-thumbnail-4.jpg)](http://www.slideshare.net/DmitriNesteruk/callsharp-automatic-inputoutput-matching-in-net)
+
+[![Слайды](https://cdn.slidesharecdn.com/ss_thumbnails/dotnetioinstrumentation-161118160104-thumbnail-4.jpg?cb=1479484884)](http://www.slideshare.net/DmitriNesteruk/callsharp-automatic-inputoutput-matching-in-net)
 
 ## Видео
-[![Видео](http://i.ytimg.com/vi/sriXY5HErxA/sddefault.jpg)](https://www.youtube.com/watch?v=sriXY5HErxA)
+
+[![Видео](https://i.ytimg.com/vi/sriXY5HErxA/sddefault.jpg)](https://www.youtube.com/watch?v=sriXY5HErxA)
+

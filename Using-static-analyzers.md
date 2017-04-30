@@ -1,11 +1,16 @@
-# Валерий Игнатьев «Сценарии использования статического анализатора»
+﻿# Валерий Игнатьев «Сценарии использования статического анализатора»
+
+
 
 ---
 
-Доклад был представлен [[Валерием Игнатьевым|Valery Ignatyev]] в рамках [[Встречи №10|Meetup 10]].
+Доклад представил [[Валерий Игнатьев|Valery-Ignatyev]] в рамках [[Встречи №10|Meetup-10]].
 
 ## Слайды
-[![Слайды](http://cdn.slidesharecdn.com/ss_thumbnails/random-160408062116-thumbnail-4.jpg)](http://www.slideshare.net/yu5k3/ss-60641619)
+
+[![Слайды](https://cdn.slidesharecdn.com/ss_thumbnails/random-160408062116-thumbnail-4.jpg?cb=1460096534)](http://www.slideshare.net/yu5k3/ss-60641619)
 
 ## Видео
-[![Видео](http://i.ytimg.com/vi/k9zjmg7spEA/sddefault.jpg)](https://www.youtube.com/watch?v=k9zjmg7spEA)
+
+[![Видео](https://i.ytimg.com/vi/k9zjmg7spEA/sddefault.jpg)](https://www.youtube.com/watch?v=k9zjmg7spEA)
+

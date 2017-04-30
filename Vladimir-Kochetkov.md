@@ -1,4 +1,4 @@
-# Владимир Кочетков
+﻿# Владимир Кочетков
 
 [![Photo](./Vladimir-Kochetkov/Vladimir-Kochetkov-small.jpg)](./Vladimir-Kochetkov/Vladimir-Kochetkov.jpg)
 
@@ -7,8 +7,10 @@
 Team Lead и Security Researcher в компании Positive Technologies. Принимает непосредственное участие в разработке анализатора защищенности приложений Application Inspector. Является участником и администратором проекта RSDN.
 
 ## Контакты
+
 - Twitter: https://twitter.com/kochetkov_v
 
 ## Доклады
-- [[Теория Application Security .NET|Theory of AppSec Net]] (25 июня 2015)
-- [[Круглый стол по вопросам анализа кода|Round-table code analysis]] (2 апреля 2016)
+
+- [[Теория Application Security .NET|Theory-of-AppSec-Net]] (25 июня 2015 г.)
+- [[Круглый стол по вопросам анализа кода|Round-table-code-analysis]] (2 апреля 2016 г.)

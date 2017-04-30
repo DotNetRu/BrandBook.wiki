@@ -1,4 +1,4 @@
-# Анатолий Кулаков «Windows PowerShell во имя добра»
+﻿# Анатолий Кулаков «Windows PowerShell во имя добра»
 
 Ровно 10 лет назад была выпущена первая версия революционного средства для автоматизации - PowerShell. С тех самых пор все системные администраторы Windows яростно и неистово боготворят это чудо инженерной мысли. За многие годы стремительного развития уже
 не осталось преград, которые были бы не под силу новой командной строке Windows. И в этот юбилейный год мы соберёмся вместе, что бы пополнить число фанатов PowerShell новыми пользователями.
@@ -7,10 +7,9 @@
 
 ---
 
-Доклад был представлен [[Анатолием Кулаковым|Anatoly Kulakov]] в рамках [[Встречи №13|Meetup 13]].
+Доклад представил [[Анатолий Кулаков|Anatoly-Kulakov]] в рамках [[Встречи №13|Meetup-13]].
 
 ## Слайды
-[![Слайды](http://cdn.slidesharecdn.com/ss_thumbnails/powershell-in-the-name-of-good-160903161222-thumbnail-4.jpg)](http://www.slideshare.net/SpbDotNet/windows-powershell-65660441)
 
-## Видео
-:movie_camera: Видео нет
+[![Слайды](https://cdn.slidesharecdn.com/ss_thumbnails/powershell-in-the-name-of-good-160903161222-thumbnail-4.jpg?cb=1472919226)](http://www.slideshare.net/SpbDotNet/windows-powershell-65660441)
+

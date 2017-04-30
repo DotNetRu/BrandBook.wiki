@@ -1,4 +1,4 @@
-# Роман Неволин
+﻿# Роман Неволин
 
 [![Photo](./Roman-Nevolin/Roman-Nevolin-small.jpg)](./Roman-Nevolin/Roman-Nevolin.jpg)
 
@@ -12,7 +12,7 @@
 
 ## Доклады
 
-- [[Машинное обучение на платформе .NET|Machine learning]] (2 апреля 2016)
-- [[Функциональный .NET|Functional NET]] (15 сентября 2016)
-- [[F# Battle: За и Против|F Battle]] (15 сентября 2016)
-- [[В поисках парадигмы|In search of paradigm]] (3 декабря 2016)
+- [[Машинное обучение на платформе .NET|Machine-learning]] (2 апреля 2016 г.)
+- [[Функциональный .NET|Functional-NET]] (15 сентября 2016 г.)
+- [[F# Battle: За и Против|F-Battle]] (15 сентября 2016 г.)
+- [[В поисках парадигмы|In-search-of-paradigm]] (3 декабря 2016 г.)

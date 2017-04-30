@@ -1,13 +1,12 @@
-#   Владимир Озеров «Заклятые друзья или как подружить .NET и Java»
+﻿# Владимир Озеров «Заклятые друзья или как подружить .NET и Java»
 
 Как заставить Apache Ignite работать на .NET? Построчно спортировать с Java? Все 500 тысяч строк? Мы пошли другим путем, решив переиспользовать существующую Java-логику прямо внутри .NET процесса. В докладе я расскажу, почему мы приняли такое решение, как мы это сделали, и с какими трудностями столкнулись.
 
 ---
 
-Доклад был представлен [[Владимиром Озеровым|Vladimir Ozerov]] в рамках [[Встречи №11|Meetup 11]].
+Доклад представил [[Владимир Озеров|Vladimir-Ozerov]] в рамках [[Встречи №11|Meetup-11]].
 
 ## Слайды
-[![Слайды](http://cdn.slidesharecdn.com/ss_thumbnails/dotnetcommunity-160613101418-thumbnail-4.jpg)](http://www.slideshare.net/yu5k3/apache-ignite-net)
 
-## Видео
-Ждём :hourglass:
+[![Слайды](https://cdn.slidesharecdn.com/ss_thumbnails/dotnetcommunity-160613101418-thumbnail-4.jpg?cb=1465812977)](http://www.slideshare.net/yu5k3/apache-ignite-net)
+

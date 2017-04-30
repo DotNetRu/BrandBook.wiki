@@ -1,13 +1,12 @@
-# Роман Неволин «В поисках парадигмы»
+﻿# Роман Неволин «В поисках парадигмы»
 
 Роман делится своим опытом разработки на различных языках и неистово тролит парадигмы, программистов и программирование вообще.
 
 ---
 
-Доклад был представлен [[Романом Неволиным|Roman Nevolin]] в рамках [[Встречи №16|Meetup 16]].
+Доклад представил [[Роман Неволин|Roman-Nevolin]] в рамках [[Встречи №16|Meetup-16]].
 
 ## Слайды
-[![Слайды](http://cdn.slidesharecdn.com/ss_thumbnails/paradigm-161211190140-thumbnail-4.jpg)](http://www.slideshare.net/SpbDotNet/ss-70034346)
 
-## Видео
-:movie_camera: Видео нет
+[![Слайды](https://cdn.slidesharecdn.com/ss_thumbnails/paradigm-161211190140-thumbnail-4.jpg?cb=1481482917)](http://www.slideshare.net/SpbDotNet/ss-70034346)
+

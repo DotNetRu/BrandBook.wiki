@@ -1,4 +1,4 @@
-# Александр Иванов, Роман Правук «Простой и кросс-платформенный Web-сервер на базе .Net Framework»
+﻿# Александр Иванов и Роман Правук «Простой и кросс-платформенный Web-сервер на базе .Net Framework»
 
 Релиз ASP.NET 5 уже совсем близко. Ключевыми элементами, которые определяют архитектуру последней версии ASP.NET стали переход на новый .NET runtime, который получил название .NET Core, и реализация стандарта OWIN в ASP.NET.
 В докладе представлен обзор этих ключевых технологий. Речь пойдут о проблемах, с которыми сталкиваются разработчики WEB-приложений, и о том, как они решаются благодаря .NET Core и OWIN.
@@ -7,10 +7,13 @@
 
 ---
 
-Доклад был представлен [[Александром Ивановым|Alexander Ivanov]] и [[Романом Правуком|Roman Pavuk]] в рамках [[Встречи №7|Meetup 7]].
+Доклад представили [[Александр Иванов|Alexander-Ivanov]] и [[Роман Правук|Roman-Pavuk]] в рамках [[Встречи №7|Meetup-7]].
 
 ## Слайды
-[![Слайды](http://cdn.slidesharecdn.com/ss_thumbnails/epam-aspnet-netcoreowin-151220150356-thumbnail-4.jpg)](http://www.slideshare.net/yu5k3/web-net-56315595)
+
+[![Слайды](https://cdn.slidesharecdn.com/ss_thumbnails/epam-aspnet-netcoreowin-151220150356-thumbnail-4.jpg?cb=1450624146)](http://www.slideshare.net/yu5k3/web-net-56315595)
 
 ## Видео
-[![Видео](http://i.ytimg.com/vi/PbdPSlGJp48/sddefault.jpg)](https://www.youtube.com/watch?v=PbdPSlGJp48)
+
+[![Видео](https://i.ytimg.com/vi/PbdPSlGJp48/sddefault.jpg)](https://www.youtube.com/watch?v=PbdPSlGJp48)
+

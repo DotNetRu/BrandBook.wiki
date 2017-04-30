@@ -1,4 +1,4 @@
-# Михаил Щербаков «Разрушители легенд: web-безопасность»
+﻿# Михаил Щербаков «Разрушители легенд: web-безопасность»
 
 Такого выпуска не хватало на Discovery, так сделаем его вместе! Поговорим про интересные атаки и уязвимости в web-приложениях. Обсуждать будем НЕ банальные: «Linux безопаснее Windows», «Антивирус защищает от всех угроз» и т.д., а вполне конкретные технологии и атаки на них: HTTPS, XSS, XML Injection, использование криптографии с использованием примеров .NET приложений.
 
@@ -6,10 +6,13 @@
 
 ---
 
-Доклад был представлен [[Михаилом Щербаковым|Mikhail Shcherbakov]] в рамках [[Встречи №17|Meetup 17]].
+Доклад представил [[Михаил Щербаков|Mikhail-Shcherbakov]] в рамках [[Встречи №17|Meetup-17]].
 
 ## Слайды
-[![Слайды](https://cdn.slidesharecdn.com/ss_thumbnails/mythbusters-161217203450-thumbnail-4.jpg)](https://www.slideshare.net/yu5k3/mythbusters-web-application-security)
+
+[![Слайды](https://cdn.slidesharecdn.com/ss_thumbnails/mythbusters-161217203450-thumbnail-4.jpg?cb=1482007160)](https://www.slideshare.net/yu5k3/mythbusters-web-application-security)
 
 ## Видео
-[![Видео](http://i.ytimg.com/vi/MEKTiaeBzlo/sddefault.jpg)](https://www.youtube.com/watch?v=MEKTiaeBzlo)
+
+[![Видео](https://i.ytimg.com/vi/MEKTiaeBzlo/sddefault.jpg)](https://www.youtube.com/watch?v=MEKTiaeBzlo)
+

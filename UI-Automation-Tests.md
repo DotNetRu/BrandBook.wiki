@@ -1,13 +1,12 @@
-# Роман Иовлев «Open Source UI Automation Tests on C#»
+﻿# Роман Иовлев «Open Source UI Automation Tests on C#»
 
 Качественный продукт в современном мире, это необходимость и важное конкурентное преимущество. Основную долю продуктов сейчас составляют различные сайты и веб приложения. Чтобы обеспечить высокий уровень их качества и при этом сэкономить деньги, используется автоматизация UI. О том, какие есть подходы в этой сфере и какие инструменты позволяют сделать процесс быстрым, обеспечить высокий уровень качества и при этом получить удовольствие от процесса, и будет рассказывать Роман.
 
 ---
 
-Доклад был представлен [[Романом Иовлевым|Roman Iovlev]] в рамках [[Встречи №18|Meetup 18]].
+Доклад представил [[Роман Иовлев|Roman-Iovlev]] в рамках [[Встречи №18|Meetup-18]].
 
 ## Слайды
-[![Слайды](https://cdn.slidesharecdn.com/ss_thumbnails/jditests-170402155643-thumbnail-4.jpg)](https://www.slideshare.net/SpbDotNet/open-source-ui-automation-tests-on-c)
 
-## Видео
-Ждём :hourglass:
+[![Слайды](https://cdn.slidesharecdn.com/ss_thumbnails/jditests-170402155643-thumbnail-4.jpg?cb=1491148630)](https://www.slideshare.net/SpbDotNet/open-source-ui-automation-tests-on-c)
+

@@ -1,4 +1,4 @@
-# Анатолий Кулаков
+﻿# Анатолий Кулаков
 
 [![Photo](./Anatoly-Kulakov/Anatoly-Kulakov-small.jpg)](./Anatoly-Kulakov/Anatoly-Kulakov.jpg)
 
@@ -7,10 +7,12 @@
 Образовывался на роль специалиста по информационной безопасности. Зарабатывал, как суровый C++ разработчик под Linux. Когда надоело кодировать и захотелось творить, перешёл на C#. Пишет на .NET с первых его версий. Занимается проектированием и построением бизнес-приложений, распределённых и отказоустойчивых систем. Отдыхает с ES, CQRS и DDD.
 
 ## Контакты
+
 - Twitter: https://twitter.com/kulakovt
 
 ## Доклады
-- [[Roslyn Code Analysis|Roslyn Code Analysis]] (25 августа 2015)
-- [[Structured logging|Structured logging]] (22 декабря 2015)
-- [[Windows PowerShell во имя добра|PowerShell in the name of good]] (23 июля 2016)
-- [[Octopus Deploy во имя добра|Octopus in the name of good]] (3 декабря 2016)
+
+- [[Roslyn Code Analysis|Roslyn-Code-Analysis]] (25 августа 2015 г.)
+- [[Structured logging|Structured-logging]] (22 декабря 2015 г.)
+- [[Windows PowerShell во имя добра|PowerShell-in-the-name-of-good]] (23 июля 2016 г.)
+- [[Octopus Deploy во имя добра|Octopus-in-the-name-of-good]] (3 декабря 2016 г.)

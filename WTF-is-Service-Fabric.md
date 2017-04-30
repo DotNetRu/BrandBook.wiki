@@ -1,4 +1,4 @@
-# Никита Козлов, Иван Пащенко «WTF is Service Fabric»
+﻿# Никита Козлов и Иван Пащенко «WTF is Service Fabric»
 
 Наш доклад про Microsoft Azure Service Fabric - облачную платформу, временами позволяющую легко разворачивать, скалировать и мониторить Ваши приложения.
 
@@ -6,10 +6,9 @@ Service Fabric - весьма свежее решение, увидевшее с
 
 ---
 
-Доклад был представлен [[Никитой Козловым|Nikita Kozlov]], [[Иваном Пащенко|Ivan Pashchenko]] в рамках [[Встречи №13|Meetup 13]].
+Доклад представили [[Никита Козлов|Nikita-Kozlov]] и [[Иван Пащенко|Ivan-Pashchenko]] в рамках [[Встречи №13|Meetup-13]].
 
 ## Слайды
-[![Слайды](http://cdn.slidesharecdn.com/ss_thumbnails/sf-160903163722-thumbnail-4.jpg)](http://www.slideshare.net/SpbDotNet/wtf-is-service-fabric)
 
-## Видео
-:movie_camera: Видео нет
+[![Слайды](https://cdn.slidesharecdn.com/ss_thumbnails/sf-160903163722-thumbnail-4.jpg?cb=1472920710)](http://www.slideshare.net/SpbDotNet/wtf-is-service-fabric)
+

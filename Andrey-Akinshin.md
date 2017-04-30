@@ -1,4 +1,4 @@
-# Андрей Акиньшин
+﻿# Андрей Акиньшин
 
 [![Photo](./Andrey-Akinshin/Andrey-Akinshin-small.jpg)](./Andrey-Akinshin/Andrey-Akinshin.jpg)
 
@@ -7,10 +7,12 @@
 .NET MVP, к.ф.-м.н., серебряный призёр ACM ICPC, постдок в Вейцмановском институте науки. В свободное время любит разбираться во внутренностях .NET и делиться находками с сообществом.
 
 ## Контакты
-- Блог: http://aakinshin.net
+
+- Блог: http://aakinshin.net/
 - Twitter: https://twitter.com/andrey_akinshin
 
 ## Доклады
-- [[Будущее .NET-разработки|Future of Net development]] (6 июня 2015)
-- [[Распространённые ошибки оценки производительности .NET-приложений|Common mistakes in Net benchmarks]] (16 ноября 2015)
-- [[Rider: разговоры про внутренности и кроссплатформенность|Rider Internals]] (17 ноября 2016)
+
+- [[Будущее .NET-разработки|Future-of-Net-development]] (6 июня 2015 г.)
+- [[Распространённые ошибки оценки производительности .NET-приложений|Common-mistakes-in-Net-benchmarks]] (16 ноября 2015 г.)
+- [[Rider: разговоры про внутренности и кроссплатформенность|Rider-Internals]] (17 ноября 2016 г.)
