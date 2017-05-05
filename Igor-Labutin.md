@@ -9,3 +9,4 @@
 ## Доклады
 
 - [[WCF: Удобно или проблемно?|Practice-WCF]] (2 апреля 2016 г.)
+- [[Продвинутое использование NuGet и MSBuild|Advanced-use-of-NuGet-and-MSBuild]] (13 апреля 2017 г.)
