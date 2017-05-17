@@ -1,5 +1,6 @@
 ﻿## Встречи
 
+- [[Встреча №20 (14 мая 2017 г.)|Meetup-20]]: _[[Роман Неволин|Roman-Nevolin]]_, _[[Михаил Башуров|Mikhail-Bashurov]]_, _[[Анатолий Кулаков|Anatoly-Kulakov]]_, _[[Юрий Волков|Yuri-Volkov]]_, _[[Павел Федотовский|Pavel-Fedotovsky]]_
 - [[Встреча №19 (13 апреля 2017 г.)|Meetup-19]]: _[[Игорь Лабутин|Igor-Labutin]]_, _[[Михаил Башуров|Mikhail-Bashurov]]_
 - [[Встреча №18 (2 марта 2017 г.)|Meetup-18]]: _[[Андрей Терехов|Andrey-Terekhov]]_, _[[Роман Иовлев|Roman-Iovlev]]_
 - [[Встреча №17 (9 февраля 2017 г.)|Meetup-17]]: _[[Валерий Петров|Valery-Petrov]]_, _[[Михаил Щербаков|Mikhail-Shcherbakov]]_
@@ -22,4 +23,4 @@
 
 ## Друзья
 
-[![DotNext](./Friends/DotNext-small.png)](./DotNext) [![JetBrains](./Friends/JetBrains-small.png)](./JetBrains) [![IT Global Meetup](./Friends/ITGM-small.png)](./ITGM) [![Luxoft](./Friends/Luxoft-small.png)](./Luxoft) [![DataArt](./Friends/DataArt-small.png)](./DataArt) [![Selectel](./Friends/Selectel-small.png)](./Selectel) [![EPAM](./Friends/EPAM-small.png)](./EPAM) [![SEMrush](./Friends/SEMrush-small.png)](./SEMrush) [![EMC](./Friends/EMC-small.png)](./EMC)
+[![DotNext](./Friends/DotNext-small.png)](./DotNext) [![IT Global Meetup](./Friends/ITGM-small.png)](./ITGM) [![JetBrains](./Friends/JetBrains-small.png)](./JetBrains) [![Luxoft](./Friends/Luxoft-small.png)](./Luxoft) [![DataArt](./Friends/DataArt-small.png)](./DataArt) [![Selectel](./Friends/Selectel-small.png)](./Selectel) [![EPAM](./Friends/EPAM-small.png)](./EPAM) [![SEMrush](./Friends/SEMrush-small.png)](./SEMrush) [![EMC](./Friends/EMC-small.png)](./EMC)

@@ -1,0 +1,12 @@
+﻿# Юрий Волков «VM via F#»
+
+Рассмотрим принципы устройства всеми любимой CLR, а также подумаем, как реализовать схожую работу на функционально-направленном F#.
+
+---
+
+Доклад представил [[Юрий Волков|Yuri-Volkov]] в рамках [[Встречи №20|Meetup-20]].
+
+## Слайды
+
+[![Слайды](https://cdn.slidesharecdn.com/ss_thumbnails/volkov-vm-via-fsharp-170515160235-thumbnail-4.jpg?cb=1494864181)](https://www.slideshare.net/SpbDotNet/vm-via-f)
+

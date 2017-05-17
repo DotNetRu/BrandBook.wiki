@@ -16,3 +16,4 @@
 - [[Structured logging|Structured-logging]] (22 декабря 2015 г.)
 - [[Windows PowerShell во имя добра|PowerShell-in-the-name-of-good]] (23 июля 2016 г.)
 - [[Octopus Deploy во имя добра|Octopus-in-the-name-of-good]] (3 декабря 2016 г.)
+- [[ДотаНетоЛогия: СПб 2017|DotaNetoLogia-SPb-2017]] (14 мая 2017 г.)
