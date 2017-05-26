@@ -8,8 +8,8 @@
 
 ## Контакты
 
-- Twitter: https://twitter.com/shchegrikovich
 - Контакты: https://www.linkedin.com/in/shchegrikovich
+- Twitter: https://twitter.com/shchegrikovich
 
 ## Доклады
 
