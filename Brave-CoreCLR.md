@@ -4,5 +4,5 @@
 
 ---
 
-Доклад представил [[Сергей Щегрикович|Sergey-Shchegrikovich]] в рамках [[Встречи №12|Meetup-12]].
+Доклад представил [[Сергей Щегрикович|Sergey-Shchegrikovich]] в рамках [[Встречи SpbDotNet №12|SpbDotNet-12]].
 

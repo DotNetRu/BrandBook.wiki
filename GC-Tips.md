@@ -4,5 +4,5 @@ The .NET garbage collector is probably the most complex part of the CLR. Did you
 
 ---
 
-Доклад представил [[Саша Голдштейн|Sasha-Goldshtein]] в рамках [[Встречи №12|Meetup-12]].
+Доклад представил [[Саша Голдштейн|Sasha-Goldshtein]] в рамках [[Встречи SpbDotNet №12|SpbDotNet-12]].
 
