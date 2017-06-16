@@ -6,3 +6,11 @@ NuGet пакеты используют все. А рано или поздно 
 
 Доклад представил [[Игорь Лабутин|Igor-Labutin]] в рамках [[Встречи №19|Meetup-19]].
 
+## Слайды
+
+[![Слайды](https://cdn.slidesharecdn.com/ss_thumbnails/nugetandmsbuild-170510220109-thumbnail-4.jpg?cb=1494453765)](https://www.slideshare.net/SpbDotNet/nuget-msbuild)
+
+## Видео
+
+https://www.youtube.com/watch?v=GddbhA0gsdg
+

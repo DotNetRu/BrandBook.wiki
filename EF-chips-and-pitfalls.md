@@ -6,3 +6,11 @@
 
 Доклад представил [[Михаил Башуров|Mikhail-Bashurov]] в рамках [[Встречи №19|Meetup-19]].
 
+## Слайды
+
+[![Слайды](https://cdn.slidesharecdn.com/ss_thumbnails/entityframework-170510220108-thumbnail-4.jpg?cb=1494453734)](https://www.slideshare.net/SpbDotNet/entity-framework-75868404)
+
+## Видео
+
+https://www.youtube.com/watch?v=Y3M826ZySDM
+
