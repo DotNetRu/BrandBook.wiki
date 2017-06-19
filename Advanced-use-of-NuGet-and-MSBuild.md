@@ -12,5 +12,5 @@ NuGet пакеты используют все. А рано или поздно 
 
 ## Видео
 
-https://www.youtube.com/watch?v=GddbhA0gsdg
+[![Видео](https://i.ytimg.com/vi/GddbhA0gsdg/sddefault.jpg)](https://www.youtube.com/watch?v=GddbhA0gsdg)
 

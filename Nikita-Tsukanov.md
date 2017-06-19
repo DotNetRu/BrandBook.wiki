@@ -1,0 +1,16 @@
+﻿# Никита Цуканов
+
+[![Photo](./Nikita-Tsukanov/Nikita-Tsukanov-small.jpg)](./Nikita-Tsukanov/Nikita-Tsukanov.jpg)
+
+Работает в компании [Promarket](https://www.promarket.pro/)
+
+Начинал в Навителе с разработки под WinCE/Mobile на C/C++. В дальнейшем занимался разработкой VPN-сервиса с кроссплатформенным клиентом на Gtk#, серверная часть которого писалась так же на C#. В настоящее время является CTO в стартапе Promarket.
+
+## Контакты
+
+- Блог: http://keks-n.net/
+- Хабрахабр: https://habrahabr.ru/users/kekekeks/
+
+## Доклады
+
+- [[Параллелизм и распределённые вычисления на акторах с Akka.NET|Concurrency-and-distributed-computing-with-Akka]] (11 августа 2016 г.)

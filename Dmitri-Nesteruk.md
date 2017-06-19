@@ -18,5 +18,5 @@
 - [[F#: Опыт и Перспективы|Experience-and-prospects-of-F]] (15 сентября 2016 г.)
 - [[F# Battle: За и Против|F-Battle]] (15 сентября 2016 г.)
 - [[Automatic Input/Output Matching in .NET|Automatic-Input-Output-Matching]] (17 ноября 2016 г.)
-- [[Интересные подходы в реализации паттернов проектирования в C#|Interesting-approaches-implementing-design-patterns]] (15 июня 2017 г.)
-- [[Хорошие идеи в современных языках программирования|Modern-programming-languages]] (15 июня 2017 г.)
+- [[Интересные подходы в реализации паттернов проектирования в C#|Design-Pattern-Observations]] (15 июня 2017 г.)
+- [[Хорошие идеи в современных языках программирования|Good-Ideas-in-Programming-Languages]] (15 июня 2017 г.)

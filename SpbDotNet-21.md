@@ -4,8 +4,8 @@
 
 ## Доклады
 
-- [[Дмитрий Нестерук|Dmitri-Nesteruk]] [[«Интересные подходы в реализации паттернов проектирования в C#»|Interesting-approaches-implementing-design-patterns]]
-- [[Дмитрий Нестерук|Dmitri-Nesteruk]] [[«Хорошие идеи в современных языках программирования»|Modern-programming-languages]]
+- [[Дмитрий Нестерук|Dmitri-Nesteruk]] [[«Интересные подходы в реализации паттернов проектирования в C#»|Design-Pattern-Observations]]
+- [[Дмитрий Нестерук|Dmitri-Nesteruk]] [[«Хорошие идеи в современных языках программирования»|Good-Ideas-in-Programming-Languages]]
 
 ## Место
 
