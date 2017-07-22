@@ -10,3 +10,7 @@
 
 [![Слайды](https://cdn.slidesharecdn.com/ss_thumbnails/volkov-vm-via-fsharp-170515160235-thumbnail-4.jpg?cb=1494864181)](https://www.slideshare.net/SpbDotNet/vm-via-f)
 
+## Видео
+
+[![Видео](https://i.ytimg.com/vi/mtYAry42MkU/sddefault.jpg)](https://www.youtube.com/watch?v=mtYAry42MkU)
+
