@@ -1,0 +1,16 @@
+﻿# Егор Гришечко
+
+[![Photo](./Egor-Grishechko/Egor-Grishechko-small.jpg)](./Egor-Grishechko/Egor-Grishechko.jpg)
+
+Работает в компании [CodeBeavers](http://codebeavers.io/)
+
+Долгое время занимался кровавым веб-энтерпрайзом в качестве full-stack разработчика. После чего поменял взгляды и убежал в ряды любителей смузи, и гироскутеров (стартапер).  Любит  open-source  и ковыряться в исходниках. Считает что .NET Core — лучшее, что могло быть с .NET.
+
+## Контакты
+
+- Блог: http://egorikas.com/
+- Контакты: https://www.linkedin.com/in/egor-grishechko
+
+## Доклады
+
+- [[Async/Await и всё, что вы боялись спросить|Async-Await-Afraid-to-Ask]] (28 сентября 2017 г.)

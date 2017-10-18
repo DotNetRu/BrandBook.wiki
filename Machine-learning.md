@@ -8,7 +8,7 @@
 
 ## Демо
 
-[![Демо](https://avatars2.githubusercontent.com/u/17815140?v=3&s=400)](https://github.com/nevoroman/ml-dotnet/)
+[![Демо](https://avatars0.githubusercontent.com/u/17815140?s=400&v=4)](https://github.com/nevoroman/ml-dotnet/)
 
 ## Слайды
 

@@ -6,6 +6,10 @@
 
 Доклад представил [[Валерий Петров|Valery-Petrov]] в рамках [[Встречи SpbDotNet №17|SpbDotNet-17]].
 
+## Демо
+
+[![Демо](https://avatars1.githubusercontent.com/u/809268?s=400&v=4)](https://github.com/m08pvv/MemoryModelDemos)
+
 ## Слайды
 
 [![Слайды](https://cdn.slidesharecdn.com/ss_thumbnails/memorymodel-170212162712-thumbnail-4.jpg?cb=1486916892)](http://www.slideshare.net/SpbDotNet/net-72058691)

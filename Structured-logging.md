@@ -8,7 +8,7 @@
 
 ## Демо
 
-[![Демо](https://avatars2.githubusercontent.com/u/11032050?v=3&s=400)](https://github.com/AnatolyKulakov/Samples/tree/spbdotnet/StructuredLogging/Demo)
+[![Демо](https://avatars0.githubusercontent.com/u/11032050?s=400&v=4)](https://github.com/AnatolyKulakov/Samples/tree/spbdotnet/StructuredLogging/Demo)
 
 ## Слайды
 

@@ -8,7 +8,7 @@
 
 ## Демо
 
-[![Демо](https://avatars1.githubusercontent.com/u/2105787?v=3&s=400)](https://github.com/yuske/ParallelDemo)
+[![Демо](https://avatars3.githubusercontent.com/u/2105787?s=400&v=4)](https://github.com/yuske/ParallelDemo)
 
 ## Слайды
 
