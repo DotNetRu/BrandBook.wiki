@@ -11,6 +11,13 @@
 
 DotNetRu тесно сотрудничает с командой [DotNext](https://dotnext.ru/). Если ваша мечта - выступать на крупнейшей российской .NET конференции, но вы ещё ни разу не выходили на сцену, то наши сообщества это именно то, что вам нужно. Мы поможем вам с выбором востребованных тем, подготовкой качественной презентации и наработкой практики выступлений.
 
+## Ссылки
+
+- https://vk.com/DotNetRu
+- https://twitter.com/DotNetRu
+- https://www.facebook.com/DotNetRu
+- https://www.youtube.com/DotNetRu
+
 ## Наши сообщества
 
 ### Санк-Петербург
@@ -19,7 +26,6 @@ DotNetRu тесно сотрудничает с командой [DotNext](https
 - https://twitter.com/SpbDotNet
 - https://vk.com/SpbDotNet
 - https://SpbDotNet.timepad.ru
-- [Полный видео архив выступлений](https://www.youtube.com/playlist?list=PLAFX7TSEV7SMFrUtYekj4UX8cLxLX0bDq)
 - [[Полная энциклопедия встреч|SpbDotNet]]
 
 ### Москва
