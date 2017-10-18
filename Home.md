@@ -29,3 +29,10 @@ DotNetRu тесно сотрудничает с командой [DotNext](https
 - https://vk.com/MskDotNet
 - https://MskDotNet.timepad.ru
 - https://www.facebook.com/MskDotNet
+- [[Полная энциклопедия встреч|MskDotNet]]
+
+### Саратов
+
+- https://vk.com/SarDotNet
+- https://SarDotNet.timepad.ru
+- [[Полная энциклопедия встреч|SarDotNet]]
