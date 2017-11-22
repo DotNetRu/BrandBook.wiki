@@ -13,10 +13,13 @@ DotNetRu тесно сотрудничает с командой [DotNext](https
 
 ## Ссылки
 
+- http://DotNet.Ru/
 - https://vk.com/DotNetRu
 - https://twitter.com/DotNetRu
 - https://www.facebook.com/DotNetRu
 - https://www.youtube.com/DotNetRu
+- https://t.me/DotNetRuChat
+- https://github.com/DotNetRu/App
 
 ## Наши сообщества
 
