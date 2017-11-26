@@ -45,3 +45,8 @@ DotNetRu тесно сотрудничает с командой [DotNext](https
 - https://vk.com/SarDotNet
 - https://SarDotNet.timepad.ru
 - [[Полная энциклопедия встреч|SarDotNet]]
+
+### Красноярск
+
+- https://vk.com/KryDotNet
+
