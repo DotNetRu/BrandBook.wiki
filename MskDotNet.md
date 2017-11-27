@@ -1,8 +1,19 @@
 ﻿## Встречи
 
+- [[Встреча MskDotNet №13 (12 октября 2017 г.)|MskDotNet-13]]: _[[Андрей Кирпичёв|Andrei-Kirpichev]]_, _[[Даниил Соколюк|Daniel-Sokoluk]]_
+- [[Встреча MskDotNet №12 (12 сентября 2017 г.)|MskDotNet-12]]: _[[Елизавета Голенок|Elizabeth-Holenok]]_, _[[Иван Кочуркин|Ivan-Kochurkin]]_
+- [[Встреча MskDotNet №11 (20 июня 2017 г.)|MskDotNet-11]]: _[[Вячеслав Смирнов|Vyacheslav-Smirnov]]_, _[[Денис Давыдов|Denis-Davydov]]_
+- [[Встреча MskDotNet №10 (25 мая 2017 г.)|MskDotNet-10]]: _[[Дмитрий Тежельников|Dmitry-Tezhelnikov]]_, _[[Андрей Зайцев|Andrey-Zaytsev]]_, _[[Никита Цуканов|Nikita-Tsukanov]]_
+- [[Встреча MskDotNet №9 (20 апреля 2017 г.)|MskDotNet-9]]: _[[Андрей Матвеев|Andrey-Matveev]]_, _[[Павел Притчин|Pavel-Pritchin]]_
+- [[Встреча MskDotNet №8 (21 марта 2017 г.)|MskDotNet-8]]: _[[Александр Сурков|Alexander-Surkov]]_, _[[Стас Павлов|Stas-Pavlov]]_, _[[Пётр Тимошевский|Peter-Timoshevsky]]_
+- [[Встреча MskDotNet №7 (21 февраля 2017 г.)|MskDotNet-7]]: _[[Илья Ефимов|Ilya-Efimov]]_, _[[Кирилл Маурин|Kirill-Maurin]]_, _[[Владимир Кошелев|Vladimir-Koshelev]]_
+- [[Встреча MskDotNet №6 (25 января 2017 г.)|MskDotNet-6]]: _[[Андрей Акиньшин|Andrey-Akinshin]]_
+- [[Встреча MskDotNet №5 (7 декабря 2016 г.)|MskDotNet-5]]: _[[Егор Богатов|Egor-Bogatov]]_, _[[Adam Sitnik|Adam-Sitnik]]_
+- [[Встреча MskDotNet №4 (14 ноября 2016 г.)|MskDotNet-4]]: _[[Александр Романов|Alexander-Romanov]]_, _[[Сергей Сенцов|Sergey-Sentsov]]_
+- [[Встреча MskDotNet №3 (13 октября 2016 г.)|MskDotNet-3]]: _[[Илья Фофанов|Ilya-Fofanov]]_, _[[Яков Повар|Yakov-Povar]]_
 - [[Встреча MskDotNet №2 (9 сентября 2016 г.)|MskDotNet-2]]: _[[Юлия Цисык|Yulia-Tsisyk]]_, _[[Вячеслав Михайлов|Vyacheslav-Mikhaylov]]_
 - [[Встреча MskDotNet №1 (11 августа 2016 г.)|MskDotNet-1]]: _[[Никита Цуканов|Nikita-Tsukanov]]_, _[[Михаил Щербаков|Mikhail-Shcherbakov]]_
 
 ## Друзья
 
-[![CUSTIS](./Friends/CUSTIS-small.png)](./CUSTIS) [![Microsoft Corporation](./Friends/Microsoft-small.png)](./Microsoft)
+[![Тинькофф](./Friends/Tinkoff-small.png)](./Tinkoff) [![CUSTIS](./Friends/CUSTIS-small.png)](./CUSTIS) [![Microsoft Corporation](./Friends/Microsoft-small.png)](./Microsoft) [![Сбербанк-Технологии](./Friends/SberbankTechnology-small.png)](./SberbankTechnology) [![Яндекс](./Friends/Yandex-small.png)](./Yandex) [![АО Лаборатория Касперского](./Friends/Kaspersky-small.png)](./Kaspersky) [![Odin (Ingram Micro)](./Friends/Odin-small.png)](./Odin) [![Deutsche Bank](./Friends/DeutscheBank-small.png)](./DeutscheBank) [![ФИНАМ](./Friends/FINAM-small.png)](./FINAM) [![Rambler&Co](./Friends/Rambler-small.png)](./Rambler) [![Додо Пиццa](./Friends/DodoPizza-small.png)](./DodoPizza)

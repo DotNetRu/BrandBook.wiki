@@ -14,3 +14,4 @@
 ## Доклады
 
 - [[Параллелизм и распределённые вычисления на акторах с Akka.NET|Concurrency-and-distributed-computing-with-Akka]] (11 августа 2016 г.)
+- [[AvaloniaUI Cross-platform Open Source UI Framework|AvaloniaUI-Cross-platform-Open-Source-UI-Framework]] (25 мая 2017 г.)
