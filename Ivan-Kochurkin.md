@@ -5,7 +5,12 @@
 Работает в компании [Positive Technologies](https://www.ptsecurity.com/)
 
 Работает в Positive Technologies над анализаторами кода, в том числе над открытым PT.PM. Подрабатывает в Swiftify, веб-сервисе для преобразования кода Objective-C в Swift. В прошлом занимался веб-разработкой, обработкой звука и изображений. ​В свободное время пишет статьи на техническую тематику и принимает участие в разработке открытого ПО.
-  https://habrahabr.ru/users/KvanTTT/https://twitter.com/KvanTTThttp://facebook.com/ivan.kochurkin
+
+## Контакты
+
+- Контакты: http://facebook.com/ivan.kochurkin
+- Twitter: https://twitter.com/KvanTTT
+- Хабрахабр: https://habrahabr.ru/users/KvanTTT/
 
 ## Доклады
 
