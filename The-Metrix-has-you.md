@@ -8,3 +8,11 @@
 
 Доклад представил [[Анатолий Кулаков|Anatoly-Kulakov]] в рамках [[Встречи SpbDotNet №24|SpbDotNet-24]].
 
+## Слайды
+
+[![Слайды](https://cdn.slidesharecdn.com/ss_thumbnails/metrix-171212231527-thumbnail-4.jpg?cb=1513120563)](https://www.slideshare.net/SpbDotNet/the-metrix-has-you)
+
+## Видео
+
+[![Видео](https://i.ytimg.com/vi/pjmRqIgoyFE/sddefault.jpg)](https://www.youtube.com/watch?v=pjmRqIgoyFE)
+

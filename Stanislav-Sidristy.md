@@ -1,0 +1,15 @@
+﻿# Станислав Сидристый
+
+[![Photo](./Stanislav-Sidristy/Stanislav-Sidristy-small.jpg)](./Stanislav-Sidristy/Stanislav-Sidristy.jpg)
+
+Работает в компании [EPAM](https://www.epam-group.ru/)
+
+Разработчик .NET с большим стажем работы в самых разных областях: от ОСРВ до enterprise решений. Докладчик на конференциях: DotNext, Apps4All Forum, CLRium, QA:Conference. Автор проекта книги по ядру .NET.
+
+## Контакты
+
+- Хабрахабр: https://habrahabr.ru/users/sidristij/
+
+## Доклады
+
+- [[Шаблон Lifetime: для сложного Disposing|Lifetime-Template]] (19 декабря 2017 г.)

@@ -8,3 +8,11 @@ Newtonsoft.Json — самый популярный пакет в NuGet. А ря
 
 Доклад представил [[Роман Неволин|Roman-Nevolin]] в рамках [[Встречи SpbDotNet №24|SpbDotNet-24]].
 
+## Слайды
+
+[![Слайды](https://cdn.slidesharecdn.com/ss_thumbnails/romannevolin-provayderytipovbezboliimagii-171212230221-thumbnail-4.jpg?cb=1513119881)](https://www.slideshare.net/SpbDotNet/ss-83963334)
+
+## Видео
+
+[![Видео](https://i.ytimg.com/vi/x5RbkENciMU/sddefault.jpg)](https://www.youtube.com/watch?v=x5RbkENciMU)
+

@@ -1,5 +1,6 @@
 ﻿## Встречи
 
+- [[Встреча SpbDotNet №25 (19 декабря 2017 г.)|SpbDotNet-25]]: _[[Станислав Сидристый|Stanislav-Sidristy]]_, _[[Игорь Лабутин|Igor-Labutin]]_
 - [[Встреча SpbDotNet №24 (23 ноября 2017 г.)|SpbDotNet-24]]: _[[Роман Неволин|Roman-Nevolin]]_, _[[Анатолий Кулаков|Anatoly-Kulakov]]_
 - [[Встреча SpbDotNet №23 (28 сентября 2017 г.)|SpbDotNet-23]]: _[[Егор Гришечко|Egor-Grishechko]]_, _[[Алексей Мерсон|Alex-Merson]]_
 - [[Встреча SpbDotNet №22 (27 июля 2017 г.)|SpbDotNet-22]]: _[[Александр Кугушев|Alexander-Kugushev]]_, _[[Никита Каменский|Nikita-Kamensky]]_
@@ -27,4 +28,4 @@
 
 ## Друзья
 
-[![DotNext](./Friends/DotNext-small.png)](./DotNext) [![IT Global Meetup](./Friends/ITGM-small.png)](./ITGM) [![JetBrains](./Friends/JetBrains-small.png)](./JetBrains) [![EPAM](./Friends/EPAM-small.png)](./EPAM) [![Luxoft](./Friends/Luxoft-small.png)](./Luxoft) [![Тинькофф](./Friends/Tinkoff-small.png)](./Tinkoff) [![DataArt](./Friends/DataArt-small.png)](./DataArt) [![EMC](./Friends/EMC-small.png)](./EMC) [![Intermedia](./Friends/Intermedia-small.png)](./Intermedia) [![Arcadia](./Friends/Arcadia-small.png)](./Arcadia) [![SEMrush](./Friends/SEMrush-small.png)](./SEMrush) [![Selectel](./Friends/Selectel-small.png)](./Selectel)
+[![DotNext](./Friends/DotNext-small.png)](./DotNext) [![JetBrains](./Friends/JetBrains-small.png)](./JetBrains) [![IT Global Meetup](./Friends/ITGM-small.png)](./ITGM) [![EPAM](./Friends/EPAM-small.png)](./EPAM) [![DataArt](./Friends/DataArt-small.png)](./DataArt) [![Luxoft](./Friends/Luxoft-small.png)](./Luxoft) [![Тинькофф](./Friends/Tinkoff-small.png)](./Tinkoff) [![EMC](./Friends/EMC-small.png)](./EMC) [![Intermedia](./Friends/Intermedia-small.png)](./Intermedia) [![Arcadia](./Friends/Arcadia-small.png)](./Arcadia) [![SEMrush](./Friends/SEMrush-small.png)](./SEMrush) [![Selectel](./Friends/Selectel-small.png)](./Selectel)
