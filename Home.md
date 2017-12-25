@@ -49,4 +49,4 @@ DotNetRu тесно сотрудничает с командой [DotNext](https
 ### Красноярск
 
 - https://vk.com/KryDotNet
-
+- [[Полная энциклопедия встреч|KryDotNet]]
