@@ -10,6 +10,10 @@
 
 [![Демо](https://avatars3.githubusercontent.com/u/22166162?s=400&v=4)](https://github.com/Saritasa/SaritasaTools)
 
+## Слайды
+
+[![Слайды](https://cdn.slidesharecdn.com/ss_thumbnails/ikozhin-saritasatools-ru-171229161413-thumbnail-4.jpg?cb=1514564113)](https://www.slideshare.net/SpbDotNet/saritasa-tools)
+
 ## Видео
 
 [![Видео](https://i.ytimg.com/vi/7pb0PJ5EXnM/sddefault.jpg)](https://www.youtube.com/watch?v=7pb0PJ5EXnM)
