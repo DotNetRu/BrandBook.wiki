@@ -1,6 +1,6 @@
 ﻿# Андрей Кирпичёв
 
-[![Photo](./Andrei-Kirpichev/Andrei-Kirpichev-small.jpg)](./Andrei-Kirpichev/Andrei-Kirpichev.jpg)
+[![Photo](./Andrey-Kirpichev/Andrey-Kirpichev-small.jpg)](./Andrey-Kirpichev/Andrey-Kirpichev.jpg)
 
 Работает в компании [Axel](http://axelmwd.com/)
 

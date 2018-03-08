@@ -1,6 +1,6 @@
 ﻿# Стас Павлов
 
-[![Photo](./Stas-Pavlov/Stas-Pavlov-small.jpg)](./Stas-Pavlov/Stas-Pavlov.jpg)
+[![Photo](./Stanislav-Pavlov/Stanislav-Pavlov-small.jpg)](./Stanislav-Pavlov/Stanislav-Pavlov.jpg)
 
 Работает в компании [Microsoft Россия](https://www.microsoft.com/)
 

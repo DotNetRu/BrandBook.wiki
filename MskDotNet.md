@@ -1,11 +1,11 @@
 ﻿## Встречи
 
-- [[Встреча MskDotNet №13 (12 октября 2017 г.)|MskDotNet-13]]: _[[Андрей Кирпичёв|Andrei-Kirpichev]]_, _[[Даниил Соколюк|Daniel-Sokoluk]]_
+- [[Встреча MskDotNet №13 (12 октября 2017 г.)|MskDotNet-13]]: _[[Андрей Кирпичёв|Andrey-Kirpichev]]_, _[[Даниил Соколюк|Daniel-Sokoluk]]_
 - [[Встреча MskDotNet №12 (12 сентября 2017 г.)|MskDotNet-12]]: _[[Елизавета Голенок|Elizabeth-Holenok]]_, _[[Иван Кочуркин|Ivan-Kochurkin]]_
 - [[Встреча MskDotNet №11 (20 июня 2017 г.)|MskDotNet-11]]: _[[Вячеслав Смирнов|Vyacheslav-Smirnov]]_, _[[Денис Давыдов|Denis-Davydov]]_
 - [[Встреча MskDotNet №10 (25 мая 2017 г.)|MskDotNet-10]]: _[[Дмитрий Тежельников|Dmitry-Tezhelnikov]]_, _[[Андрей Зайцев|Andrey-Zaytsev]]_, _[[Никита Цуканов|Nikita-Tsukanov]]_
 - [[Встреча MskDotNet №9 (20 апреля 2017 г.)|MskDotNet-9]]: _[[Андрей Матвеев|Andrey-Matveev]]_, _[[Павел Притчин|Pavel-Pritchin]]_
-- [[Встреча MskDotNet №8 (21 марта 2017 г.)|MskDotNet-8]]: _[[Александр Сурков|Alexander-Surkov]]_, _[[Стас Павлов|Stas-Pavlov]]_, _[[Пётр Тимошевский|Peter-Timoshevsky]]_
+- [[Встреча MskDotNet №8 (21 марта 2017 г.)|MskDotNet-8]]: _[[Александр Сурков|Alexander-Surkov]]_, _[[Стас Павлов|Stanislav-Pavlov]]_, _[[Пётр Тимошевский|Peter-Timoshevsky]]_
 - [[Встреча MskDotNet №7 (21 февраля 2017 г.)|MskDotNet-7]]: _[[Илья Ефимов|Ilya-Efimov]]_, _[[Кирилл Маурин|Kirill-Maurin]]_, _[[Владимир Кошелев|Vladimir-Koshelev]]_
 - [[Встреча MskDotNet №6 (25 января 2017 г.)|MskDotNet-6]]: _[[Андрей Акиньшин|Andrey-Akinshin]]_
 - [[Встреча MskDotNet №5 (7 декабря 2016 г.)|MskDotNet-5]]: _[[Егор Богатов|Egor-Bogatov]]_, _[[Adam Sitnik|Adam-Sitnik]]_

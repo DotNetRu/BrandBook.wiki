@@ -5,7 +5,7 @@
 ## Доклады
 
 - [[Александр Сурков|Alexander-Surkov]] [[««Вещи» в «Интернете вещей»»|Things-of-the-Internet-of-Things]]
-- [[Стас Павлов|Stas-Pavlov]] [[«Построение безопасной архитектуры IoT решений на примере Azure IoT референсной архитектуры»|Building-a-secure-architecture-for-IoT]]
+- [[Стас Павлов|Stanislav-Pavlov]] [[«Построение безопасной архитектуры IoT решений на примере Azure IoT референсной архитектуры»|Building-a-secure-architecture-for-IoT]]
 - [[Пётр Тимошевский|Peter-Timoshevsky]] [[«Industrial IoT на практике»|Industrial-IoT-in-practice]]
 
 ## Место

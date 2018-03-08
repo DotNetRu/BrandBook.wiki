@@ -4,7 +4,7 @@
 
 ---
 
-Доклад представил [[Стас Павлов|Stas-Pavlov]] в рамках [[Встречи MskDotNet №8|MskDotNet-8]].
+Доклад представил [[Стас Павлов|Stanislav-Pavlov]] в рамках [[Встречи MskDotNet №8|MskDotNet-8]].
 
 ## Слайды
 

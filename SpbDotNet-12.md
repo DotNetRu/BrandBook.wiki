@@ -5,7 +5,7 @@
 ## Доклады
 
 - [[Сергей Щегрикович|Sergey-Shchegrikovich]] [[«CoreCLR: Brave new world»|Brave-CoreCLR]]
-- [[Саша Голдштейн|Sasha-Goldshtein]] [[«.NET Garbage Collection Performance Tips»|GC-Tips]]
+- [[Sasha Goldshtein|Sasha-Goldshtein]] [[«.NET Garbage Collection Performance Tips»|GC-Tips]]
 
 ## Место
 

@@ -1,4 +1,4 @@
-﻿# Саша Голдштейн
+﻿# Sasha Goldshtein
 
 [![Photo](./Sasha-Goldshtein/Sasha-Goldshtein-small.jpg)](./Sasha-Goldshtein/Sasha-Goldshtein.jpg)
 

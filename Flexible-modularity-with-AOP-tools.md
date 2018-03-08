@@ -4,7 +4,7 @@
 
 ---
 
-Доклад представил [[Андрей Кирпичёв|Andrei-Kirpichev]] в рамках [[Встречи MskDotNet №13|MskDotNet-13]].
+Доклад представил [[Андрей Кирпичёв|Andrey-Kirpichev]] в рамках [[Встречи MskDotNet №13|MskDotNet-13]].
 
 ## Слайды
 

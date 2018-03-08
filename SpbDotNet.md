@@ -15,7 +15,7 @@
 - [[Встреча SpbDotNet №15 (17 ноября 2016 г.)|SpbDotNet-15]]: _[[Дмитрий Нестерук|Dmitri-Nesteruk]]_, _[[Андрей Акиньшин|Andrey-Akinshin]]_, _[[Михаил Филиппов|Mikhail-Filippov]]_
 - [[Встреча SpbDotNet №14 (15 сентября 2016 г.)|SpbDotNet-14]]: _[[Роман Неволин|Roman-Nevolin]]_, _[[Дмитрий Нестерук|Dmitri-Nesteruk]]_
 - [[Встреча SpbDotNet №13 (23 июля 2016 г.)|SpbDotNet-13]]: _[[Артём Журавлёв|Artem-Zhuravlev]]_, _[[Анатолий Кулаков|Anatoly-Kulakov]]_, _[[Никита Козлов|Nikita-Kozlov]]_, _[[Иван Пащенко|Ivan-Pashchenko]]_, _[[Михаил Щербаков|Mikhail-Shcherbakov]]_
-- [[Встреча SpbDotNet №12 (2 июня 2016 г.)|SpbDotNet-12]]: _[[Сергей Щегрикович|Sergey-Shchegrikovich]]_, _[[Саша Голдштейн|Sasha-Goldshtein]]_
+- [[Встреча SpbDotNet №12 (2 июня 2016 г.)|SpbDotNet-12]]: _[[Сергей Щегрикович|Sergey-Shchegrikovich]]_, _[[Sasha Goldshtein|Sasha-Goldshtein]]_
 - [[Встреча SpbDotNet №11 (20 мая 2016 г.)|SpbDotNet-11]]: _[[Яков Жданов|Yakov-Zhdanov]]_, _[[Владимир Озеров|Vladimir-Ozerov]]_, _[[Павел Тупицын|Pavel-Tupitsin]]_
 - [[Встреча SpbDotNet №10 (2 апреля 2016 г.)|SpbDotNet-10]]: _[[Роман Неволин|Roman-Nevolin]]_, _[[Владимир Кошелев|Vladimir-Koshelev]]_, _[[Валерий Игнатьев|Valery-Ignatyev]]_, _[[Владимир Кочетков|Vladimir-Kochetkov]]_, _[[Александр Шведов|Alexander-Shvedov]]_, _[[Артём Борзилов|Artem-Borzilov]]_, _[[Игорь Лабутин|Igor-Labutin]]_
 - [[Встреча SpbDotNet №9 (9 февраля 2016 г.)|SpbDotNet-9]]: _[[Сергей Шкредов|Sergey-Shkredov]]_, _[[Сергей Балтийский|Sergey-Baltiyskiy]]_

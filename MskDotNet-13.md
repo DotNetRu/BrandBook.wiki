@@ -4,7 +4,7 @@
 
 ## Доклады
 
-- [[Андрей Кирпичёв|Andrei-Kirpichev]] [[«Гибкая модульность инструментами АОП»|Flexible-modularity-with-AOP-tools]]
+- [[Андрей Кирпичёв|Andrey-Kirpichev]] [[«Гибкая модульность инструментами АОП»|Flexible-modularity-with-AOP-tools]]
 - [[Даниил Соколюк|Daniel-Sokoluk]] [[«ReactJS.NET — опыт рендеринга на сервере »|ReactJSDotNET-experience-of-server-rendering]]
 
 ## Место
