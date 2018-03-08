@@ -14,3 +14,7 @@
 
 [![Слайды](https://cdn.slidesharecdn.com/ss_thumbnails/igor-labutin-collecting-data-in-net-171224181354-thumbnail-4.jpg?cb=1514139294)](https://www.slideshare.net/SpbDotNet/net-84856032)
 
+## Видео
+
+[![Видео](https://i.ytimg.com/vi/wVZhlsYQkf8/sddefault.jpg)](https://www.youtube.com/watch?v=wVZhlsYQkf8)
+

@@ -9,3 +9,4 @@ http://www.arcadia.spb.ru/
 ## Встречи
 
 - [[Встреча SpbDotNet №24 (23 ноября 2017 г.)|SpbDotNet-24]]
+- [[Встреча SpbDotNet №27 (28 февраля 2018 г.)|SpbDotNet-27]]

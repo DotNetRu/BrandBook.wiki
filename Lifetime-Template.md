@@ -14,3 +14,7 @@
 
 [![Слайды](https://cdn.slidesharecdn.com/ss_thumbnails/stanislav-sidristy-lifetime-template-171224180848-thumbnail-4.jpg?cb=1514138999)](https://www.slideshare.net/SpbDotNet/lifetime-disposing)
 
+## Видео
+
+[![Видео](https://i.ytimg.com/vi/F5oOYKTFpcQ/sddefault.jpg)](https://www.youtube.com/watch?v=F5oOYKTFpcQ)
+
