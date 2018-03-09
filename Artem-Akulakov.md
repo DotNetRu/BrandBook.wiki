@@ -6,6 +6,10 @@
 
 Senior .NET Engineer в компании Tickeron.
 
+## Контакты
+
+- GitHub: https://github.com/0xffAA
+
 ## Доклады
 
 - [[F# for Data Analysis|FSharp-for-Data-Analysis]] (18 ноября 2017 г.)

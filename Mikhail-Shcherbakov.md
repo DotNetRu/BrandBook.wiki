@@ -10,6 +10,7 @@
 
 - Twitter: https://twitter.com/yu5k3
 - Хабрахабр: https://habrahabr.ru/users/yu5k3
+- GitHub: https://github.com/yuske
 
 ## Доклады
 

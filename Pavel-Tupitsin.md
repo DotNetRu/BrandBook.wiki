@@ -9,6 +9,7 @@
 ## Контакты
 
 - Блог: https://ptupitsyn.github.io/
+- GitHub: https://github.com/ptupitsyn
 
 ## Доклады
 

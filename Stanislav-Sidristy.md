@@ -9,6 +9,7 @@
 ## Контакты
 
 - Хабрахабр: https://habrahabr.ru/users/sidristij/
+- GitHub: https://github.com/sidristij
 
 ## Доклады
 
