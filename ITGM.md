@@ -14,3 +14,4 @@ IT Global Meetup — это ежеквартальное мероприятие,
 - [[Встреча SpbDotNet №13 (23 июля 2016 г.)|SpbDotNet-13]]
 - [[Встреча SpbDotNet №16 (3 декабря 2016 г.)|SpbDotNet-16]]
 - [[Встреча SpbDotNet №20 (14 мая 2017 г.)|SpbDotNet-20]]
+- [[Встреча SpbDotNet №28 (17 марта 2018 г.)|SpbDotNet-28]]

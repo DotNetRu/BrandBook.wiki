@@ -19,3 +19,4 @@
 - [[В поисках парадигмы|In-search-of-paradigm]] (3 декабря 2016 г.)
 - [[Функциональные трюки для вашего объектно-ориентированного кода|Functional-tricks-for-OO-code]] (14 мая 2017 г.)
 - [[Провайдеры типов без боли и магии|Type-Providers-without-Pain-and-Magic]] (23 ноября 2017 г.)
+- [[Многоликий Machine Learning|Manyfaced-Machine-Learning]] (17 марта 2018 г.)

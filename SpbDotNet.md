@@ -1,5 +1,7 @@
 ﻿## Встречи
 
+- [[Встреча SpbDotNet №29 (20 марта 2018 г.)|SpbDotNet-29]]: _[[Ромуальд Здебский|Roman-Zdebskiy]]_, _[[Денис Кретов|Denis-Kretov]]_
+- [[Встреча SpbDotNet №28 (17 марта 2018 г.)|SpbDotNet-28]]: _[[Роман Неволин|Roman-Nevolin]]_, _[[Семён Григорьев|Semyon-Grigoriev]]_, _[[Кирилл Полетаев|Kirill-Poletaev]]_, _[[Тулеген Кобдиков|Tulegen-Kobdikov]]_
 - [[Встреча SpbDotNet №27 (28 февраля 2018 г.)|SpbDotNet-27]]: _[[Станислав Флусов|Stanislav-Flusov]]_, _[[Егор Гришечко|Egor-Grishechko]]_
 - [[Встреча SpbDotNet №26 (31 января 2018 г.)|SpbDotNet-26]]: _[[Слава Бобик|Vyacheslav-Bobik]]_, _[[Павел Федотовский|Pavel-Fedotovsky]]_
 - [[Встреча SpbDotNet №25 (19 декабря 2017 г.)|SpbDotNet-25]]: _[[Станислав Сидристый|Stanislav-Sidristy]]_, _[[Игорь Лабутин|Igor-Labutin]]_
@@ -30,4 +32,4 @@
 
 ## Друзья
 
-[![DotNext](./Friends/DotNext-small.png)](./DotNext) [![JetBrains](./Friends/JetBrains-small.png)](./JetBrains) [![IT Global Meetup](./Friends/ITGM-small.png)](./ITGM) [![EPAM](./Friends/EPAM-small.png)](./EPAM) [![DataArt](./Friends/DataArt-small.png)](./DataArt) [![Luxoft](./Friends/Luxoft-small.png)](./Luxoft) [![Тинькофф](./Friends/Tinkoff-small.png)](./Tinkoff) [![Intermedia](./Friends/Intermedia-small.png)](./Intermedia) [![Arcadia](./Friends/Arcadia-small.png)](./Arcadia) [![EMC](./Friends/EMC-small.png)](./EMC) [![Selectel](./Friends/Selectel-small.png)](./Selectel) [![SEMrush](./Friends/SEMrush-small.png)](./SEMrush)
+[![DotNext](./Friends/DotNext-small.png)](./DotNext) [![JetBrains](./Friends/JetBrains-small.png)](./JetBrains) [![IT Global Meetup](./Friends/ITGM-small.png)](./ITGM) [![Microsoft Corporation](./Friends/Microsoft-small.png)](./Microsoft) [![EPAM](./Friends/EPAM-small.png)](./EPAM) [![DataArt](./Friends/DataArt-small.png)](./DataArt) [![Luxoft](./Friends/Luxoft-small.png)](./Luxoft) [![Intermedia](./Friends/Intermedia-small.png)](./Intermedia) [![Arcadia](./Friends/Arcadia-small.png)](./Arcadia) [![Тинькофф](./Friends/Tinkoff-small.png)](./Tinkoff) [![EMC](./Friends/EMC-small.png)](./EMC) [![Selectel](./Friends/Selectel-small.png)](./Selectel) [![SEMrush](./Friends/SEMrush-small.png)](./SEMrush)
