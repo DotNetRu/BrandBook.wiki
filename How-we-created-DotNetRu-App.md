@@ -15,7 +15,7 @@
 
 ## Слайды
 
-[![Слайды](https://cdn.slidesharecdn.com/ss_thumbnails/dotnetruapp-180201183120-thumbnail-4.jpg?cb=1517509901)](https://www.slideshare.net/SpbDotNet/dotnetru-xamarinforms)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/51501326f93d47889cc730e5076178d5/slide_0.jpg)](https://speakerdeck.com/dotnetru/paviel-fiedotovskii-kak-my-razrabatyvali-prilozhieniie-dlia-dotnetru-na-xamarin-dot-forms)
 
 ## Видео
 

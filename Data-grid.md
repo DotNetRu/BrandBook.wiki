@@ -13,7 +13,7 @@
 
 ## Слайды
 
-[![Слайды](https://cdn.slidesharecdn.com/ss_thumbnails/2016-05-dotnet-usergroup-160613100835-thumbnail-4.jpg?cb=1465812801)](http://www.slideshare.net/yu5k3/inmemory-data-grid)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/930825c00c0a43928b9038d0fac30350/slide_0.jpg)](https://speakerdeck.com/dotnetru/iakov-zhdanov-znakomstvo-s-in-memory-data-grid)
 
 ## Видео
 

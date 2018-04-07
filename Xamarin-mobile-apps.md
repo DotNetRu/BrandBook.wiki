@@ -8,7 +8,7 @@
 
 ## Слайды
 
-[![Слайды](https://cdn.slidesharecdn.com/ss_thumbnails/xamarin-150827171933-lva1-app6891-thumbnail-4.jpg?cb=1440696436)](http://www.slideshare.net/yu5k3/xamarin-52144250)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/5de923e373f04c82b8b7727946e0c3a5/slide_0.jpg)](https://speakerdeck.com/dotnetru/vsievolod-ivanov-razrabotka-mobil-nykh-prilozhienii-na-s-number-s-ispol-zovaniiem-xamarin)
 
 ## Видео
 

@@ -8,5 +8,5 @@
 
 ## Слайды
 
-[![Слайды](https://cdn.slidesharecdn.com/ss_thumbnails/microsofttechsandmoderntrends-171015182807-thumbnail-4.jpg?cb=1508092356)](https://www.slideshare.net/SpbDotNet/microsoft-80832808)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/f762ec7d3a854b3394642556addd3c86/slide_0.jpg)](https://speakerdeck.com/dotnetru/sierghiei-liovkin-tiekhnologhii-microsoft-dlia-aktual-nykh-triendov)
 

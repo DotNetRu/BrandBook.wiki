@@ -8,7 +8,7 @@
 
 ## Слайды
 
-[![Слайды](https://cdn.slidesharecdn.com/ss_thumbnails/wcf-160407161225-thumbnail-4.jpg?cb=1460045588)](http://www.slideshare.net/yu5k3/wcf-60618162)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/c3a612cbcc6f4f81857c02d6873180e1/slide_0.jpg)](https://speakerdeck.com/dotnetru/ighor-labutin-wcf-udobno-ili-probliemno)
 
 ## Видео
 

@@ -8,7 +8,7 @@
 
 ## Слайды
 
-[![Слайды](https://cdn.slidesharecdn.com/ss_thumbnails/restfulapi-160912115722-thumbnail-4.jpg?cb=1473681458)](https://www.slideshare.net/yuliafast/restful-api-net)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/91011f688fef4b8780649e99c5bf5dbc/slide_0.jpg)](https://speakerdeck.com/dotnetru/iuliia-tsisyk-restful-api-v-vashiem-net-prilozhienii-kak-zachiem-i-pochiemu)
 
 ## Видео
 

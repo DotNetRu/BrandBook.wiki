@@ -12,7 +12,7 @@
 
 ## Слайды
 
-[![Слайды](https://cdn.slidesharecdn.com/ss_thumbnails/memorymodel-170212162712-thumbnail-4.jpg?cb=1486916892)](http://www.slideshare.net/SpbDotNet/net-72058691)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/3b02e3d662b64ef282275c66667b95e2/slide_0.jpg)](https://speakerdeck.com/dotnetru/valierii-pietrov-modiel-pamiati-net)
 
 ## Видео
 

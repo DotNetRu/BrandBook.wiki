@@ -12,7 +12,7 @@
 
 ## Слайды
 
-[![Слайды](https://cdn.slidesharecdn.com/ss_thumbnails/structuredlogging-160128052654-thumbnail-4.jpg?cb=1453958925)](http://www.slideshare.net/yu5k3/structured-logging)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/4dcffa72355141b082a43ce5b74f225f/slide_0.jpg)](https://speakerdeck.com/dotnetru/anatolii-kulakov-structured-logging)
 
 ## Видео
 

@@ -8,7 +8,7 @@
 
 ## Слайды
 
-[![Слайды](https://cdn.slidesharecdn.com/ss_thumbnails/msk-meetup-161017081948-thumbnail-4.jpg?cb=1476692441)](http://www.slideshare.net/yuliafast/c-67275343)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/658451cfd73b4ae18709e42f90e4cfc0/slide_0.jpg)](https://speakerdeck.com/dotnetru/il-ia-fofanov-obrabotka-oshibok-v-c-number)
 
 ## Видео
 

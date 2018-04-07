@@ -8,7 +8,7 @@
 
 ## Слайды
 
-[![Слайды](https://cdn.slidesharecdn.com/ss_thumbnails/dotnext-restfulapi-rus-last-151229200114-thumbnail-4.jpg?cb=1451419658)](http://www.slideshare.net/yu5k3/restful-api-best-practices-versioning-design-documentation)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/dae418f4ab62411d9b80cab60efaaf6f/slide_0.jpg)](https://speakerdeck.com/dotnetru/viachieslav-mikhailov-podkhody-k-proiektirovaniiu-restful-api)
 
 ## Видео
 

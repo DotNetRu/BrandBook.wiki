@@ -8,5 +8,5 @@
 
 ## Слайды
 
-[![Слайды](https://cdn.slidesharecdn.com/ss_thumbnails/optimizationandprofilingbasicsofdotnetapps-171015182912-thumbnail-4.jpg?cb=1508092356)](https://www.slideshare.net/SpbDotNet/net-80832833)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/704a45fbdd1f4249b39cb04d36ad063b/slide_0.jpg)](https://speakerdeck.com/dotnetru/alieksandr-saitov-osnovy-profilirovaniia-i-optimizatsii-prilozhienii-v-net)
 

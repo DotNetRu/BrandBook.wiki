@@ -8,7 +8,7 @@
 
 ## Слайды
 
-[![Слайды](https://cdn.slidesharecdn.com/ss_thumbnails/presentationf-170824063729-thumbnail-4.jpg?cb=1503556812)](https://www.slideshare.net/EliasFofanov/net-79112642)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/cdfb0c44b098434fb6f68e8b0722abb3/slide_0.jpg)](https://speakerdeck.com/dotnetru/dienis-davydov-krossplatformiennyie-instrumienty-sierviernoi-razrabotki-net)
 
 ## Видео
 

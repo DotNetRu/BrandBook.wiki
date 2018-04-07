@@ -12,5 +12,5 @@
 
 ## Слайды
 
-[![Слайды](https://cdn.slidesharecdn.com/ss_thumbnails/mskdotnet6-170126180954-thumbnail-4.jpg?cb=1485454267)](http://www.slideshare.net/AndreyAkinshin/net-25012017)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/09a28a6250f04924b297312fea7af1f1/slide_0.jpg)](https://speakerdeck.com/dotnetru/andriei-akin-shin-tieoriia-i-praktika-net-bienchmarkingha-2)
 

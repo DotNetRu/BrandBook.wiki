@@ -8,7 +8,7 @@
 
 ## Слайды
 
-[![Слайды](https://cdn.slidesharecdn.com/ss_thumbnails/goodideasinprogramminglanguages-170618094125-thumbnail-4.jpg?cb=1497778923)](https://www.slideshare.net/DmitriNesteruk/good-ideas-in-programming-languages)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/b7fb6c174f2c4c94accb8fdbe3c176e5/slide_0.jpg)](https://speakerdeck.com/dotnetru/dmitrii-niestieruk-khoroshiie-idiei-v-sovriemiennykh-iazykakh-proghrammirovaniia)
 
 ## Видео
 

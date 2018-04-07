@@ -8,5 +8,5 @@
 
 ## Слайды
 
-[![Слайды](https://cdn.slidesharecdn.com/ss_thumbnails/dotanetologia-170517181614-thumbnail-4.jpg?cb=1495045348)](https://www.slideshare.net/SpbDotNet/2017-76067178)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/255afe1c030e48b692f5670292f1de79/slide_0.jpg)](https://speakerdeck.com/dotnetru/anatolii-kulakov-dotanietologhiia-spb-2017)
 

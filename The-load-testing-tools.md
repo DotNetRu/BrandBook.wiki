@@ -8,7 +8,7 @@
 
 ## Слайды
 
-[![Слайды](https://cdn.slidesharecdn.com/ss_thumbnails/wcfloadtest-170824063735-thumbnail-4.jpg?cb=1503556814)](https://www.slideshare.net/EliasFofanov/ss-79112646)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/9f8b6cff8e3349a399cd91c2e0a89313/slide_0.jpg)](https://speakerdeck.com/dotnetru/viachieslav-smirnov-instrumienty-naghruzochnogho-tiestirovaniia)
 
 ## Видео
 

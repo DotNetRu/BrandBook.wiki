@@ -12,7 +12,7 @@
 
 ## Слайды
 
-[![Слайды](https://cdn.slidesharecdn.com/ss_thumbnails/stanislav-sidristy-lifetime-template-171224180848-thumbnail-4.jpg?cb=1514138999)](https://www.slideshare.net/SpbDotNet/lifetime-disposing)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/d0f11d0ec9f74ec3bfc4f0c0038f0d91/slide_0.jpg)](https://speakerdeck.com/dotnetru/stanislav-sidristyi-shablon-lifetime-dlia-slozhnogho-disposing)
 
 ## Видео
 

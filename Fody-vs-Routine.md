@@ -8,7 +8,7 @@
 
 ## Слайды
 
-[![Слайды](https://cdn.slidesharecdn.com/ss_thumbnails/konstantin-vasilievfody-vs-routine-180301071238-thumbnail-4.jpg?cb=1519888438)](https://www.slideshare.net/SpbDotNet/fody)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/2b0fe24c4ec243cab8f85e8d2871bc20/slide_0.jpg)](https://speakerdeck.com/dotnetru/konstantin-vasil-iev-fody-protiv-rutiny)
 
 ## Видео
 

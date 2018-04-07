@@ -8,5 +8,5 @@
 
 ## Слайды
 
-[![Слайды](https://cdn.slidesharecdn.com/ss_thumbnails/artemzhuravlev-it-global-july-23-160903155905-thumbnail-4.jpg?cb=1472918467)](http://www.slideshare.net/SpbDotNet/oauth-net)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/2754a91919ec4ae9865f4001e0f0d294/slide_0.jpg)](https://speakerdeck.com/dotnetru/artiom-zhuravliov-oauth-dlia-net)
 

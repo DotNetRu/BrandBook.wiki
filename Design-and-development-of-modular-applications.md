@@ -8,7 +8,7 @@
 
 ## Слайды
 
-[![Слайды](https://cdn.slidesharecdn.com/ss_thumbnails/modularity-170301100223-thumbnail-4.jpg?cb=1488362603)](https://www.slideshare.net/yuliafast/ss-72689066)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/0a2faa89a5f2482e841685f705fd870f/slide_0.jpg)](https://speakerdeck.com/dotnetru/kirill-maurin-proiektirovaniie-i-razrabotka-modul-nykh-prilozhienii)
 
 ## Видео
 

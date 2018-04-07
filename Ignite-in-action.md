@@ -8,7 +8,7 @@
 
 ## Слайды
 
-[![Слайды](https://cdn.slidesharecdn.com/ss_thumbnails/apacheignite-160613101649-thumbnail-4.jpg?cb=1465813093)](http://www.slideshare.net/yu5k3/apache-ignitenet)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/fe14c2db170b46fdab641338ae21d59e/slide_0.jpg)](https://speakerdeck.com/dotnetru/paviel-tupitsyn-apache-ignite-dot-net-v-dieistvii)
 
 ## Видео
 

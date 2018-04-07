@@ -10,7 +10,7 @@
 
 ## Слайды
 
-[![Слайды](https://cdn.slidesharecdn.com/ss_thumbnails/sandboxingdotnetclr-151220144621-thumbnail-4.jpg?cb=1450623216)](http://www.slideshare.net/yu5k3/sandboxing-in-net-clr-56315313)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/50a4e6b7b6a94f71a514eaef017bebe4/slide_0.jpg)](https://speakerdeck.com/dotnetru/mikhail-shchierbakov-sandboxing-in-net-clr)
 
 ## Видео
 

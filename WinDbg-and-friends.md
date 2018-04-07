@@ -8,7 +8,7 @@
 
 ## Слайды
 
-[![Слайды](https://cdn.slidesharecdn.com/ss_thumbnails/windbg-160815111042-thumbnail-4.jpg?cb=1471259701)](https://www.slideshare.net/yu5k3/windbg-65001941)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/5f7f3af0f4864f86ab8d5226cb6add53/slide_0.jpg)](https://speakerdeck.com/dotnetru/mikhail-shchierbakov-windbg-i-sotovarishchi)
 
 ## Видео
 

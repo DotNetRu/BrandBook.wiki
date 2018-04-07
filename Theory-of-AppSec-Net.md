@@ -8,7 +8,7 @@
 
 ## Слайды
 
-[![Слайды](https://cdn.slidesharecdn.com/ss_thumbnails/anexceptionallysimpletheoryofappsec-150627142202-lva1-app6892-thumbnail-4.jpg?cb=1435415345)](http://www.slideshare.net/yu5k3/an-exceptionally-simple-theory-of-appsec-net)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/ece1c2faa17a40b38e1bdcdc1f8d6f3b/slide_0.jpg)](https://speakerdeck.com/dotnetru/vladimir-kochietkov-tieoriia-application-security-net)
 
 ## Видео
 

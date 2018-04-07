@@ -12,7 +12,7 @@
 
 ## Слайды
 
-[![Слайды](https://cdn.slidesharecdn.com/ss_thumbnails/slides-160403133922-thumbnail-4.jpg?cb=1459694220)](http://www.slideshare.net/ssuser939466/net-60406933)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/4d415ea7801145eba22cf5150ea2db07/slide_0.jpg)](https://speakerdeck.com/dotnetru/roman-nievolin-mashinnoie-obuchieniie-na-platformie-net)
 
 ## Видео
 

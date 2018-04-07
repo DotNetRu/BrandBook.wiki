@@ -8,7 +8,7 @@
 
 ## Слайды
 
-[![Слайды](https://cdn.slidesharecdn.com/ss_thumbnails/theory-and-practice-of-formal-languages-parsing-slides-171028172131-thumbnail-4.jpg?cb=1509211325)](https://www.slideshare.net/MskDotNet/ss-81322013)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/ca5e196f45f84258ab44f28f43be9be3/slide_0.jpg)](https://speakerdeck.com/dotnetru/ivan-kochurkin-tieoriia-i-praktika-parsingha-formal-nykh-iazykov)
 
 ## Видео
 

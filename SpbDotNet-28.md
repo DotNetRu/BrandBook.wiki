@@ -6,7 +6,7 @@
 
 - [[Роман Неволин|Roman-Nevolin]] [[«Многоликий Machine Learning»|Manyfaced-Machine-Learning]]
 - [[Семён Григорьев|Semyon-Grigoriev]] [[«Теория формальных языков — это не только написание парсеров»|Theory-of-Formal-Languages-is-Not-only-about-Writing-Parsers]]
-- [[Кирилл Полетаев|Kirill-Poletaev]] [[«LXC/LXD или как мы переводили легаси проект на контейнеры»|LXC-LXC-Legacy-Project-to-Containers]]
+- [[Кирилл Полетаев|Kirill-Poletaev]] [[«LXC/LXD или как мы переводили легаси проект на контейнеры»|LXC-LXD-Legacy-Project-to-Containers]]
 - [[Тулеген Кобдиков|Tulegen-Kobdikov]] [[«Dictionary First – альтернативный подход доступа к данным»|Dictionary-First-Data-Access]]
 
 ## Место

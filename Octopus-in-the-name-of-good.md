@@ -8,5 +8,5 @@
 
 ## Слайды
 
-[![Слайды](https://cdn.slidesharecdn.com/ss_thumbnails/octopus-in-the-name-of-good-161211184935-thumbnail-4.jpg?cb=1481482197)](http://www.slideshare.net/SpbDotNet/octopus-deploy)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/1488cd45420a4532a0c601f8454e532e/slide_0.jpg)](https://speakerdeck.com/dotnetru/anatolii-kulakov-octopus-deploy-vo-imia-dobra)
 

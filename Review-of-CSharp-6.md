@@ -8,7 +8,7 @@
 
 ## Слайды
 
-[![Слайды](https://cdn.slidesharecdn.com/ss_thumbnails/whatsnewincsharp6-150827171329-lva1-app6892-thumbnail-4.jpg?cb=1440696431)](http://www.slideshare.net/yu5k3/whats-new-in-c-6-52144075)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/a0eb7859d60b40ea9c83b2d20c6131c0/slide_0.jpg)](https://speakerdeck.com/dotnetru/dmitrii-niestieruk-obzor-c-number-6)
 
 ## Видео
 

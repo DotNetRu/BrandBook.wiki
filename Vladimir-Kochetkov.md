@@ -14,3 +14,4 @@ Team Lead и Security Researcher в компании Positive Technologies. Пр
 
 - [[Теория Application Security .NET|Theory-of-AppSec-Net]] (25 июня 2015 г.)
 - [[Круглый стол по вопросам анализа кода|Round-table-code-analysis]] (2 апреля 2016 г.)
+- [[OWASP Top 10 для .NET|OWASP-TOP-10-for-NET]] (16 декабря 2017 г.)

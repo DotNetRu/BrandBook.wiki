@@ -8,7 +8,7 @@
 
 ## Слайды
 
-[![Слайды](https://cdn.slidesharecdn.com/ss_thumbnails/dlr-151016084325-lva1-app6891-thumbnail-4.jpg?cb=1444985264)](http://www.slideshare.net/yu5k3/dlr-54012646)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/333b22c6dfbd4e4d8602a55ab7d41d4b/slide_0.jpg)](https://speakerdeck.com/dotnetru/ighor-iakovliev-kak-eto-rabotaiet-dlr)
 
 ## Видео
 

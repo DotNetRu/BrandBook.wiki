@@ -8,5 +8,5 @@
 
 ## Слайды
 
-[![Слайды](https://cdn.slidesharecdn.com/ss_thumbnails/syntacticsugarofcsharp-171015183133-thumbnail-4.jpg?cb=1508092357)](https://www.slideshare.net/SpbDotNet/c-80832886)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/5c2b9899db244cb39289c197b5b07aae/slide_0.jpg)](https://speakerdeck.com/dotnetru/dmitrii-vierieskun-sintaksichieskii-sakhar-c-number)
 

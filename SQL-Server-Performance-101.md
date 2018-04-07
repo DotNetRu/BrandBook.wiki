@@ -10,7 +10,7 @@
 
 ## Слайды
 
-[![Слайды](https://cdn.slidesharecdn.com/ss_thumbnails/netcommunitysql-161211144853-thumbnail-4.jpg?cb=1481467758)](http://www.slideshare.net/SpbDotNet/sql-server-performance-101)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/bcd009a9a03044d288a66315bcb1c45f/slide_0.jpg)](https://speakerdeck.com/dotnetru/alieksandr-shieliomin-sql-server-performance-101)
 
 ## Видео
 

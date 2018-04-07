@@ -10,3 +10,11 @@
 
 Доклад представил [[Ромуальд Здебский|Roman-Zdebskiy]] в рамках [[Встречи SpbDotNet №29|SpbDotNet-29]].
 
+## Слайды
+
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/c61d6db41a504997ac8ac25a03bcfecf/slide_0.jpg)](https://speakerdeck.com/dotnetru/romual-d-zdiebskii-chto-intieriesnogho-iest-u-microsoft-dlia-mobil-noi-razrabotki-v-2018-ghodu)
+
+## Видео
+
+[![Видео](https://i.ytimg.com/vi/LltFUkWDxoQ/sddefault.jpg)](https://www.youtube.com/watch?v=LltFUkWDxoQ)
+

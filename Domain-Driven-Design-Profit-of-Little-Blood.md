@@ -8,7 +8,7 @@
 
 ## Слайды
 
-[![Слайды](https://cdn.slidesharecdn.com/ss_thumbnails/ddd-171015165720-thumbnail-4.jpg?cb=1508092354)](https://www.slideshare.net/SpbDotNet/domain-driven-design-80830637)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/e96980fd146543ffa1ccd1dffe4050ee/slide_0.jpg)](https://speakerdeck.com/dotnetru/alieksiei-mierson-domain-driven-design-profit-maloi-krov-iu)
 
 ## Видео
 

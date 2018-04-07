@@ -8,5 +8,5 @@
 
 ## Слайды
 
-[![Слайды](https://cdn.slidesharecdn.com/ss_thumbnails/random-170324074807-thumbnail-4.jpg?cb=1490341715)](https://www.slideshare.net/MskDotNet/ss-73579592)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/d0bb1efe5b7149f6b6d12ba791bc4769/slide_0.jpg)](https://speakerdeck.com/dotnetru/alieksandr-surkov-vieshchi-v-intiernietie-vieshchiei)
 

@@ -12,4 +12,4 @@ DevOps в душе, Full Stack на практике, автор методол�
 
 ## Доклады
 
-- [[LXC/LXD или как мы переводили легаси проект на контейнеры|LXC-LXC-Legacy-Project-to-Containers]] (17 марта 2018 г.)
+- [[LXC/LXD или как мы переводили легаси проект на контейнеры|LXC-LXD-Legacy-Project-to-Containers]] (17 марта 2018 г.)

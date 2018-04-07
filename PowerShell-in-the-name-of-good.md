@@ -11,5 +11,5 @@
 
 ## Слайды
 
-[![Слайды](https://cdn.slidesharecdn.com/ss_thumbnails/powershell-in-the-name-of-good-160903161222-thumbnail-4.jpg?cb=1472919226)](http://www.slideshare.net/SpbDotNet/windows-powershell-65660441)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/5376e9e716e0424b8873b09d0cc111dc/slide_0.jpg)](https://speakerdeck.com/dotnetru/anatolii-kulakov-windows-powershell-vo-imia-dobra)
 

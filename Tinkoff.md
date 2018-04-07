@@ -10,3 +10,4 @@ https://www.tinkoff.ru/
 
 - [[Встреча MskDotNet №11 (20 июня 2017 г.)|MskDotNet-11]]
 - [[Встреча SpbDotNet №22 (27 июля 2017 г.)|SpbDotNet-22]]
+- [[Встреча MskDotNet №16 (19 декабря 2017 г.)|MskDotNet-16]]

@@ -10,7 +10,7 @@
 
 ## Слайды
 
-[![Слайды](https://cdn.slidesharecdn.com/ss_thumbnails/mythbusters-161217203450-thumbnail-4.jpg?cb=1482007160)](https://www.slideshare.net/yu5k3/mythbusters-web-application-security)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/08daf4fd27444836a697661a2d476c7d/slide_0.jpg)](https://speakerdeck.com/dotnetru/mikhail-shchierbakov-razrushitieli-lieghiend-web-biezopasnost)
 
 ## Видео
 

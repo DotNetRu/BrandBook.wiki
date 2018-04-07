@@ -4,7 +4,7 @@
 
 Работает в компании [WaveAccess](http://www.waveaccess.ru/)
 
-
+Разработчик в компании WaveAccess.
 
 ## Контакты
 

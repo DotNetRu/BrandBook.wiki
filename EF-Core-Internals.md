@@ -8,5 +8,5 @@
 
 ## Слайды
 
-[![Слайды](https://cdn.slidesharecdn.com/ss_thumbnails/insideefcore-170402155512-thumbnail-4.jpg?cb=1491148547)](https://www.slideshare.net/SpbDotNet/ef-core-74186664)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/381970fce67842d6a828947851b559db/slide_0.jpg)](https://speakerdeck.com/dotnetru/andriei-tieriekhov-vnutriennieie-ustroistvo-ef-core)
 

@@ -10,7 +10,7 @@
 
 ## Слайды
 
-[![Слайды](https://cdn.slidesharecdn.com/ss_thumbnails/projectrider-160407155401-thumbnail-4.jpg?cb=1460044686)](http://www.slideshare.net/yu5k3/project-rider)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/d5bb074acc5e4ce68298a6ed2d2d94fa/slide_0.jpg)](https://speakerdeck.com/dotnetru/sierghiei-shkriedov-project-rider)
 
 ## Видео
 

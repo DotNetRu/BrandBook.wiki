@@ -8,5 +8,9 @@
 
 ## Слайды
 
-[![Слайды](https://cdn.slidesharecdn.com/ss_thumbnails/blockchain-180301071605-thumbnail-4.jpg?cb=1519888598)](https://www.slideshare.net/SpbDotNet/ss-89251416)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/68599aedb2364d21b071e1586d5c934f/slide_0.jpg)](https://speakerdeck.com/dotnetru/ieghor-grishiechko-u-vas-naidiotsia-minutka-chtoby-poghovorit-o-blokchieinie)
+
+## Видео
+
+[![Видео](https://i.ytimg.com/vi/gzTzjyYDn5A/sddefault.jpg)](https://www.youtube.com/watch?v=gzTzjyYDn5A)
 

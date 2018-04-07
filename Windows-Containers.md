@@ -8,7 +8,7 @@
 
 ## Слайды
 
-[![Слайды](https://cdn.slidesharecdn.com/ss_thumbnails/ws2016containersitglobalmeetup9spb-161211144623-thumbnail-4.jpg?cb=1481467679)](http://www.slideshare.net/SpbDotNet/windows-microsoft-azure-onpremise)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/1b1b67e0b2334c8ab2e97250d7a740b0/slide_0.jpg)](https://speakerdeck.com/dotnetru/alieksandr-shapoval-kontieiniery-windows-v-microsoft-azure-i-on-premise)
 
 ## Видео
 

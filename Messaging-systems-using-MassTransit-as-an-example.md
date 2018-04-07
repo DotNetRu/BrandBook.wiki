@@ -10,7 +10,7 @@
 
 ## Слайды
 
-[![Слайды](https://cdn.slidesharecdn.com/ss_thumbnails/messaging-mt-161017082114-thumbnail-4.jpg?cb=1476692512)](http://www.slideshare.net/yuliafast/masstransit)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/a8d5a22a80e742a59c2460f153249ee8/slide_0.jpg)](https://speakerdeck.com/dotnetru/iakov-povar-sistiemy-obmiena-soobshchieniiami-na-primierie-masstransit)
 
 ## Видео
 

@@ -8,7 +8,7 @@
 
 ## Слайды
 
-[![Слайды](https://cdn.slidesharecdn.com/ss_thumbnails/designpatternobservations-170618093054-thumbnail-4.jpg?cb=1497778358)](https://www.slideshare.net/DmitriNesteruk/design-pattern-observations)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/5f9f7989b36e4ca9be2b968af4c62cc5/slide_0.jpg)](https://speakerdeck.com/dotnetru/dmitrii-niestieruk-intieriesnyie-podkhody-v-riealizatsii-pattiernov-proiektirovaniia-v-c-number)
 
 ## Видео
 

@@ -8,7 +8,7 @@
 
 ## Слайды
 
-[![Слайды](https://cdn.slidesharecdn.com/ss_thumbnails/uwp-talk-170805184458-thumbnail-4.jpg?cb=1501958785)](https://www.slideshare.net/SpbDotNet/uwp-78596016)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/79c9bea2ca8e4117bb06d3e0658dd2f5/slide_0.jpg)](https://speakerdeck.com/dotnetru/nikita-kamienskii-iest-li-zhizn-s-uwp)
 
 ## Видео
 

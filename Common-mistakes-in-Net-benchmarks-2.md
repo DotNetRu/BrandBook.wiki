@@ -12,7 +12,7 @@
 
 ## Слайды
 
-[![Слайды](https://cdn.slidesharecdn.com/ss_thumbnails/presentation-151123152200-lva1-app6892-thumbnail-4.jpg?cb=1448292391)](http://www.slideshare.net/yu5k3/net-55421533)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/3eadafe002da4000808bc596d63bda58/slide_0.jpg)](https://speakerdeck.com/dotnetru/andriei-akin-shin-rasprostranionnyie-oshibki-otsienki-proizvoditiel-nosti-net-prilozhienii-2)
 
 ## Видео
 

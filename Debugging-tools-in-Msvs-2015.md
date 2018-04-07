@@ -8,7 +8,7 @@
 
 ## Слайды
 
-[![Слайды](https://cdn.slidesharecdn.com/ss_thumbnails/vs2015diagnosticdebuggingtools-150827172214-lva1-app6891-thumbnail-4.jpg?cb=1440696438)](http://www.slideshare.net/yu5k3/visual-studio-2015-diagnostic-and-debugging-tools)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/7a2196459e2842e7a2102959a20e43cb/slide_0.jpg)](https://speakerdeck.com/dotnetru/mikhail-shchierbakov-novyie-vozmozhnosti-diaghnostiki-i-otladki-v-visual-studio-2015)
 
 ## Видео
 

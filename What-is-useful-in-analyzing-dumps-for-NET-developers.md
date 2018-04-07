@@ -12,7 +12,7 @@
 
 ## Слайды
 
-[![Слайды](https://cdn.slidesharecdn.com/ss_thumbnails/windbgv2-161115095002-thumbnail-4.jpg?cb=1479203576)](https://www.slideshare.net/yuliafast/net-68988751)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/a209d42859d445f8af978b8c45ff003e/slide_0.jpg)](https://speakerdeck.com/dotnetru/alieksandr-romanov-chto-polieznogho-v-razborie-dampov-dlia-net-razrabotchikov)
 
 ## Видео
 

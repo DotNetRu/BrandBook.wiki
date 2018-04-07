@@ -10,7 +10,7 @@
 
 ## Слайды
 
-[![Слайды](https://cdn.slidesharecdn.com/ss_thumbnails/desktop-review1-161115095316-thumbnail-4.jpg?cb=1479203620)](http://www.slideshare.net/yuliafast/desktop-68988869/)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/f5842ccaf3cc43c8a8fe7ace063e1911/slide_0.jpg)](https://speakerdeck.com/dotnetru/sierghiei-sientsov-priiemy-optimizatsii-desktop-prilozhienii)
 
 ## Видео
 

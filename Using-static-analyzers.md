@@ -1,6 +1,6 @@
 ﻿# Валерий Игнатьев «Сценарии использования статического анализатора»
 
-
+В докладе будут рассмотрены типичные сценарии использования статического анализатора.
 
 ---
 
@@ -8,7 +8,7 @@
 
 ## Слайды
 
-[![Слайды](https://cdn.slidesharecdn.com/ss_thumbnails/random-160408062116-thumbnail-4.jpg?cb=1460096534)](http://www.slideshare.net/yu5k3/ss-60641619)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/acf77085a4c541a8a2640d7ec5805ba1/slide_0.jpg)](https://speakerdeck.com/dotnetru/valierii-ighnat-iev-stsienarii-ispol-zovaniia-statichieskogho-analizatora)
 
 ## Видео
 

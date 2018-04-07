@@ -12,7 +12,7 @@
 
 ## Слайды
 
-[![Слайды](https://cdn.slidesharecdn.com/ss_thumbnails/igor-labutin-collecting-data-in-net-171224181354-thumbnail-4.jpg?cb=1514139294)](https://www.slideshare.net/SpbDotNet/net-84856032)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/44f4f4d1d6ed40e1b4ef604884026996/slide_0.jpg)](https://speakerdeck.com/dotnetru/ighor-labutin-kolliektsioniruiem-dannyie-v-net)
 
 ## Видео
 

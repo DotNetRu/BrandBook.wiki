@@ -8,7 +8,7 @@
 
 ## Слайды
 
-[![Слайды](https://cdn.slidesharecdn.com/ss_thumbnails/presentation-170426164704-thumbnail-4.jpg?cb=1493225679)](https://www.slideshare.net/MskDotNet/ntation)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/e360a8713377479d954a9fc2115569f7/slide_0.jpg)](https://speakerdeck.com/dotnetru/andriei-matvieiev-osnovnyie-printsipy-mikrosiervisov-i-ikh-riealizatsii)
 
 ## Видео
 

@@ -8,7 +8,7 @@
 
 ## Слайды
 
-[![Слайды](https://cdn.slidesharecdn.com/ss_thumbnails/reactjsnet-171023070408-thumbnail-4.jpg?cb=1508742525)](https://www.slideshare.net/MskDotNet/reactjsnet-81089090)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/5225b7c941bb4881beb3894af9f7d221/slide_0.jpg)](https://speakerdeck.com/dotnetru/daniil-sokoliuk-reactjs-dot-net-opyt-riendieringha-na-siervierie)
 
 ## Видео
 

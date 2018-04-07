@@ -8,7 +8,7 @@
 
 ## Слайды
 
-[![Слайды](https://cdn.slidesharecdn.com/ss_thumbnails/volkov-vm-via-fsharp-170515160235-thumbnail-4.jpg?cb=1494864181)](https://www.slideshare.net/SpbDotNet/vm-via-f)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/3be94aa8bd2b4c1a9898653baee520da/slide_0.jpg)](https://speakerdeck.com/dotnetru/iurii-volkov-vm-via-f-number)
 
 ## Видео
 

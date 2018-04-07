@@ -8,7 +8,7 @@
 
 ## Слайды
 
-[![Слайды](https://cdn.slidesharecdn.com/ss_thumbnails/fp-160919094517-thumbnail-4.jpg?cb=1474278388)](http://www.slideshare.net/ssuser939466/net-66162198)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/1caf33cd778a4d01ae294c1f773acd9b/slide_0.jpg)](https://speakerdeck.com/dotnetru/roman-nievolin-funktsional-nyi-net)
 
 ## Видео
 

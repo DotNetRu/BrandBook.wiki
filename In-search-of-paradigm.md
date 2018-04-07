@@ -8,5 +8,5 @@
 
 ## Слайды
 
-[![Слайды](https://cdn.slidesharecdn.com/ss_thumbnails/paradigm-161211190140-thumbnail-4.jpg?cb=1481482917)](http://www.slideshare.net/SpbDotNet/ss-70034346)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/31390ed7c3ee40269db340daed40da22/slide_0.jpg)](https://speakerdeck.com/dotnetru/roman-nievolin-v-poiskakh-paradighmy)
 

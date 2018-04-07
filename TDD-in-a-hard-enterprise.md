@@ -8,7 +8,7 @@
 
 ## Слайды
 
-[![Слайды](https://cdn.slidesharecdn.com/ss_thumbnails/tdd-170824085425-thumbnail-4.jpg?cb=1503565073)](https://www.slideshare.net/EliasFofanov/tdd-79115954)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/ba31d8236b924fb290140bf00b492899/slide_0.jpg)](https://speakerdeck.com/dotnetru/andriei-zaitsiev-tdd-v-surovom-entierpraizie)
 
 ## Видео
 

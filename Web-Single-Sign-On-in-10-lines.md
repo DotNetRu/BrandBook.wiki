@@ -8,5 +8,5 @@
 
 ## Слайды
 
-[![Слайды](https://cdn.slidesharecdn.com/ss_thumbnails/security-rus-160912115555-thumbnail-4.jpg?cb=1473681378)](https://www.slideshare.net/yuliafast/single-signon-10)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/1a25f280224a4a1087cc3bb406222cd3/slide_0.jpg)](https://speakerdeck.com/dotnetru/viachieslav-mikhailov-kak-sdielat-single-sign-on-v-vieb-prilozhienii-v-10-strok-koda)
 

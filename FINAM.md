@@ -9,3 +9,4 @@ https://www.finam.ru/
 ## Встречи
 
 - [[Встреча MskDotNet №12 (12 сентября 2017 г.)|MskDotNet-12]]
+- [[MskDotNet Новогодний Субботник (16 декабря 2017 г.)|MskDotNet-15]]

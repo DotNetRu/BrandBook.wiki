@@ -8,5 +8,5 @@
 
 ## Слайды
 
-[![Слайды](https://cdn.slidesharecdn.com/ss_thumbnails/jditests-170402155643-thumbnail-4.jpg?cb=1491148630)](https://www.slideshare.net/SpbDotNet/open-source-ui-automation-tests-on-c)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/9e7a02acb56a4ec681f96cb38e452a5f/slide_0.jpg)](https://speakerdeck.com/dotnetru/roman-iovliev-open-source-ui-automation-tests-on-c-number)
 

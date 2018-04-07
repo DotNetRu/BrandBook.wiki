@@ -8,7 +8,7 @@
 
 ## Слайды
 
-[![Слайды](https://cdn.slidesharecdn.com/ss_thumbnails/slavabobiknancyfx-180201182857-thumbnail-4.jpg?cb=1517509814)](https://www.slideshare.net/SpbDotNet/nancyfx)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/ee354629d50c4271b134c1b7b6e66dbc/slide_0.jpg)](https://speakerdeck.com/dotnetru/slava-bobik-nancyfx-dlia-samykh-malien-kikh)
 
 ## Видео
 

@@ -6,3 +6,7 @@
 
 Доклад представил [[Роман Неволин|Roman-Nevolin]] в рамках [[Встречи SpbDotNet №28|SpbDotNet-28]].
 
+## Слайды
+
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/3d18e5dc7e8e474297d6b0b18c554fa0/slide_0.jpg)](https://speakerdeck.com/dotnetru/roman-nievolin-mnogholikii-machine-learning)
+

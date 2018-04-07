@@ -12,7 +12,7 @@
 
 ## Слайды
 
-[![Слайды](https://cdn.slidesharecdn.com/ss_thumbnails/ikozhin-saritasatools-ru-171229161413-thumbnail-4.jpg?cb=1514564113)](https://www.slideshare.net/SpbDotNet/saritasa-tools)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/fedd9d3622f44d42a1cbb5634cc9cdec/slide_0.jpg)](https://speakerdeck.com/dotnetru/ivan-kozhin-saritasa-tools-ili-ieshchio-odin-podkhod-k-arkhitiekturie-prilozhieniia)
 
 ## Видео
 

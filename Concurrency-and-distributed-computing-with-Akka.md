@@ -10,7 +10,7 @@
 
 ## Слайды
 
-[![Слайды](https://cdn.slidesharecdn.com/ss_thumbnails/akka-160816142548-thumbnail-4.jpg?cb=1471357659)](https://www.slideshare.net/yuliafast/akkanet-65045789)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/b450532d79ce4deba2cf301e8c29b247/slide_0.jpg)](https://speakerdeck.com/dotnetru/nikita-tsukanov-parallielizm-i-raspriedielionnyie-vychislieniia-na-aktorakh-s-akka-dot-net)
 
 ## Видео
 

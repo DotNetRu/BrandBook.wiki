@@ -7,11 +7,11 @@
 
 ---
 
-Доклад представили [[Александр Иванов|Alexander-Ivanov]] и [[Роман Правук|Roman-Pavuk]] в рамках [[Встречи SpbDotNet №7|SpbDotNet-7]].
+Доклад представили [[Александр Иванов|Alexander-Ivanov]] и [[Роман Правук|Roman-Pravuk]] в рамках [[Встречи SpbDotNet №7|SpbDotNet-7]].
 
 ## Слайды
 
-[![Слайды](https://cdn.slidesharecdn.com/ss_thumbnails/epam-aspnet-netcoreowin-151220150356-thumbnail-4.jpg?cb=1450624146)](http://www.slideshare.net/yu5k3/web-net-56315595)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/92ad3a2c997849c0b5474de094860f6f/slide_0.jpg)](https://speakerdeck.com/dotnetru/alieksandr-ivanov-roman-pravuk-prostoi-i-kross-platformiennyi-web-siervier-na-bazie-net-framework)
 
 ## Видео
 

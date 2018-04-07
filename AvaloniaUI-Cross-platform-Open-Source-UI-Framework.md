@@ -8,7 +8,7 @@
 
 ## Слайды
 
-[![Слайды](https://cdn.slidesharecdn.com/ss_thumbnails/avalonia-expanded-170824070033-thumbnail-4.jpg?cb=1503558142)](https://www.slideshare.net/EliasFofanov/avalonia-ui-crossplatform-open-source-ui-framework)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/e789efba68c64da3a9e3de68eac4948e/slide_0.jpg)](https://speakerdeck.com/dotnetru/nikita-tsukanov-avaloniaui-cross-platform-open-source-ui-framework)
 
 ## Видео
 

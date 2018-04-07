@@ -8,7 +8,7 @@
 
 ## Слайды
 
-[![Слайды](https://cdn.slidesharecdn.com/ss_thumbnails/vstac3-151220145634-thumbnail-4.jpg?cb=1450623819)](http://www.slideshare.net/yu5k3/visual-studio-tools-for-apache-cordova-56315452)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/d02c6ff203854f1d96531827e8cfeff7/slide_0.jpg)](https://speakerdeck.com/dotnetru/anton-shabanov-ispol-zovaniie-apache-cordova-v-rieal-nom-proiektie)
 
 ## Видео
 

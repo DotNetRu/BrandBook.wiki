@@ -1,5 +1,8 @@
 ﻿## Встречи
 
+- [[Встреча MskDotNet №16 (19 декабря 2017 г.)|MskDotNet-16]]: _[[Николай Гусев|Nikolay-Gusev]]_, _[[Антон Сысоев|Anton-Sysoev]]_, _[[Виктор Васильев|Victor-Vasilyev]]_
+- [[MskDotNet Новогодний Субботник (16 декабря 2017 г.)|MskDotNet-15]]: _[[Владимир Кочетков|Vladimir-Kochetkov]]_, _[[Никита Цуканов|Nikita-Tsukanov]]_, _[[Дмитрий Сошников|Dmitry-Soshnikov]]_
+- [[Встреча MskDotNet №14 (14 ноября 2017 г.)|MskDotNet-14]]: _[[Кирилл Ветчинкин|Kirill-Vetchinkin]]_, _[[Юлия Ковалёва|Yulia-Kovaleva]]_
 - [[Встреча MskDotNet №13 (12 октября 2017 г.)|MskDotNet-13]]: _[[Андрей Кирпичёв|Andrey-Kirpichev]]_, _[[Даниил Соколюк|Daniel-Sokoluk]]_
 - [[Встреча MskDotNet №12 (12 сентября 2017 г.)|MskDotNet-12]]: _[[Елизавета Голенок|Elizabeth-Holenok]]_, _[[Иван Кочуркин|Ivan-Kochurkin]]_
 - [[Встреча MskDotNet №11 (20 июня 2017 г.)|MskDotNet-11]]: _[[Вячеслав Смирнов|Vyacheslav-Smirnov]]_, _[[Денис Давыдов|Denis-Davydov]]_
@@ -16,4 +19,4 @@
 
 ## Друзья
 
-[![Microsoft Corporation](./Friends/Microsoft-small.png)](./Microsoft) [![CUSTIS](./Friends/CUSTIS-small.png)](./CUSTIS) [![Тинькофф](./Friends/Tinkoff-small.png)](./Tinkoff) [![Сбербанк-Технологии](./Friends/SberbankTechnology-small.png)](./SberbankTechnology) [![Яндекс](./Friends/Yandex-small.png)](./Yandex) [![АО Лаборатория Касперского](./Friends/Kaspersky-small.png)](./Kaspersky) [![Odin (Ingram Micro)](./Friends/Odin-small.png)](./Odin) [![Deutsche Bank](./Friends/DeutscheBank-small.png)](./DeutscheBank) [![ФИНАМ](./Friends/FINAM-small.png)](./FINAM) [![Rambler&Co](./Friends/Rambler-small.png)](./Rambler) [![Додо Пиццa](./Friends/DodoPizza-small.png)](./DodoPizza)
+[![Luxoft](./Friends/Luxoft-small.png)](./Luxoft) [![Microsoft Corporation](./Friends/Microsoft-small.png)](./Microsoft) [![Тинькофф](./Friends/Tinkoff-small.png)](./Tinkoff) [![CUSTIS](./Friends/CUSTIS-small.png)](./CUSTIS) [![ФИНАМ](./Friends/FINAM-small.png)](./FINAM) [![Сбербанк-Технологии](./Friends/SberbankTechnology-small.png)](./SberbankTechnology) [![Яндекс](./Friends/Yandex-small.png)](./Yandex) [![АО Лаборатория Касперского](./Friends/Kaspersky-small.png)](./Kaspersky) [![Deutsche Bank](./Friends/DeutscheBank-small.png)](./DeutscheBank) [![Rambler&Co](./Friends/Rambler-small.png)](./Rambler) [![Odin (Ingram Micro)](./Friends/Odin-small.png)](./Odin) [![Додо Пиццa](./Friends/DodoPizza-small.png)](./DodoPizza)

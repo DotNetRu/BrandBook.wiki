@@ -8,7 +8,7 @@
 
 ## Слайды
 
-[![Слайды](https://cdn.slidesharecdn.com/ss_thumbnails/random-171028171036-thumbnail-4.jpg?cb=1509211134)](https://www.slideshare.net/MskDotNet/net-81321769)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/11bfefbe2b1041ab9019b2147bb0ff26/slide_0.jpg)](https://speakerdeck.com/dotnetru/paviel-pritchin-konfighuratsii-v-net)
 
 ## Видео
 

@@ -8,5 +8,5 @@
 
 ## Слайды
 
-[![Слайды](https://cdn.slidesharecdn.com/ss_thumbnails/securingiotinfrastructure-170324073226-thumbnail-4.jpg?cb=1490341472)](https://www.slideshare.net/MskDotNet/iot-azure-iot)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/11d52879ad4245df8d12f9e605e70912/slide_0.jpg)](https://speakerdeck.com/dotnetru/stas-pavlov-postroieniie-biezopasnoi-arkhitiektury-iot-rieshienii-na-primierie-azure-iot-riefieriensnoi-arkhitiektury)
 

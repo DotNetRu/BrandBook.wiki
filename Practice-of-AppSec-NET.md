@@ -8,7 +8,7 @@
 
 ## Слайды
 
-[![Слайды](https://cdn.slidesharecdn.com/ss_thumbnails/practiceofappsecdotnet-150627143226-lva1-app6891-thumbnail-4.jpg?cb=1435415708)](http://www.slideshare.net/yu5k3/practice-of-appsec-net)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/1b66641fb99b445982bd04f578a874c8/slide_0.jpg)](https://speakerdeck.com/dotnetru/mikhail-shchierbakov-praktika-application-security-net)
 
 ## Видео
 

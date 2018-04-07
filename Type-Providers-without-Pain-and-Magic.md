@@ -10,7 +10,7 @@ Newtonsoft.Json — самый популярный пакет в NuGet. А ря
 
 ## Слайды
 
-[![Слайды](https://cdn.slidesharecdn.com/ss_thumbnails/romannevolin-provayderytipovbezboliimagii-171212230221-thumbnail-4.jpg?cb=1513119881)](https://www.slideshare.net/SpbDotNet/ss-83963334)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/768f4404e5a846bf9a9cfad3dbb749c0/slide_0.jpg)](https://speakerdeck.com/dotnetru/roman-nievolin-provaidiery-tipov-biez-boli-i-maghii)
 
 ## Видео
 

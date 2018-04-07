@@ -8,7 +8,7 @@
 
 ## Слайды
 
-[![Слайды](https://cdn.slidesharecdn.com/ss_thumbnails/random-171023070707-thumbnail-4.jpg?cb=1508742494)](https://www.slideshare.net/MskDotNet/ss-81089185)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/981b4df20b024be19ae885ea19039e15/slide_0.jpg)](https://speakerdeck.com/dotnetru/andriei-kirpichiov-gibkaia-modul-nost-instrumientami-aop)
 
 ## Видео
 

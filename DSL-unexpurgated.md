@@ -8,5 +8,5 @@
 
 ## Слайды
 
-[![Слайды](https://cdn.slidesharecdn.com/ss_thumbnails/dsl-150609065959-lva1-app6892-thumbnail-4.jpg?cb=1433833970)](http://www.slideshare.net/yu5k3/dsl-49157368)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/a3e3105c2115443ebec031f273da7f46/slide_0.jpg)](https://speakerdeck.com/dotnetru/nikita-kozlov-dsl-biez-kupiur)
 

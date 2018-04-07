@@ -13,7 +13,7 @@
 
 ## Слайды
 
-[![Слайды](https://cdn.slidesharecdn.com/ss_thumbnails/nativeandcom-151016084756-lva1-app6892-thumbnail-4.jpg?cb=1444985440)](http://www.slideshare.net/yu5k3/c-c-54012854)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/347d9478f7674351a885ff720b30624b/slide_0.jpg)](https://speakerdeck.com/dotnetru/sierghiei-baltiiskii-koghda-v-c-number-nie-khvataiet-c-plus-plus-chast-1-iz-3)
 
 ## Видео
 

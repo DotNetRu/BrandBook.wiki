@@ -10,7 +10,7 @@
 
 ## Слайды
 
-[![Слайды](https://cdn.slidesharecdn.com/ss_thumbnails/metrix-171212231527-thumbnail-4.jpg?cb=1513120563)](https://www.slideshare.net/SpbDotNet/the-metrix-has-you)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/08c480efddb342a3a540d61ee3acab91/slide_0.jpg)](https://speakerdeck.com/dotnetru/anatolii-kulakov-the-metrix-has-you-dot-dot-dot)
 
 ## Видео
 

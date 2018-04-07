@@ -9,5 +9,5 @@
 
 ## Слайды
 
-[![Слайды](https://cdn.slidesharecdn.com/ss_thumbnails/functionaloopitgm-170514201724-thumbnail-4.jpg?cb=1494793142)](https://www.slideshare.net/SpbDotNet/ss-75966736)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/312835b9f5524a97aaf379ebdb9a1ef8/slide_0.jpg)](https://speakerdeck.com/dotnetru/roman-nievolin-funktsional-nyie-triuki-dlia-vashiegho-obiektno-oriientirovannogho-koda)
 

@@ -8,5 +8,5 @@
 
 ## Слайды
 
-[![Слайды](https://cdn.slidesharecdn.com/ss_thumbnails/dotnetcommunity-160613101418-thumbnail-4.jpg?cb=1465812977)](http://www.slideshare.net/yu5k3/apache-ignite-net)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/df2d68aaeb984610802e1ee9e9d2848d/slide_0.jpg)](https://speakerdeck.com/dotnetru/vladimir-ozierov-zakliatyie-druz-ia-ili-kak-podruzhit-net-i-java)
 

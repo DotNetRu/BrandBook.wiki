@@ -8,7 +8,7 @@
 
 ## Слайды
 
-[![Слайды](https://cdn.slidesharecdn.com/ss_thumbnails/spbdotnetfperspectives-160921205313-thumbnail-4.jpg?cb=1474491288)](http://www.slideshare.net/SpbDotNet/f-66275448)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/6d99c0749d144d5588b6ec220ae07958/slide_0.jpg)](https://speakerdeck.com/dotnetru/dmitrii-niestieruk-f-number-opyt-i-pierspiektivy)
 
 ## Видео
 

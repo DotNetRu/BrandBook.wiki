@@ -8,5 +8,5 @@
 
 ## Слайды
 
-[![Слайды](https://cdn.slidesharecdn.com/ss_thumbnails/asp-150609075825-lva1-app6891-thumbnail-4.jpg?cb=1433836878)](http://www.slideshare.net/yu5k3/aspnet5)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/669ea0cbf9fb4b42b8c4ebbc3486c7ee/slide_0.jpg)](https://speakerdeck.com/dotnetru/anton-shabanov-obzor-tiekhnologhichieskikh-novinok-v-net-s-tochki-zrieniia-web-proghrammista)
 

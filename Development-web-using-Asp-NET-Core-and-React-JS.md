@@ -10,7 +10,7 @@
 
 ## Слайды
 
-[![Слайды](https://cdn.slidesharecdn.com/ss_thumbnails/developingwithasp-171028171038-thumbnail-4.jpg?cb=1509211132)](https://www.slideshare.net/MskDotNet/aspnetcore-reactjs)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/6d1c9af9cdf84f539b76e0b5beb46da8/slide_0.jpg)](https://speakerdeck.com/dotnetru/dmitrii-tiezhiel-nikov-razrabotka-veb-rieshienii-s-ispol-zovaniiem-asp-dot-net-core-i-react-dot-js)
 
 ## Видео
 

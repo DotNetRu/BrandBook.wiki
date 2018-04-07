@@ -8,5 +8,5 @@
 
 ## Слайды
 
-[![Слайды](https://cdn.slidesharecdn.com/ss_thumbnails/industrialiot-170322073958-170324074528-thumbnail-4.jpg?cb=1490341598)](https://www.slideshare.net/MskDotNet/industrial-iot-73579475)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/d75a38d8659b476fa50c4b8f4664155e/slide_0.jpg)](https://speakerdeck.com/dotnetru/piotr-timoshievskii-industrial-iot-na-praktikie)
 

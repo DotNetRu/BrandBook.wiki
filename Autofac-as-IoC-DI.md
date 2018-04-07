@@ -8,7 +8,7 @@
 
 ## Слайды
 
-[![Слайды](https://cdn.slidesharecdn.com/ss_thumbnails/slides-170302132005-thumbnail-4.jpg?cb=1488460851)](https://www.slideshare.net/yuliafast/iocdi-autofac)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/65eb5fcb914d4329874a89b559085e09/slide_0.jpg)](https://speakerdeck.com/dotnetru/di-na-primierie-autofac)
 
 ## Видео
 

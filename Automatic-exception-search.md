@@ -8,7 +8,7 @@
 
 ## Слайды
 
-[![Слайды](https://cdn.slidesharecdn.com/ss_thumbnails/mskdotnet-170301112958-thumbnail-4.jpg?cb=1488367871)](https://www.slideshare.net/yuliafast/ss-72692255)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/18619efffc1443ff8429e4b13ceb7684/slide_0.jpg)](https://speakerdeck.com/dotnetru/vladimir-koshieliev-avtomatichieskii-poisk-oshibok)
 
 ## Видео
 

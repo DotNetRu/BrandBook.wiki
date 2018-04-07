@@ -8,7 +8,7 @@
 
 ## Слайды
 
-[![Слайды](https://cdn.slidesharecdn.com/ss_thumbnails/entityframework-170510220108-thumbnail-4.jpg?cb=1494453734)](https://www.slideshare.net/SpbDotNet/entity-framework-75868404)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/5ec93594ea6d44d69917155315fce74e/slide_0.jpg)](https://speakerdeck.com/dotnetru/mikhail-bashurov-entity-framework-fishki-i-podvodnyie-kamni)
 
 ## Видео
 

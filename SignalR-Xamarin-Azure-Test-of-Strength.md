@@ -25,3 +25,11 @@
 
 [![Демо](https://avatars0.githubusercontent.com/u/1195953?s=400&v=4)](https://github.com/kretovd/xamarinday2018/)
 
+## Слайды
+
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/dcc4e25e06834000a872d732ee4bc8fd/slide_0.jpg)](https://speakerdeck.com/dotnetru/dienis-krietov-signalr-xamarin-i-azure-provierka-na-prochnost-kak-my-obiedinili-tysiachi-boliel-shchikov-v-riezhimie-rieal-nogho-vriemieni)
+
+## Видео
+
+[![Видео](https://i.ytimg.com/vi/USlkX1fwOUw/sddefault.jpg)](https://www.youtube.com/watch?v=USlkX1fwOUw)
+

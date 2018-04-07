@@ -8,7 +8,7 @@
 
 ## Слайды
 
-[![Слайды](https://cdn.slidesharecdn.com/ss_thumbnails/how-to-roslyn-170804213157-thumbnail-4.jpg?cb=1501882355)](https://www.slideshare.net/SpbDotNet/roslyn-78579499)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/941ee51938db4f34aace3f8b11bf6379/slide_0.jpg)](https://speakerdeck.com/dotnetru/alieksandr-kughushiev-roslyn-ochievidnyie-nieochievidnosti)
 
 ## Видео
 
