@@ -6,3 +6,11 @@ Razor Pages — это новый компонент платформы ASP.NET 
 
 Доклад представил [[Станислав Ладохин|Stanislav-Ladokhin]] в рамках [[Встречи KznDotNet №1|KznDotNet-1]].
 
+## Слайды
+
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/be78f1013e8b4a85805accbc2b330c33/slide_0.jpg)](https://speakerdeck.com/dotnetru/stanislav-ladokhin-razor-pages-new-page-based-framework-in-asp-dot-net-core)
+
+## Видео
+
+[![Видео](https://i.ytimg.com/vi/J64TdCjgJHo/sddefault.jpg)](https://www.youtube.com/watch?v=J64TdCjgJHo)
+
