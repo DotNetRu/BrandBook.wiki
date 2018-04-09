@@ -1,5 +1,6 @@
 ﻿## Встречи
 
+- [[Встреча SpbDotNet №30 (20 апреля 2018 г.)|SpbDotNet-30]]: _[[Алексей Кирпичников|Alex-Kirpichnikov]]_, _[[Игорь Мамай|Igor-Mamay]]_
 - [[Встреча SpbDotNet №29 (20 марта 2018 г.)|SpbDotNet-29]]: _[[Ромуальд Здебский|Roman-Zdebskiy]]_, _[[Денис Кретов|Denis-Kretov]]_
 - [[Встреча SpbDotNet №28 (17 марта 2018 г.)|SpbDotNet-28]]: _[[Роман Неволин|Roman-Nevolin]]_, _[[Семён Григорьев|Semyon-Grigoriev]]_, _[[Кирилл Полетаев|Kirill-Poletaev]]_, _[[Тулеген Кобдиков|Tulegen-Kobdikov]]_
 - [[Встреча SpbDotNet №27 (28 февраля 2018 г.)|SpbDotNet-27]]: _[[Станислав Флусов|Stanislav-Flusov]]_, _[[Егор Гришечко|Egor-Grishechko]]_
@@ -32,4 +33,4 @@
 
 ## Друзья
 
-[![DotNext](./Friends/DotNext-small.png)](./DotNext) [![JetBrains](./Friends/JetBrains-small.png)](./JetBrains) [![IT Global Meetup](./Friends/ITGM-small.png)](./ITGM) [![Luxoft](./Friends/Luxoft-small.png)](./Luxoft) [![DataArt](./Friends/DataArt-small.png)](./DataArt) [![Arcadia](./Friends/Arcadia-small.png)](./Arcadia) [![Intermedia](./Friends/Intermedia-small.png)](./Intermedia) [![EMC](./Friends/EMC-small.png)](./EMC) [![SEMrush](./Friends/SEMrush-small.png)](./SEMrush) [![Тинькофф](./Friends/Tinkoff-small.png)](./Tinkoff) [![Microsoft Corporation](./Friends/Microsoft-small.png)](./Microsoft) [![EPAM](./Friends/EPAM-small.png)](./EPAM) [![Selectel](./Friends/Selectel-small.png)](./Selectel)
+[![DotNext](./Friends/DotNext-small.png)](./DotNext) [![JetBrains](./Friends/JetBrains-small.png)](./JetBrains) [![IT Global Meetup](./Friends/ITGM-small.png)](./ITGM) [![Intermedia](./Friends/Intermedia-small.png)](./Intermedia) [![Luxoft](./Friends/Luxoft-small.png)](./Luxoft) [![DataArt](./Friends/DataArt-small.png)](./DataArt) [![Arcadia](./Friends/Arcadia-small.png)](./Arcadia) [![SEMrush](./Friends/SEMrush-small.png)](./SEMrush) [![EMC](./Friends/EMC-small.png)](./EMC) [![Microsoft Corporation](./Friends/Microsoft-small.png)](./Microsoft) [![Контур](./Friends/Kontur-small.png)](./Kontur) [![Тинькофф](./Friends/Tinkoff-small.png)](./Tinkoff) [![EPAM](./Friends/EPAM-small.png)](./EPAM) [![Selectel](./Friends/Selectel-small.png)](./Selectel)
