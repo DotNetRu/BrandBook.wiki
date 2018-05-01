@@ -1,5 +1,6 @@
 ﻿## Встречи
 
+- [[Встреча MskDotNet №17 (18 января 2018 г.)|MskDotNet-17]]: _[[Игорь Серков|Igor-Serkov]]_, _[[Татьяна Ёлкина|Tatyana-Yolkina]]_
 - [[Встреча MskDotNet №16 (19 декабря 2017 г.)|MskDotNet-16]]: _[[Николай Гусев|Nikolay-Gusev]]_, _[[Антон Сысоев|Anton-Sysoev]]_, _[[Виктор Васильев|Victor-Vasilyev]]_
 - [[MskDotNet Новогодний Субботник (16 декабря 2017 г.)|MskDotNet-15]]: _[[Владимир Кочетков|Vladimir-Kochetkov]]_, _[[Никита Цуканов|Nikita-Tsukanov]]_, _[[Дмитрий Сошников|Dmitry-Soshnikov]]_
 - [[Встреча MskDotNet №14 (14 ноября 2017 г.)|MskDotNet-14]]: _[[Кирилл Ветчинкин|Kirill-Vetchinkin]]_, _[[Юлия Ковалёва|Yulia-Kovaleva]]_
@@ -19,4 +20,4 @@
 
 ## Друзья
 
-[![Microsoft Corporation](./Friends/Microsoft-small.png)](./Microsoft) [![CUSTIS](./Friends/CUSTIS-small.png)](./CUSTIS) [![ФИНАМ](./Friends/FINAM-small.png)](./FINAM) [![Тинькофф](./Friends/Tinkoff-small.png)](./Tinkoff) [![АО Лаборатория Касперского](./Friends/Kaspersky-small.png)](./Kaspersky) [![Сбербанк-Технологии](./Friends/SberbankTechnology-small.png)](./SberbankTechnology) [![Яндекс](./Friends/Yandex-small.png)](./Yandex) [![Odin (Ingram Micro)](./Friends/Odin-small.png)](./Odin) [![Rambler&Co](./Friends/Rambler-small.png)](./Rambler) [![Luxoft](./Friends/Luxoft-small.png)](./Luxoft) [![Додо Пиццa](./Friends/DodoPizza-small.png)](./DodoPizza) [![Deutsche Bank](./Friends/DeutscheBank-small.png)](./DeutscheBank)
+[![Microsoft Corporation](./Friends/Microsoft-small.png)](./Microsoft) [![CUSTIS](./Friends/CUSTIS-small.png)](./CUSTIS) [![ФИНАМ](./Friends/FINAM-small.png)](./FINAM) [![Odin (Ingram Micro)](./Friends/Odin-small.png)](./Odin) [![Тинькофф](./Friends/Tinkoff-small.png)](./Tinkoff) [![Яндекс](./Friends/Yandex-small.png)](./Yandex) [![Сбербанк-Технологии](./Friends/SberbankTechnology-small.png)](./SberbankTechnology) [![АО Лаборатория Касперского](./Friends/Kaspersky-small.png)](./Kaspersky) [![Rambler&Co](./Friends/Rambler-small.png)](./Rambler) [![Luxoft](./Friends/Luxoft-small.png)](./Luxoft) [![Додо Пиццa](./Friends/DodoPizza-small.png)](./DodoPizza) [![Deutsche Bank](./Friends/DeutscheBank-small.png)](./DeutscheBank)

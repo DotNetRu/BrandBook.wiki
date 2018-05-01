@@ -12,3 +12,11 @@
 
 [![Демо](https://avatars2.githubusercontent.com/u/30529611?s=280&v=4)](https://github.com/vostok)
 
+## Слайды
+
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/973e914c7f1b40448827d348665ee24b/slide_0.jpg)](https://speakerdeck.com/dotnetru/alieksiei-kirpichnikov-vostok-pravil-naia-tieliemietriia-dlia-mikrosiervisov-na-net)
+
+## Видео
+
+[![Видео](https://i.ytimg.com/vi/RKmkXbUsK0w/sddefault.jpg)](https://www.youtube.com/watch?v=RKmkXbUsK0w)
+

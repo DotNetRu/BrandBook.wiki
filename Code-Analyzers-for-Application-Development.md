@@ -8,3 +8,11 @@
 
 Доклад представил [[Игорь Мамай|Igor-Mamay]] в рамках [[Встречи SpbDotNet №30|SpbDotNet-30]].
 
+## Слайды
+
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/cb4ce4e86b5241a69ec6fa3aae7528a4/slide_0.jpg)](https://speakerdeck.com/dotnetru/ighor-mamai-analizatory-koda-i-ikh-pol-za-dlia-prikladnoi-razrabotki)
+
+## Видео
+
+[![Видео](https://i.ytimg.com/vi/FnA55HeW0AI/sddefault.jpg)](https://www.youtube.com/watch?v=FnA55HeW0AI)
+
