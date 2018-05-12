@@ -10,3 +10,7 @@
 
 [![Слайды](https://speakerd.s3.amazonaws.com/presentations/ac78c519f6804d9faae50b40b23a664e/slide_0.jpg)](https://speakerdeck.com/dotnetru/il-ia-shchietinin-paranoidal-noie-proghrammirovaniie)
 
+## Видео
+
+[![Видео](https://i.ytimg.com/vi/gGI9urm3hcw/sddefault.jpg)](https://www.youtube.com/watch?v=gGI9urm3hcw)
+
