@@ -14,4 +14,4 @@
 
 ## Доклады
 
-- [[Akka.NET: обзорная экскурсия|Akka-Sightseeing-Tour]] (20 апреля 2018 г.)
+- [[Akka.NET: обзорная экскурсия|Akka-Sightseeing-Tour]] (24 мая 2018 г.)
