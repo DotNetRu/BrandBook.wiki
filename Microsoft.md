@@ -11,3 +11,4 @@ Microsoft Corporation — одна из крупнейших транснаци�
 - [[Встреча MskDotNet №2 (9 сентября 2016 г.)|MskDotNet-2]]
 - [[Встреча MskDotNet №8 (21 марта 2017 г.)|MskDotNet-8]]
 - [[Встреча SpbDotNet №29 (20 марта 2018 г.)|SpbDotNet-29]]
+- [[Встреча SpbDotNet №32 (25 мая 2018 г.)|SpbDotNet-32]]

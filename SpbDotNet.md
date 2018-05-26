@@ -1,5 +1,6 @@
 ﻿## Встречи
 
+- [[Встреча SpbDotNet №32 (25 мая 2018 г.)|SpbDotNet-32]]: _[[Jan Pospisil|Jan-Pospisil]]_
 - [[Встреча SpbDotNet №31 (24 мая 2018 г.)|SpbDotNet-31]]: _[[Александр Шевнин|Alexander-Shevnin]]_, _[[Даниил Доронкин|Daniel-Doronkin]]_
 - [[Встреча SpbDotNet №30 (20 апреля 2018 г.)|SpbDotNet-30]]: _[[Алексей Кирпичников|Alex-Kirpichnikov]]_, _[[Игорь Мамай|Igor-Mamay]]_
 - [[Встреча SpbDotNet №29 (20 марта 2018 г.)|SpbDotNet-29]]: _[[Ромуальд Здебский|Roman-Zdebskiy]]_, _[[Денис Кретов|Denis-Kretov]]_
@@ -34,4 +35,4 @@
 
 ## Друзья
 
-[![DotNext](./Friends/DotNext-small.png)](./DotNext) [![JetBrains](./Friends/JetBrains-small.png)](./JetBrains) [![IT Global Meetup](./Friends/ITGM-small.png)](./ITGM) [![Arcadia](./Friends/Arcadia-small.png)](./Arcadia) [![Selectel](./Friends/Selectel-small.png)](./Selectel) [![Luxoft](./Friends/Luxoft-small.png)](./Luxoft) [![DataArt](./Friends/DataArt-small.png)](./DataArt) [![Intermedia](./Friends/Intermedia-small.png)](./Intermedia) [![EMC](./Friends/EMC-small.png)](./EMC) [![SEMrush](./Friends/SEMrush-small.png)](./SEMrush) [![Контур](./Friends/Kontur-small.png)](./Kontur) [![Microsoft Corporation](./Friends/Microsoft-small.png)](./Microsoft) [![EPAM](./Friends/EPAM-small.png)](./EPAM) [![Тинькофф](./Friends/Tinkoff-small.png)](./Tinkoff)
+[![DotNext](./Friends/DotNext-small.png)](./DotNext) [![JetBrains](./Friends/JetBrains-small.png)](./JetBrains) [![IT Global Meetup](./Friends/ITGM-small.png)](./ITGM) [![Arcadia](./Friends/Arcadia-small.png)](./Arcadia) [![DataArt](./Friends/DataArt-small.png)](./DataArt) [![Luxoft](./Friends/Luxoft-small.png)](./Luxoft) [![Microsoft Corporation](./Friends/Microsoft-small.png)](./Microsoft) [![Selectel](./Friends/Selectel-small.png)](./Selectel) [![Intermedia](./Friends/Intermedia-small.png)](./Intermedia) [![Контур](./Friends/Kontur-small.png)](./Kontur) [![EMC](./Friends/EMC-small.png)](./EMC) [![EPAM](./Friends/EPAM-small.png)](./EPAM) [![SEMrush](./Friends/SEMrush-small.png)](./SEMrush) [![Тинькофф](./Friends/Tinkoff-small.png)](./Tinkoff)
