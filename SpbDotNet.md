@@ -1,5 +1,6 @@
 ﻿## Встречи
 
+- [[Встреча SpbDotNet №33 (21 июня 2018 г.)|SpbDotNet-33]]: _[[Станислав Сидристый|Stanislav-Sidristy]]_, _[[Алексей Мерсон|Alex-Merson]]_
 - [[Встреча SpbDotNet №32 (25 мая 2018 г.)|SpbDotNet-32]]: _[[Jan Pospisil|Jan-Pospisil]]_
 - [[Встреча SpbDotNet №31 (24 мая 2018 г.)|SpbDotNet-31]]: _[[Александр Шевнин|Alexander-Shevnin]]_, _[[Даниил Доронкин|Daniel-Doronkin]]_
 - [[Встреча SpbDotNet №30 (20 апреля 2018 г.)|SpbDotNet-30]]: _[[Алексей Кирпичников|Alex-Kirpichnikov]]_, _[[Игорь Мамай|Igor-Mamay]]_
@@ -35,4 +36,4 @@
 
 ## Друзья
 
-[![DotNext](./Friends/DotNext-small.png)](./DotNext) [![JetBrains](./Friends/JetBrains-small.png)](./JetBrains) [![IT Global Meetup](./Friends/ITGM-small.png)](./ITGM) [![Arcadia](./Friends/Arcadia-small.png)](./Arcadia) [![DataArt](./Friends/DataArt-small.png)](./DataArt) [![Luxoft](./Friends/Luxoft-small.png)](./Luxoft) [![Microsoft Corporation](./Friends/Microsoft-small.png)](./Microsoft) [![Selectel](./Friends/Selectel-small.png)](./Selectel) [![Intermedia](./Friends/Intermedia-small.png)](./Intermedia) [![Контур](./Friends/Kontur-small.png)](./Kontur) [![EMC](./Friends/EMC-small.png)](./EMC) [![EPAM](./Friends/EPAM-small.png)](./EPAM) [![SEMrush](./Friends/SEMrush-small.png)](./SEMrush) [![Тинькофф](./Friends/Tinkoff-small.png)](./Tinkoff)
+[![DotNext](./Friends/DotNext-small.png)](./DotNext) [![JetBrains](./Friends/JetBrains-small.png)](./JetBrains) [![IT Global Meetup](./Friends/ITGM-small.png)](./ITGM) [![Arcadia](./Friends/Arcadia-small.png)](./Arcadia) [![DataArt](./Friends/DataArt-small.png)](./DataArt) [![Luxoft](./Friends/Luxoft-small.png)](./Luxoft) [![Intermedia](./Friends/Intermedia-small.png)](./Intermedia) [![Microsoft Corporation](./Friends/Microsoft-small.png)](./Microsoft) [![Selectel](./Friends/Selectel-small.png)](./Selectel) [![EMC](./Friends/EMC-small.png)](./EMC) [![SEMrush](./Friends/SEMrush-small.png)](./SEMrush) [![T-Systems](./Friends/T-Systems-small.png)](./T-Systems) [![Контур](./Friends/Kontur-small.png)](./Kontur) [![EPAM](./Friends/EPAM-small.png)](./EPAM) [![Тинькофф](./Friends/Tinkoff-small.png)](./Tinkoff)
