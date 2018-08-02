@@ -11,3 +11,4 @@ EPAM Systems — американская ИТ-компания, произво�
 - [[Встреча SpbDotNet №18 (2 марта 2017 г.)|SpbDotNet-18]]
 - [[Встреча SarDotNet №1 (30 сентября 2017 г.)|SarDotNet-1]]
 - [[Встреча SarDotNet №2 (31 марта 2018 г.)|SarDotNet-2]]
+- [[Встреча SarDotNet №3 (23 июня 2018 г.)|SarDotNet-3]]

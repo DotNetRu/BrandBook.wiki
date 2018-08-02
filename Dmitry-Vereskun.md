@@ -9,3 +9,4 @@
 ## Доклады
 
 - [[Синтаксический сахар C#|CSharp-Syntactic-Sugar]] (30 сентября 2017 г.)
+- [[SpecFlow: Начало|Specflow-Intro]] (23 июня 2018 г.)

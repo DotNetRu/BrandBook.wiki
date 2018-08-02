@@ -9,3 +9,4 @@ https://www.yandex.ru/
 ## Встречи
 
 - [[Встреча MskDotNet №3 (13 октября 2016 г.)|MskDotNet-3]]
+- [[Встреча MskDotNet №18 (28 февраля 2018 г.)|MskDotNet-18]]
