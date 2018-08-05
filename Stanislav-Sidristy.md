@@ -15,3 +15,4 @@
 
 - [[Шаблон Lifetime: для сложного Disposing|Lifetime-Template]] (19 декабря 2017 г.)
 - [[Исключительные ситуации: не так всё унифицировано как хотелось бы|Exceptions-are-not-Unified]] (21 июня 2018 г.)
+- [[Круглый стол «Будущее платформы .NET»|Round-Table-Future-of-NET-Platform]] (28 июля 2018 г.)

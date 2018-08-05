@@ -10,3 +10,4 @@ Lead C# Developer, активно интересуется новинками .N
 
 - [[Документация REST API c использованием Swagger|Swagger]] (14 мая 2017 г.)
 - [[Как мы разрабатывали приложение для DotNetRu на Xamarin.Forms|How-we-created-DotNetRu-App]] (31 января 2018 г.)
+- [[Круглый стол «Будущее платформы .NET»|Round-Table-Future-of-NET-Platform]] (28 июля 2018 г.)

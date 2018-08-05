@@ -1,5 +1,6 @@
 ﻿## Встречи
 
+- [[Встреча SpbDotNet №34 (28 июля 2018 г.)|SpbDotNet-34]]: _[[Анатолий Кулаков|Anatoly-Kulakov]]_, _[[Станислав Сидристый|Stanislav-Sidristy]]_, _[[Александр Кугушев|Alexander-Kugushev]]_, _[[Валерий Петров|Valery-Petrov]]_, _[[Павел Федотовский|Pavel-Fedotovsky]]_, _[[Егор Гришечко|Egor-Grishechko]]_, _[[Алексей Мерсон|Alex-Merson]]_
 - [[Встреча SpbDotNet №33 (21 июня 2018 г.)|SpbDotNet-33]]: _[[Станислав Сидристый|Stanislav-Sidristy]]_, _[[Алексей Мерсон|Alex-Merson]]_
 - [[Встреча SpbDotNet №32 (25 мая 2018 г.)|SpbDotNet-32]]: _[[Jan Pospisil|Jan-Pospisil]]_
 - [[Встреча SpbDotNet №31 (24 мая 2018 г.)|SpbDotNet-31]]: _[[Александр Шевнин|Alexander-Shevnin]]_, _[[Даниил Доронкин|Daniel-Doronkin]]_
@@ -36,4 +37,4 @@
 
 ## Друзья
 
-[![DotNext](./Friends/DotNext-small.png)](./DotNext) [![JetBrains](./Friends/JetBrains-small.png)](./JetBrains) [![IT Global Meetup](./Friends/ITGM-small.png)](./ITGM) [![Arcadia](./Friends/Arcadia-small.png)](./Arcadia) [![DataArt](./Friends/DataArt-small.png)](./DataArt) [![Luxoft](./Friends/Luxoft-small.png)](./Luxoft) [![Intermedia](./Friends/Intermedia-small.png)](./Intermedia) [![Microsoft Corporation](./Friends/Microsoft-small.png)](./Microsoft) [![Selectel](./Friends/Selectel-small.png)](./Selectel) [![EMC](./Friends/EMC-small.png)](./EMC) [![SEMrush](./Friends/SEMrush-small.png)](./SEMrush) [![T-Systems](./Friends/T-Systems-small.png)](./T-Systems) [![Контур](./Friends/Kontur-small.png)](./Kontur) [![EPAM](./Friends/EPAM-small.png)](./EPAM) [![Тинькофф](./Friends/Tinkoff-small.png)](./Tinkoff)
+[![DotNext](./Friends/DotNext-small.png)](./DotNext) [![JetBrains](./Friends/JetBrains-small.png)](./JetBrains) [![IT Global Meetup](./Friends/ITGM-small.png)](./ITGM) [![Arcadia](./Friends/Arcadia-small.png)](./Arcadia) [![Microsoft Corporation](./Friends/Microsoft-small.png)](./Microsoft) [![DataArt](./Friends/DataArt-small.png)](./DataArt) [![Luxoft](./Friends/Luxoft-small.png)](./Luxoft) [![Selectel](./Friends/Selectel-small.png)](./Selectel) [![Intermedia](./Friends/Intermedia-small.png)](./Intermedia) [![T-Systems](./Friends/T-Systems-small.png)](./T-Systems) [![EMC](./Friends/EMC-small.png)](./EMC) [![Тинькофф](./Friends/Tinkoff-small.png)](./Tinkoff) [![Контур](./Friends/Kontur-small.png)](./Kontur) [![SEMrush](./Friends/SEMrush-small.png)](./SEMrush) [![EPAM](./Friends/EPAM-small.png)](./EPAM)

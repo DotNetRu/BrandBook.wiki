@@ -21,3 +21,6 @@
 - [[Octopus Deploy во имя добра|Octopus-in-the-name-of-good]] (3 декабря 2016 г.)
 - [[ДотаНетоЛогия: СПб 2017|DotaNetoLogia-SPb-2017]] (14 мая 2017 г.)
 - [[The Metrix has you...|The-Metrix-has-you]] (23 ноября 2017 г.)
+- [[Платформа .NET: вчера, сегодня, завтра|NET-Platform-Yesterday-Today-Tomorrow]] (28 июля 2018 г.)
+- [[Круглый стол «Будущее платформы .NET»|Round-Table-Future-of-NET-Platform]] (28 июля 2018 г.)
+- [[Круглый стол «Платформа .NET для архитектора»|Round-Table-NET-Platform-for-Architect]] (28 июля 2018 г.)
