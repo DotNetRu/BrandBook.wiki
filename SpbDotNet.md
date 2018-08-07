@@ -1,6 +1,6 @@
 ﻿## Встречи
 
-- [[Встреча SpbDotNet №34 (28 июля 2018 г.)|SpbDotNet-34]]: _[[Анатолий Кулаков|Anatoly-Kulakov]]_, _[[Станислав Сидристый|Stanislav-Sidristy]]_, _[[Александр Кугушев|Alexander-Kugushev]]_, _[[Валерий Петров|Valery-Petrov]]_, _[[Павел Федотовский|Pavel-Fedotovsky]]_, _[[Егор Гришечко|Egor-Grishechko]]_, _[[Алексей Мерсон|Alex-Merson]]_
+- [[Встреча SpbDotNet №34 (28 июля 2018 г.)|SpbDotNet-34]]: _[[Анатолий Кулаков|Anatoly-Kulakov]]_, _[[Станислав Сидристый|Stanislav-Sidristy]]_, _[[Александр Кугушев|Alexander-Kugushev]]_, _[[Валерий Петров|Valery-Petrov]]_, _[[Павел Федотовский|Pavel-Fedotovsky]]_, _[[Егор Гришечко|Egor-Grishechko]]_, _[[Алексей Мерсон|Alex-Merson]]_, _[[Александр Целуйко|Alexander-Tceluiko]]_
 - [[Встреча SpbDotNet №33 (21 июня 2018 г.)|SpbDotNet-33]]: _[[Станислав Сидристый|Stanislav-Sidristy]]_, _[[Алексей Мерсон|Alex-Merson]]_
 - [[Встреча SpbDotNet №32 (25 мая 2018 г.)|SpbDotNet-32]]: _[[Jan Pospisil|Jan-Pospisil]]_
 - [[Встреча SpbDotNet №31 (24 мая 2018 г.)|SpbDotNet-31]]: _[[Александр Шевнин|Alexander-Shevnin]]_, _[[Даниил Доронкин|Daniel-Doronkin]]_

@@ -6,7 +6,7 @@
 
 - [[Анатолий Кулаков|Anatoly-Kulakov]] [[«Платформа .NET: вчера, сегодня, завтра»|NET-Platform-Yesterday-Today-Tomorrow]]
 - [[Анатолий Кулаков|Anatoly-Kulakov]], [[Станислав Сидристый|Stanislav-Sidristy]], [[Александр Кугушев|Alexander-Kugushev]], [[Валерий Петров|Valery-Petrov]], [[Павел Федотовский|Pavel-Fedotovsky]], [[Егор Гришечко|Egor-Grishechko]] [[«Круглый стол «Будущее платформы .NET»»|Round-Table-Future-of-NET-Platform]]
-- [[Анатолий Кулаков|Anatoly-Kulakov]], [[Алексей Мерсон|Alex-Merson]], [[Александр Кугушев|Alexander-Kugushev]] [[«Круглый стол «Платформа .NET для архитектора»»|Round-Table-NET-Platform-for-Architect]]
+- [[Анатолий Кулаков|Anatoly-Kulakov]], [[Алексей Мерсон|Alex-Merson]], [[Александр Кугушев|Alexander-Kugushev]], [[Александр Целуйко|Alexander-Tceluiko]] [[«Круглый стол «Платформа .NET для архитектора»»|Round-Table-NET-Platform-for-Architect]]
 
 ## Место
 
