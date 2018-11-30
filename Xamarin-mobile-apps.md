@@ -8,7 +8,7 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/5de923e373f04c82b8b7727946e0c3a5/slide_0.jpg)](https://speakerdeck.com/dotnetru/vsievolod-ivanov-razrabotka-mobil-nykh-prilozhienii-na-s-number-s-ispol-zovaniiem-xamarin)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/5de923e373f04c82b8b7727946e0c3a5/slide_0.jpg?436460)](https://speakerdeck.com/dotnetru/vsievolod-ivanov-razrabotka-mobil-nykh-prilozhienii-na-s-number-s-ispol-zovaniiem-xamarin)
 
 ## Видео
 

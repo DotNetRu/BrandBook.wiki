@@ -13,7 +13,7 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/300bc522a29d4fafad012e45ad51e1ff/slide_0.jpg)](https://speakerdeck.com/dotnetru/sierghiei-baltiiskii-koghda-v-c-number-nie-khvataiet-c-plus-plus-chast-2-iz-3)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/300bc522a29d4fafad012e45ad51e1ff/slide_0.jpg?436270)](https://speakerdeck.com/dotnetru/sierghiei-baltiiskii-koghda-v-c-number-nie-khvataiet-c-plus-plus-chast-2-iz-3)
 
 ## Видео
 

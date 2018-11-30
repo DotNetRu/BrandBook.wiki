@@ -10,7 +10,7 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/08daf4fd27444836a697661a2d476c7d/slide_0.jpg)](https://speakerdeck.com/dotnetru/mikhail-shchierbakov-razrushitieli-lieghiend-web-biezopasnost)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/08daf4fd27444836a697661a2d476c7d/slide_0.jpg?436450)](https://speakerdeck.com/dotnetru/mikhail-shchierbakov-razrushitieli-lieghiend-web-biezopasnost)
 
 ## Видео
 

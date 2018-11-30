@@ -8,5 +8,5 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/9e7a02acb56a4ec681f96cb38e452a5f/slide_0.jpg)](https://speakerdeck.com/dotnetru/roman-iovliev-open-source-ui-automation-tests-on-c-number)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/9e7a02acb56a4ec681f96cb38e452a5f/slide_0.jpg?436435)](https://speakerdeck.com/dotnetru/roman-iovliev-open-source-ui-automation-tests-on-c-number)
 

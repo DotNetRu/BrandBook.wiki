@@ -8,5 +8,5 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/882b2dfb0c974a47a799f5e70366d80c/slide_0.jpg)](https://speakerdeck.com/dotnetru/siemion-grighor-iev-tieoriia-formal-nykh-iazykov-eto-nie-tol-ko-napisaniie-parsierov)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/882b2dfb0c974a47a799f5e70366d80c/slide_0.jpg?434475)](https://speakerdeck.com/dotnetru/siemion-grighor-iev-tieoriia-formal-nykh-iazykov-eto-nie-tol-ko-napisaniie-parsierov)
 

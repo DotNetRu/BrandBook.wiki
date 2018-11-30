@@ -10,7 +10,7 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/bcd009a9a03044d288a66315bcb1c45f/slide_0.jpg)](https://speakerdeck.com/dotnetru/alieksandr-shieliomin-sql-server-performance-101)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/bcd009a9a03044d288a66315bcb1c45f/slide_0.jpg?436420)](https://speakerdeck.com/dotnetru/alieksandr-shieliomin-sql-server-performance-101)
 
 ## Видео
 

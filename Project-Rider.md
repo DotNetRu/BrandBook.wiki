@@ -10,7 +10,7 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/d5bb074acc5e4ce68298a6ed2d2d94fa/slide_0.jpg)](https://speakerdeck.com/dotnetru/sierghiei-shkriedov-project-rider)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/d5bb074acc5e4ce68298a6ed2d2d94fa/slide_0.jpg?436373)](https://speakerdeck.com/dotnetru/sierghiei-shkriedov-project-rider)
 
 ## Видео
 

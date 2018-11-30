@@ -8,7 +8,7 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/e0c60180ac5d4044947a2e651bdab322/slide_0.jpg)](https://speakerdeck.com/dotnetru/nikolai-gusiev-funktsional-noie-proghrammirovaniie-dlia-c-number-razrabotchikov)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/e0c60180ac5d4044947a2e651bdab322/slide_0.jpg?435231)](https://speakerdeck.com/dotnetru/nikolai-gusiev-funktsional-noie-proghrammirovaniie-dlia-c-number-razrabotchikov)
 
 ## Видео
 

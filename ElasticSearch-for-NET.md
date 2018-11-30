@@ -8,7 +8,7 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/e7a62944f1014945b57989a19ad99807/slide_0.jpg)](https://speakerdeck.com/dotnetru/tat-iana-iolkina-elasticsearch-dlia-net)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/e7a62944f1014945b57989a19ad99807/slide_0.jpg?437358)](https://speakerdeck.com/dotnetru/tat-iana-iolkina-elasticsearch-dlia-net)
 
 ## Видео
 

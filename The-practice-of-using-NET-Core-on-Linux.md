@@ -8,7 +8,7 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/655110eadc524bf1a2913d893def9dab/slide_0.jpg)](https://speakerdeck.com/dotnetru/kirill-vietchinkin-praktika-ispol-zovaniia-net-core-na-os-linux-s-primienieniiem-avtomatizatsii)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/655110eadc524bf1a2913d893def9dab/slide_0.jpg?436736)](https://speakerdeck.com/dotnetru/kirill-vietchinkin-praktika-ispol-zovaniia-net-core-na-os-linux-s-primienieniiem-avtomatizatsii)
 
 ## Видео
 

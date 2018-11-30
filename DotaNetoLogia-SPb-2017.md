@@ -8,5 +8,5 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/255afe1c030e48b692f5670292f1de79/slide_0.jpg)](https://speakerdeck.com/dotnetru/anatolii-kulakov-dotanietologhiia-spb-2017)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/255afe1c030e48b692f5670292f1de79/slide_0.jpg?435220)](https://speakerdeck.com/dotnetru/anatolii-kulakov-dotanietologhiia-spb-2017)
 

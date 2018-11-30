@@ -8,7 +8,7 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/50a96faa94444d9eb37a8c155f5ca5aa/slide_0.jpg)](https://speakerdeck.com/dotnetru/output-matching-in-net)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/50a96faa94444d9eb37a8c155f5ca5aa/slide_0.jpg?435198)](https://speakerdeck.com/dotnetru/output-matching-in-net)
 
 ## Видео
 

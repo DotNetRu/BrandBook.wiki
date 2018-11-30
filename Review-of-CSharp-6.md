@@ -8,7 +8,7 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/a0eb7859d60b40ea9c83b2d20c6131c0/slide_0.jpg)](https://speakerdeck.com/dotnetru/dmitrii-niestieruk-obzor-c-number-6)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/a0eb7859d60b40ea9c83b2d20c6131c0/slide_0.jpg?436376)](https://speakerdeck.com/dotnetru/dmitrii-niestieruk-obzor-c-number-6)
 
 ## Видео
 

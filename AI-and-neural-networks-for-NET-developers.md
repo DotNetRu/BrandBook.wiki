@@ -8,7 +8,7 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/64724cefc1a54f2e8a503f54063a20e2/slide_0.jpg)](https://speakerdeck.com/dotnetru/dmitrii-soshnikov-iskusstviennyi-intielliekt-i-nieirosieti-dlia-dot-net-razrabotchikov)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/64724cefc1a54f2e8a503f54063a20e2/slide_0.jpg?436739)](https://speakerdeck.com/dotnetru/dmitrii-soshnikov-iskusstviennyi-intielliekt-i-nieirosieti-dlia-dot-net-razrabotchikov)
 
 ## Видео
 

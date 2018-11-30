@@ -8,7 +8,7 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/0a2faa89a5f2482e841685f705fd870f/slide_0.jpg)](https://speakerdeck.com/dotnetru/kirill-maurin-proiektirovaniie-i-razrabotka-modul-nykh-prilozhienii)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/0a2faa89a5f2482e841685f705fd870f/slide_0.jpg?435214)](https://speakerdeck.com/dotnetru/kirill-maurin-proiektirovaniie-i-razrabotka-modul-nykh-prilozhienii)
 
 ## Видео
 

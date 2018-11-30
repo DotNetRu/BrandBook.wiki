@@ -13,7 +13,7 @@ And how all of these things help build zero-copy streams aka Channels/Pipelines 
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/7f3344081ecc4cf8ae9b19193fc0e3f0/slide_0.jpg)](https://speakerdeck.com/dotnetru/adam-sitnik-state-of-the-net-performance)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/7f3344081ecc4cf8ae9b19193fc0e3f0/slide_0.jpg?436422)](https://speakerdeck.com/dotnetru/adam-sitnik-state-of-the-net-performance)
 
 ## Видео
 

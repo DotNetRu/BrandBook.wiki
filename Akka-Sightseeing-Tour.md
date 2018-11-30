@@ -8,7 +8,7 @@ Akka.NET — это фреймворк для создания распреде�
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/c64ec67ef8934bb79fa9a9538d94ed04/slide_0.jpg)](https://speakerdeck.com/dotnetru/alieksandr-shievnin-akka-dot-net-obzornaia-ekskursiia)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/c64ec67ef8934bb79fa9a9538d94ed04/slide_0.jpg?446077)](https://speakerdeck.com/dotnetru/alieksandr-shievnin-akka-dot-net-obzornaia-ekskursiia)
 
 ## Видео
 

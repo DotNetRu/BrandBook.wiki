@@ -8,5 +8,5 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/669ea0cbf9fb4b42b8c4ebbc3486c7ee/slide_0.jpg)](https://speakerdeck.com/dotnetru/anton-shabanov-obzor-tiekhnologhichieskikh-novinok-v-net-s-tochki-zrieniia-web-proghrammista)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/669ea0cbf9fb4b42b8c4ebbc3486c7ee/slide_0.jpg?436366)](https://speakerdeck.com/dotnetru/anton-shabanov-obzor-tiekhnologhichieskikh-novinok-v-net-s-tochki-zrieniia-web-proghrammista)
 

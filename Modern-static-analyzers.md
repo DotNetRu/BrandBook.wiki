@@ -8,7 +8,7 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/5dc283ef62174a02960fa93f662b36f8/slide_0.jpg)](https://speakerdeck.com/dotnetru/vladimir-koshieliev-na-chto-sposobny-sovriemiennyie-statichieskiie-analizatory-dlia-c-number)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/5dc283ef62174a02960fa93f662b36f8/slide_0.jpg?436278)](https://speakerdeck.com/dotnetru/vladimir-koshieliev-na-chto-sposobny-sovriemiennyie-statichieskiie-analizatory-dlia-c-number)
 
 ## Видео
 

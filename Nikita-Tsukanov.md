@@ -16,3 +16,4 @@
 - [[Параллелизм и распределённые вычисления на акторах с Akka.NET|Concurrency-and-distributed-computing-with-Akka]] (11 августа 2016 г.)
 - [[AvaloniaUI Cross-platform Open Source UI Framework|AvaloniaUI-Cross-platform-Open-Source-UI-Framework]] (25 мая 2017 г.)
 - [[Как перестать бояться и подружиться с MSBuild|Stop-being-afraid-and-make-friends-with-MSBuild]] (16 декабря 2017 г.)
+- [[C# в браузере — миф или реальность?|C-Sharp-in-the-browser-myth-or-reality]] (4 сентября 2018 г.)

@@ -8,7 +8,7 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/81dc253742d3483597bdd7a4e66a80b4/slide_0.jpg)](https://speakerdeck.com/dotnetru/ighor-sierkov-sistiema-avtomatichieskogho-obnovlieniia-na-osnovie-torrient-sieti)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/81dc253742d3483597bdd7a4e66a80b4/slide_0.jpg?437359)](https://speakerdeck.com/dotnetru/ighor-sierkov-sistiema-avtomatichieskogho-obnovlieniia-na-osnovie-torrient-sieti)
 
 ## Видео
 

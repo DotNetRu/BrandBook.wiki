@@ -12,7 +12,7 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/990d41bbc6bc4151837597fc1c60177b/slide_0.jpg)](https://speakerdeck.com/dotnetru/artiom-akuliakov-f-number-for-data-analysis)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/990d41bbc6bc4151837597fc1c60177b/slide_0.jpg?435229)](https://speakerdeck.com/dotnetru/artiom-akuliakov-f-number-for-data-analysis)
 
 ## Видео
 

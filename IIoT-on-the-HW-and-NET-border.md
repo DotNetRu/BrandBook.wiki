@@ -8,7 +8,7 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/40dde26732de4a1db6e13350c0b34cc6/slide_0.jpg)](https://speakerdeck.com/dotnetru/anton-sysoiev-iiot-na-ghranitsie-hw-i-net)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/40dde26732de4a1db6e13350c0b34cc6/slide_0.jpg?435232)](https://speakerdeck.com/dotnetru/anton-sysoiev-iiot-na-ghranitsie-hw-i-net)
 
 ## Видео
 

@@ -8,7 +8,7 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/e96980fd146543ffa1ccd1dffe4050ee/slide_0.jpg)](https://speakerdeck.com/dotnetru/alieksiei-mierson-domain-driven-design-profit-maloi-krov-iu)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/e96980fd146543ffa1ccd1dffe4050ee/slide_0.jpg?435219)](https://speakerdeck.com/dotnetru/alieksiei-mierson-domain-driven-design-profit-maloi-krov-iu)
 
 ## Видео
 

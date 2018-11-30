@@ -8,5 +8,5 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/1488cd45420a4532a0c601f8454e532e/slide_0.jpg)](https://speakerdeck.com/dotnetru/anatolii-kulakov-octopus-deploy-vo-imia-dobra)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/1488cd45420a4532a0c601f8454e532e/slide_0.jpg?436368)](https://speakerdeck.com/dotnetru/anatolii-kulakov-octopus-deploy-vo-imia-dobra)
 

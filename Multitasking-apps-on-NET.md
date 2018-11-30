@@ -12,7 +12,7 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/18f5fc693cc546b6b65229e140b618a3/slide_0.jpg)](https://speakerdeck.com/dotnetru/dmitrii-ivanov-itak-vy-vsio-taki-rieshili-pisat-mnoghozadachnyie-prilozhieniia-na-net)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/18f5fc693cc546b6b65229e140b618a3/slide_0.jpg?436364)](https://speakerdeck.com/dotnetru/dmitrii-ivanov-itak-vy-vsio-taki-rieshili-pisat-mnoghozadachnyie-prilozhieniia-na-net)
 
 ## Видео
 

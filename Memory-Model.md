@@ -12,7 +12,7 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/3b02e3d662b64ef282275c66667b95e2/slide_0.jpg)](https://speakerdeck.com/dotnetru/valierii-pietrov-modiel-pamiati-net)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/3b02e3d662b64ef282275c66667b95e2/slide_0.jpg?436274)](https://speakerdeck.com/dotnetru/valierii-pietrov-modiel-pamiati-net)
 
 ## Видео
 

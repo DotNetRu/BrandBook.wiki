@@ -8,5 +8,5 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/31390ed7c3ee40269db340daed40da22/slide_0.jpg)](https://speakerdeck.com/dotnetru/roman-nievolin-v-poiskakh-paradighmy)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/31390ed7c3ee40269db340daed40da22/slide_0.jpg?436119)](https://speakerdeck.com/dotnetru/roman-nievolin-v-poiskakh-paradighmy)
 

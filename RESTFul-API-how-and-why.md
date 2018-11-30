@@ -8,7 +8,7 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/91011f688fef4b8780649e99c5bf5dbc/slide_0.jpg)](https://speakerdeck.com/dotnetru/iuliia-tsisyk-restful-api-v-vashiem-net-prilozhienii-kak-zachiem-i-pochiemu)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/91011f688fef4b8780649e99c5bf5dbc/slide_0.jpg?436375)](https://speakerdeck.com/dotnetru/iuliia-tsisyk-restful-api-v-vashiem-net-prilozhienii-kak-zachiem-i-pochiemu)
 
 ## Видео
 

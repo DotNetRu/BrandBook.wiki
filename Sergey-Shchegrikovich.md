@@ -4,7 +4,7 @@
 
 Работает в компании [dotDigital Group plc](http://www.dotdigitalgroup.com/)
 
-​.NET разработчeк с 9 годами опыта. С 2014 года активный участник [.Net User Group Minsk](https://www.facebook.com/groups/dotnet.minsk/). Хобби – изучение техник написания высокопроизводительного кода и продвинутых методов отладки.
+​.NET разработчик с 9 годами опыта. С 2014 года активный участник [.Net User Group Minsk](https://www.facebook.com/groups/dotnet.minsk/). Хобби – изучение техник написания высокопроизводительного кода и продвинутых методов отладки.
 
 ## Контакты
 

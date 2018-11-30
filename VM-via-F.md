@@ -8,7 +8,7 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/3be94aa8bd2b4c1a9898653baee520da/slide_0.jpg)](https://speakerdeck.com/dotnetru/iurii-volkov-vm-via-f-number)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/3be94aa8bd2b4c1a9898653baee520da/slide_0.jpg?436441)](https://speakerdeck.com/dotnetru/iurii-volkov-vm-via-f-number)
 
 ## Видео
 

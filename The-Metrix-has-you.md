@@ -10,7 +10,7 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/08c480efddb342a3a540d61ee3acab91/slide_0.jpg)](https://speakerdeck.com/dotnetru/anatolii-kulakov-the-metrix-has-you-dot-dot-dot)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/08c480efddb342a3a540d61ee3acab91/slide_0.jpg?436427)](https://speakerdeck.com/dotnetru/anatolii-kulakov-the-metrix-has-you-dot-dot-dot)
 
 ## Видео
 

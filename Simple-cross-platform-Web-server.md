@@ -11,7 +11,7 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/92ad3a2c997849c0b5474de094860f6f/slide_0.jpg)](https://speakerdeck.com/dotnetru/alieksandr-ivanov-roman-pravuk-prostoi-i-kross-platformiennyi-web-siervier-na-bazie-net-framework)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/92ad3a2c997849c0b5474de094860f6f/slide_0.jpg?436419)](https://speakerdeck.com/dotnetru/alieksandr-ivanov-roman-pravuk-prostoi-i-kross-platformiennyi-web-siervier-na-bazie-net-framework)
 
 ## Видео
 

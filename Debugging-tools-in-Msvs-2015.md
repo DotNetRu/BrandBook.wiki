@@ -8,7 +8,7 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/7a2196459e2842e7a2102959a20e43cb/slide_0.jpg)](https://speakerdeck.com/dotnetru/mikhail-shchierbakov-novyie-vozmozhnosti-diaghnostiki-i-otladki-v-visual-studio-2015)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/7a2196459e2842e7a2102959a20e43cb/slide_0.jpg?435212)](https://speakerdeck.com/dotnetru/mikhail-shchierbakov-novyie-vozmozhnosti-diaghnostiki-i-otladki-v-visual-studio-2015)
 
 ## Видео
 

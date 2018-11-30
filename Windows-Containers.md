@@ -8,7 +8,7 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/1b1b67e0b2334c8ab2e97250d7a740b0/slide_0.jpg)](https://speakerdeck.com/dotnetru/alieksandr-shapoval-kontieiniery-windows-v-microsoft-azure-i-on-premise)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/1b1b67e0b2334c8ab2e97250d7a740b0/slide_0.jpg?436458)](https://speakerdeck.com/dotnetru/alieksandr-shapoval-kontieiniery-windows-v-microsoft-azure-i-on-premise)
 
 ## Видео
 

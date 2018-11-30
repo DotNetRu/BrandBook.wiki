@@ -8,7 +8,7 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/88513d9fd5414758b2cd570953af9e33/slide_0.jpg)](https://speakerdeck.com/dotnetru/daniil-doronkin-viersionirovaniie-api)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/88513d9fd5414758b2cd570953af9e33/slide_0.jpg?446488)](https://speakerdeck.com/dotnetru/daniil-doronkin-viersionirovaniie-api)
 
 ## Видео
 

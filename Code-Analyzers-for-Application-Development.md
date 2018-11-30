@@ -10,7 +10,7 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/cb4ce4e86b5241a69ec6fa3aae7528a4/slide_0.jpg)](https://speakerdeck.com/dotnetru/ighor-mamai-analizatory-koda-i-ikh-pol-za-dlia-prikladnoi-razrabotki)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/cb4ce4e86b5241a69ec6fa3aae7528a4/slide_0.jpg?441724)](https://speakerdeck.com/dotnetru/ighor-mamai-analizatory-koda-i-ikh-pol-za-dlia-prikladnoi-razrabotki)
 
 ## Видео
 

@@ -8,5 +8,5 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/acb7ea2db5c140989a60bbad538343ca/slide_0.jpg)](https://speakerdeck.com/dotnetru/mikhail-shchierbakov-chto-mozhiet-byt-proshchie-dielieghaty-i-sobytiia)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/acb7ea2db5c140989a60bbad538343ca/slide_0.jpg?435213)](https://speakerdeck.com/dotnetru/mikhail-shchierbakov-chto-mozhiet-byt-proshchie-dielieghaty-i-sobytiia)
 

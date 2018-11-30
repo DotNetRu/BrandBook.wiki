@@ -14,7 +14,7 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/973e914c7f1b40448827d348665ee24b/slide_0.jpg)](https://speakerdeck.com/dotnetru/alieksiei-kirpichnikov-vostok-pravil-naia-tieliemietriia-dlia-mikrosiervisov-na-net)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/973e914c7f1b40448827d348665ee24b/slide_0.jpg?441723)](https://speakerdeck.com/dotnetru/alieksiei-kirpichnikov-vostok-pravil-naia-tieliemietriia-dlia-mikrosiervisov-na-net)
 
 ## Видео
 

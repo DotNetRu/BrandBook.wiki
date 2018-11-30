@@ -8,7 +8,7 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/c3a612cbcc6f4f81857c02d6873180e1/slide_0.jpg)](https://speakerdeck.com/dotnetru/ighor-labutin-wcf-udobno-ili-probliemno)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/c3a612cbcc6f4f81857c02d6873180e1/slide_0.jpg?436371)](https://speakerdeck.com/dotnetru/ighor-labutin-wcf-udobno-ili-probliemno)
 
 ## Видео
 

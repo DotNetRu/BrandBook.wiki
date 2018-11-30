@@ -14,3 +14,6 @@
 ## Доклады
 
 - [[Проектирование и разработка модульных приложений|Design-and-development-of-modular-applications]] (21 февраля 2017 г.)
+- [[Вдумчиво и подробно поговорим о практике, теории и инструментах поддержки модульности в .NET|Practice-theory-and-tools-in-NET-modules]] (22 мая 2018 г.)
+- [[Поговорим о Performance. Круглый стол.|Round-table-Talk-about-Performance]] (18 сентября 2018 г.)
+- [[Масштабирование паттерна Disposable в рамках проекта|Scaling-the-Disposable-pattern]] (18 октября 2018 г.)

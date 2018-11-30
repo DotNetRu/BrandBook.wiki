@@ -8,7 +8,7 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/dae418f4ab62411d9b80cab60efaaf6f/slide_0.jpg)](https://speakerdeck.com/dotnetru/viachieslav-mikhailov-podkhody-k-proiektirovaniiu-restful-api)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/dae418f4ab62411d9b80cab60efaaf6f/slide_0.jpg?435215)](https://speakerdeck.com/dotnetru/viachieslav-mikhailov-podkhody-k-proiektirovaniiu-restful-api)
 
 ## Видео
 

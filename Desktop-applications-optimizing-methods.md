@@ -10,7 +10,7 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/f5842ccaf3cc43c8a8fe7ace063e1911/slide_0.jpg)](https://speakerdeck.com/dotnetru/sierghiei-sientsov-priiemy-optimizatsii-desktop-prilozhienii)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/f5842ccaf3cc43c8a8fe7ace063e1911/slide_0.jpg?435217)](https://speakerdeck.com/dotnetru/sierghiei-sientsov-priiemy-optimizatsii-desktop-prilozhienii)
 
 ## Видео
 

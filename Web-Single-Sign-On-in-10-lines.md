@@ -8,5 +8,5 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/1a25f280224a4a1087cc3bb406222cd3/slide_0.jpg)](https://speakerdeck.com/dotnetru/viachieslav-mikhailov-kak-sdielat-single-sign-on-v-vieb-prilozhienii-v-10-strok-koda)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/1a25f280224a4a1087cc3bb406222cd3/slide_0.jpg?436455)](https://speakerdeck.com/dotnetru/viachieslav-mikhailov-kak-sdielat-single-sign-on-v-vieb-prilozhienii-v-10-strok-koda)
 

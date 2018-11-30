@@ -8,7 +8,7 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/ece1c2faa17a40b38e1bdcdc1f8d6f3b/slide_0.jpg)](https://speakerdeck.com/dotnetru/vladimir-kochietkov-tieoriia-application-security-net)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/ece1c2faa17a40b38e1bdcdc1f8d6f3b/slide_0.jpg?436431)](https://speakerdeck.com/dotnetru/vladimir-kochietkov-tieoriia-application-security-net)
 
 ## Видео
 

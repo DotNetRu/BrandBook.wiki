@@ -11,7 +11,7 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/63d9ff42a36c46ca9793994ef30dc334/slide_0.jpg)](https://speakerdeck.com/dotnetru/stanislav-flusov-sharing-obshchikh-sborok-miezhdu-protsiessami-i-domienami-v-iis)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/63d9ff42a36c46ca9793994ef30dc334/slide_0.jpg?435562)](https://speakerdeck.com/dotnetru/stanislav-flusov-sharing-obshchikh-sborok-miezhdu-protsiessami-i-domienami-v-iis)
 
 ## Видео
 

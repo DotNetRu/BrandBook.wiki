@@ -8,7 +8,7 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/658451cfd73b4ae18709e42f90e4cfc0/slide_0.jpg)](https://speakerdeck.com/dotnetru/il-ia-fofanov-obrabotka-oshibok-v-c-number)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/658451cfd73b4ae18709e42f90e4cfc0/slide_0.jpg?435225)](https://speakerdeck.com/dotnetru/il-ia-fofanov-obrabotka-oshibok-v-c-number)
 
 ## Видео
 

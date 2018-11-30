@@ -8,7 +8,7 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/18619efffc1443ff8429e4b13ceb7684/slide_0.jpg)](https://speakerdeck.com/dotnetru/vladimir-koshieliev-avtomatichieskii-poisk-oshibok)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/18619efffc1443ff8429e4b13ceb7684/slide_0.jpg?435197)](https://speakerdeck.com/dotnetru/vladimir-koshieliev-avtomatichieskii-poisk-oshibok)
 
 ## Видео
 

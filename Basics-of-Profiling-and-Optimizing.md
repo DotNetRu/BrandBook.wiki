@@ -8,5 +8,5 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/704a45fbdd1f4249b39cb04d36ad063b/slide_0.jpg)](https://speakerdeck.com/dotnetru/alieksandr-saitov-osnovy-profilirovaniia-i-optimizatsii-prilozhienii-v-net)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/704a45fbdd1f4249b39cb04d36ad063b/slide_0.jpg?435201)](https://speakerdeck.com/dotnetru/alieksandr-saitov-osnovy-profilirovaniia-i-optimizatsii-prilozhienii-v-net)
 

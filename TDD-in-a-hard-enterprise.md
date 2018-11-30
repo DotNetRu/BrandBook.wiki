@@ -8,7 +8,7 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/ba31d8236b924fb290140bf00b492899/slide_0.jpg)](https://speakerdeck.com/dotnetru/andriei-zaitsiev-tdd-v-surovom-entierpraizie)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/ba31d8236b924fb290140bf00b492899/slide_0.jpg?436425)](https://speakerdeck.com/dotnetru/andriei-zaitsiev-tdd-v-surovom-entierpraizie)
 
 ## Видео
 

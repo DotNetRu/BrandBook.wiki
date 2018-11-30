@@ -8,5 +8,5 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/79cb59ccfbc94595a2ccf08e579575c6/slide_0.jpg)](https://speakerdeck.com/dotnetru/timur-zamalieiev-instrumientarii-asp-dot-net-core)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/79cb59ccfbc94595a2ccf08e579575c6/slide_0.jpg?444397)](https://speakerdeck.com/dotnetru/timur-zamalieiev-instrumientarii-asp-dot-net-core)
 

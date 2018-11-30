@@ -8,7 +8,7 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/e68f2f4b495c4e5e9420d8cbc41fd126/slide_0.jpg)](https://speakerdeck.com/dotnetru/andriei-akin-shin-mikhail-filippov-rider-razghovory-pro-vnutriennosti-i-krossplatformiennost)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/e68f2f4b495c4e5e9420d8cbc41fd126/slide_0.jpg?436377)](https://speakerdeck.com/dotnetru/andriei-akin-shin-mikhail-filippov-rider-razghovory-pro-vnutriennosti-i-krossplatformiennost)
 
 ## Видео
 

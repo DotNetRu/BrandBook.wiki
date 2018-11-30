@@ -8,7 +8,7 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/1710fa6338f4448998e8a65a3b1db49f/slide_0.jpg)](https://speakerdeck.com/dotnetru/vladimir-kochietkov-owasp-top-10-dlia-net)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/1710fa6338f4448998e8a65a3b1db49f/slide_0.jpg?436738)](https://speakerdeck.com/dotnetru/vladimir-kochietkov-owasp-top-10-dlia-net)
 
 ## Видео
 

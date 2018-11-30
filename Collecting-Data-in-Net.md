@@ -12,7 +12,7 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/44f4f4d1d6ed40e1b4ef604884026996/slide_0.jpg)](https://speakerdeck.com/dotnetru/ighor-labutin-kolliektsioniruiem-dannyie-v-net)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/44f4f4d1d6ed40e1b4ef604884026996/slide_0.jpg?435204)](https://speakerdeck.com/dotnetru/ighor-labutin-kolliektsioniruiem-dannyie-v-net)
 
 ## Видео
 

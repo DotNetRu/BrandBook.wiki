@@ -8,7 +8,7 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/6d99c0749d144d5588b6ec220ae07958/slide_0.jpg)](https://speakerdeck.com/dotnetru/dmitrii-niestieruk-f-number-opyt-i-pierspiektivy)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/6d99c0749d144d5588b6ec220ae07958/slide_0.jpg?435226)](https://speakerdeck.com/dotnetru/dmitrii-niestieruk-f-number-opyt-i-pierspiektivy)
 
 ## Видео
 

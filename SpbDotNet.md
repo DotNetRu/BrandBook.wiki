@@ -1,5 +1,8 @@
 ﻿## Встречи
 
+- [[Встреча SpbDotNet №37 (20 ноября 2018 г.)|SpbDotNet-37]]: _[[Jeffrey Richter|Jeffrey-Richter]]_
+- [[Встреча SpbDotNet №36 (25 октября 2018 г.)|SpbDotNet-36]]: _[[Дмитрий Левченко|Dmitry-Levchenko]]_, _[[Андрей Ганин|Andrey-Ganin]]_
+- [[Встреча SpbDotNet №35 (25 сентября 2018 г.)|SpbDotNet-35]]: _[[Кирилл Луценко|Kirill-Lutsenko]]_, _[[Павел Федотовский|Pavel-Fedotovsky]]_
 - [[Встреча SpbDotNet №34 (28 июля 2018 г.)|SpbDotNet-34]]: _[[Анатолий Кулаков|Anatoly-Kulakov]]_, _[[Станислав Сидристый|Stanislav-Sidristy]]_, _[[Александр Кугушев|Alexander-Kugushev]]_, _[[Валерий Петров|Valery-Petrov]]_, _[[Павел Федотовский|Pavel-Fedotovsky]]_, _[[Егор Гришечко|Egor-Grishechko]]_, _[[Алексей Мерсон|Alex-Merson]]_, _[[Александр Целуйко|Alexander-Tceluiko]]_
 - [[Встреча SpbDotNet №33 (21 июня 2018 г.)|SpbDotNet-33]]: _[[Станислав Сидристый|Stanislav-Sidristy]]_, _[[Алексей Мерсон|Alex-Merson]]_
 - [[Встреча SpbDotNet №32 (25 мая 2018 г.)|SpbDotNet-32]]: _[[Jan Pospisil|Jan-Pospisil]]_
@@ -37,4 +40,4 @@
 
 ## Друзья
 
-[![DotNext](./Friends/DotNext-small.png)](./DotNext) [![JetBrains](./Friends/JetBrains-small.png)](./JetBrains) [![IT Global Meetup](./Friends/ITGM-small.png)](./ITGM) [![Arcadia](./Friends/Arcadia-small.png)](./Arcadia) [![Microsoft Corporation](./Friends/Microsoft-small.png)](./Microsoft) [![DataArt](./Friends/DataArt-small.png)](./DataArt) [![Luxoft](./Friends/Luxoft-small.png)](./Luxoft) [![Selectel](./Friends/Selectel-small.png)](./Selectel) [![Intermedia](./Friends/Intermedia-small.png)](./Intermedia) [![T-Systems](./Friends/T-Systems-small.png)](./T-Systems) [![EMC](./Friends/EMC-small.png)](./EMC) [![Тинькофф](./Friends/Tinkoff-small.png)](./Tinkoff) [![Контур](./Friends/Kontur-small.png)](./Kontur) [![SEMrush](./Friends/SEMrush-small.png)](./SEMrush) [![EPAM](./Friends/EPAM-small.png)](./EPAM)
+[![DotNext](./Friends/DotNext-small.png)](./DotNext) [![JetBrains](./Friends/JetBrains-small.png)](./JetBrains) [![IT Global Meetup](./Friends/ITGM-small.png)](./ITGM) [![Arcadia](./Friends/Arcadia-small.png)](./Arcadia) [![Intermedia](./Friends/Intermedia-small.png)](./Intermedia) [![Microsoft Corporation](./Friends/Microsoft-small.png)](./Microsoft) [![Luxoft](./Friends/Luxoft-small.png)](./Luxoft) [![DataArt](./Friends/DataArt-small.png)](./DataArt) [![EPAM](./Friends/EPAM-small.png)](./EPAM) [![Selectel](./Friends/Selectel-small.png)](./Selectel) [![EMC](./Friends/EMC-small.png)](./EMC) [![Контур](./Friends/Kontur-small.png)](./Kontur) [![T-Systems](./Friends/T-Systems-small.png)](./T-Systems) [![SEMrush](./Friends/SEMrush-small.png)](./SEMrush) [![Тинькофф](./Friends/Tinkoff-small.png)](./Tinkoff)

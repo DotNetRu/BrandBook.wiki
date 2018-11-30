@@ -8,7 +8,7 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/68599aedb2364d21b071e1586d5c934f/slide_0.jpg)](https://speakerdeck.com/dotnetru/ieghor-grishiechko-u-vas-naidiotsia-minutka-chtoby-poghovorit-o-blokchieinie)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/68599aedb2364d21b071e1586d5c934f/slide_0.jpg?435563)](https://speakerdeck.com/dotnetru/ieghor-grishiechko-u-vas-naidiotsia-minutka-chtoby-poghovorit-o-blokchieinie)
 
 ## Видео
 

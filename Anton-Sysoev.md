@@ -10,3 +10,4 @@
 ## Доклады
 
 - [[IIoT: на границе HW и .NET|IIoT-on-the-HW-and-NET-border]] (19 декабря 2017 г.)
+- [[Поговорим о Performance. Круглый стол.|Round-table-Talk-about-Performance]] (18 сентября 2018 г.)

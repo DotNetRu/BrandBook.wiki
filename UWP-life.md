@@ -8,7 +8,7 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/79c9bea2ca8e4117bb06d3e0658dd2f5/slide_0.jpg)](https://speakerdeck.com/dotnetru/nikita-kamienskii-iest-li-zhizn-s-uwp)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/79c9bea2ca8e4117bb06d3e0658dd2f5/slide_0.jpg?436439)](https://speakerdeck.com/dotnetru/nikita-kamienskii-iest-li-zhizn-s-uwp)
 
 ## Видео
 

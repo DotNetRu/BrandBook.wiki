@@ -8,7 +8,7 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/1b66641fb99b445982bd04f578a874c8/slide_0.jpg)](https://speakerdeck.com/dotnetru/mikhail-shchierbakov-praktika-application-security-net)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/1b66641fb99b445982bd04f578a874c8/slide_0.jpg?436370)](https://speakerdeck.com/dotnetru/mikhail-shchierbakov-praktika-application-security-net)
 
 ## Видео
 

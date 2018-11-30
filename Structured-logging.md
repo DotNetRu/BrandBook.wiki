@@ -12,7 +12,7 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/4dcffa72355141b082a43ce5b74f225f/slide_0.jpg)](https://speakerdeck.com/dotnetru/anatolii-kulakov-structured-logging)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/4dcffa72355141b082a43ce5b74f225f/slide_0.jpg?436423)](https://speakerdeck.com/dotnetru/anatolii-kulakov-structured-logging)
 
 ## Видео
 

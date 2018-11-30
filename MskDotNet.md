@@ -1,5 +1,15 @@
 ﻿## Встречи
 
+- [[Встреча MskDotNet №28 (18 октября 2018 г.)|MskDotNet-28]]: _[[Виталий Езепчук|Vitaliy-Ezepchuk]]_, _[[Кирилл Маурин|Kirill-Maurin]]_
+- [[Встреча MskDotNet №27 (18 сентября 2018 г.)|MskDotNet-27]]: _[[Дмитрий Дорогой|Dmitry-Dorogoy]]_, _[[Анна Рысина|Anna-Rysina]]_, _[[Антон Сысоев|Anton-Sysoev]]_, _[[Кирилл Маурин|Kirill-Maurin]]_, _[[Денис Куликов|Denis-Kulikov]]_, _[[Елизавета Голенок|Elizabeth-Holenok]]_, _[[Кирилл Литвеев|Kirill-Litveev]]_
+- [[Встреча MskDotNet №26 (4 сентября 2018 г.)|MskDotNet-26]]: _[[Константин Густов|Konstantin-Gustov]]_, _[[Никита Цуканов|Nikita-Tsukanov]]_
+- [[Встреча MskDotNet №25 (15 августа 2018 г.)|MskDotNet-25]]: _[[Айрат Худайгулов|Ayrat-Hudaygulov]]_, _[[Андрей Тарицын|Andrey-Taritsyn]]_
+- [[Встреча MskDotNet №24 (24 июля 2018 г.)|MskDotNet-24]]: _[[Владислав Чистяков|Vladislav-Chistyakov]]_, _[[Алексей Петряшев|Alexey-Petryashev]]_
+- [[Встреча MskDotNet №23 (28 июня 2018 г.)|MskDotNet-23]]: _[[Анатолий Попов|Anatoly-Popov]]_, _[[Ксения Томак|Ksenya-Tomak]]_
+- [[Встреча MskDotNet №22 (7 июня 2018 г.)|MskDotNet-22]]: _[[Дмитрий Вознесенский|Dmitry-Voznesensky]]_, _[[Андрей Курош|Andrey-Kurosh]]_
+- [[MskDotNet QnA with Giorgio Sardo (4 июня 2018 г.)|MskDotNet-21]]: _[[Giorgio Sardo|Giorgio-Sardo]]_
+- [[Встреча MskDotNet №20 (22 мая 2018 г.)|MskDotNet-20]]: _[[Елизавета Голенок|Elizabeth-Holenok]]_, _[[Кирилл Маурин|Kirill-Maurin]]_
+- [[Встреча MskDotNet №19 (12 апреля 2018 г.)|MskDotNet-19]]: _[[Артём Горчаков|Artem-Gorchakov]]_, _[[Серафим Прозоров|Serafim-Prozorov]]_
 - [[Встреча MskDotNet №18 (28 февраля 2018 г.)|MskDotNet-18]]: _[[Анна Рысина|Anna-Rysina]]_, _[[Юрий Орлов|Yuri-Orlov]]_
 - [[Встреча MskDotNet №17 (18 января 2018 г.)|MskDotNet-17]]: _[[Игорь Серков|Igor-Serkov]]_, _[[Татьяна Ёлкина|Tatyana-Yolkina]]_
 - [[Встреча MskDotNet №16 (19 декабря 2017 г.)|MskDotNet-16]]: _[[Николай Гусев|Nikolay-Gusev]]_, _[[Антон Сысоев|Anton-Sysoev]]_, _[[Виктор Васильев|Victor-Vasilyev]]_
@@ -21,4 +31,4 @@
 
 ## Друзья
 
-[![ФИНАМ](./Friends/FINAM-small.png)](./FINAM) [![CUSTIS](./Friends/CUSTIS-small.png)](./CUSTIS) [![Microsoft Corporation](./Friends/Microsoft-small.png)](./Microsoft) [![Odin (Ingram Micro)](./Friends/Odin-small.png)](./Odin) [![Яндекс](./Friends/Yandex-small.png)](./Yandex) [![Тинькофф](./Friends/Tinkoff-small.png)](./Tinkoff) [![АО Лаборатория Касперского](./Friends/Kaspersky-small.png)](./Kaspersky) [![Сбербанк-Технологии](./Friends/SberbankTechnology-small.png)](./SberbankTechnology) [![Rambler&Co](./Friends/Rambler-small.png)](./Rambler) [![Luxoft](./Friends/Luxoft-small.png)](./Luxoft) [![Додо Пиццa](./Friends/DodoPizza-small.png)](./DodoPizza) [![Deutsche Bank](./Friends/DeutscheBank-small.png)](./DeutscheBank)
+[![Microsoft Corporation](./Friends/Microsoft-small.png)](./Microsoft) [![CUSTIS](./Friends/CUSTIS-small.png)](./CUSTIS) [![Odin (Ingram Micro)](./Friends/Odin-small.png)](./Odin) [![ФИНАМ](./Friends/FINAM-small.png)](./FINAM) [![АО Лаборатория Касперского](./Friends/Kaspersky-small.png)](./Kaspersky) [![Яндекс](./Friends/Yandex-small.png)](./Yandex) [![Rambler&Co](./Friends/Rambler-small.png)](./Rambler) [![Сбербанк-Технологии](./Friends/SberbankTechnology-small.png)](./SberbankTechnology) [![Deutsche Bank](./Friends/DeutscheBank-small.png)](./DeutscheBank) [![Тинькофф](./Friends/Tinkoff-small.png)](./Tinkoff) [![Luxoft](./Friends/Luxoft-small.png)](./Luxoft) [![Додо Пиццa](./Friends/DodoPizza-small.png)](./DodoPizza) [![Mail.Ru Group](./Friends/MailRu-small.png)](./MailRu) [![АО «Альфа-Банк»](./Friends/AlfaBank-small.png)](./AlfaBank) [![Райффайзенбанк](./Friends/RaiffeisenBank-small.png)](./RaiffeisenBank)

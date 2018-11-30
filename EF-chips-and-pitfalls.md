@@ -8,7 +8,7 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/5ec93594ea6d44d69917155315fce74e/slide_0.jpg)](https://speakerdeck.com/dotnetru/mikhail-bashurov-entity-framework-fishki-i-podvodnyie-kamni)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/5ec93594ea6d44d69917155315fce74e/slide_0.jpg?435223)](https://speakerdeck.com/dotnetru/mikhail-bashurov-entity-framework-fishki-i-podvodnyie-kamni)
 
 ## Видео
 

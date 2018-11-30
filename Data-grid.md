@@ -13,7 +13,7 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/930825c00c0a43928b9038d0fac30350/slide_0.jpg)](https://speakerdeck.com/dotnetru/iakov-zhdanov-znakomstvo-s-in-memory-data-grid)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/930825c00c0a43928b9038d0fac30350/slide_0.jpg?435211)](https://speakerdeck.com/dotnetru/iakov-zhdanov-znakomstvo-s-in-memory-data-grid)
 
 ## Видео
 

@@ -13,5 +13,5 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/bfd88843e12541c18890bb78eaa1e3bc/slide_0.jpg)](https://speakerdeck.com/dotnetru/paviel-fiedotovskii-dokumientatsiia-rest-api-c-ispol-zovaniiem-swagger)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/bfd88843e12541c18890bb78eaa1e3bc/slide_0.jpg?436424)](https://speakerdeck.com/dotnetru/paviel-fiedotovskii-dokumientatsiia-rest-api-c-ispol-zovaniiem-swagger)
 

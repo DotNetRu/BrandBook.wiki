@@ -8,5 +8,5 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/a3e3105c2115443ebec031f273da7f46/slide_0.jpg)](https://speakerdeck.com/dotnetru/nikita-kozlov-dsl-biez-kupiur)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/a3e3105c2115443ebec031f273da7f46/slide_0.jpg?435222)](https://speakerdeck.com/dotnetru/nikita-kozlov-dsl-biez-kupiur)
 

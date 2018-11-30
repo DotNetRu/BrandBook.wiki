@@ -8,5 +8,5 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/e82dfb37813b480e8412d591f4e9ebfc/slide_0.jpg)](https://speakerdeck.com/dotnetru/lxd-ili-kak-my-pierievodili-lieghasi-proiekt-na-kontieiniery)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/e82dfb37813b480e8412d591f4e9ebfc/slide_0.jpg?434476)](https://speakerdeck.com/dotnetru/lxd-ili-kak-my-pierievodili-lieghasi-proiekt-na-kontieiniery)
 

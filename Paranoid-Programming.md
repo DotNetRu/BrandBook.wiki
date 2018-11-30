@@ -8,7 +8,7 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/ac78c519f6804d9faae50b40b23a664e/slide_0.jpg)](https://speakerdeck.com/dotnetru/il-ia-shchietinin-paranoidal-noie-proghrammirovaniie)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/ac78c519f6804d9faae50b40b23a664e/slide_0.jpg?437307)](https://speakerdeck.com/dotnetru/il-ia-shchietinin-paranoidal-noie-proghrammirovaniie)
 
 ## Видео
 

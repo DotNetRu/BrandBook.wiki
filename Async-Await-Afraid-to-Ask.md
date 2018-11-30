@@ -8,7 +8,7 @@ TAP появился достаточно давно. Однако, до сих 
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/f6046a78435c4e5c8458928e247adc41/slide_0.jpg)](https://speakerdeck.com/dotnetru/await-i-vsio-chto-vy-boialis-sprosit)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/f6046a78435c4e5c8458928e247adc41/slide_0.jpg?435195)](https://speakerdeck.com/dotnetru/await-i-vsio-chto-vy-boialis-sprosit)
 
 ## Видео
 

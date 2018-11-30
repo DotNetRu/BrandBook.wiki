@@ -8,7 +8,7 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/fe9d0b7a18a145c59999e171935309fa/slide_0.jpg)](https://speakerdeck.com/dotnetru/nikita-danilov-imitatsiia-slozhnosti)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/fe9d0b7a18a145c59999e171935309fa/slide_0.jpg?437306)](https://speakerdeck.com/dotnetru/nikita-danilov-imitatsiia-slozhnosti)
 
 ## Видео
 

@@ -8,7 +8,7 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/27cabe9990e44cf0b9a4e908fbf5adc2/slide_0.jpg)](https://speakerdeck.com/dotnetru/iurii-kierbitskov-svoboda-ot-blokirovok-ili-lock-free-mnoghopotochnost)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/27cabe9990e44cf0b9a4e908fbf5adc2/slide_0.jpg?434753)](https://speakerdeck.com/dotnetru/iurii-kierbitskov-svoboda-ot-blokirovok-ili-lock-free-mnoghopotochnost)
 
 ## Видео
 

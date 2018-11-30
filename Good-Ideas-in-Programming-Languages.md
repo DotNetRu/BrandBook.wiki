@@ -8,7 +8,7 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/b7fb6c174f2c4c94accb8fdbe3c176e5/slide_0.jpg)](https://speakerdeck.com/dotnetru/dmitrii-niestieruk-khoroshiie-idiei-v-sovriemiennykh-iazykakh-proghrammirovaniia)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/b7fb6c174f2c4c94accb8fdbe3c176e5/slide_0.jpg?436110)](https://speakerdeck.com/dotnetru/dmitrii-niestieruk-khoroshiie-idiei-v-sovriemiennykh-iazykakh-proghrammirovaniia)
 
 ## Видео
 

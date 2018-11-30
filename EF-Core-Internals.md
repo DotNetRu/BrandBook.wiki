@@ -8,5 +8,5 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/381970fce67842d6a828947851b559db/slide_0.jpg)](https://speakerdeck.com/dotnetru/andriei-tieriekhov-vnutriennieie-ustroistvo-ef-core)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/381970fce67842d6a828947851b559db/slide_0.jpg?435224)](https://speakerdeck.com/dotnetru/andriei-tieriekhov-vnutriennieie-ustroistvo-ef-core)
 

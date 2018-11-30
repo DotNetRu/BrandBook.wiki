@@ -8,7 +8,7 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/cdfb0c44b098434fb6f68e8b0722abb3/slide_0.jpg)](https://speakerdeck.com/dotnetru/dienis-davydov-krossplatformiennyie-instrumienty-sierviernoi-razrabotki-net)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/cdfb0c44b098434fb6f68e8b0722abb3/slide_0.jpg?435209)](https://speakerdeck.com/dotnetru/dienis-davydov-krossplatformiennyie-instrumienty-sierviernoi-razrabotki-net)
 
 ## Видео
 

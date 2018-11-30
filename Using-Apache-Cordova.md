@@ -8,7 +8,7 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/d02c6ff203854f1d96531827e8cfeff7/slide_0.jpg)](https://speakerdeck.com/dotnetru/anton-shabanov-ispol-zovaniie-apache-cordova-v-rieal-nom-proiektie)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/d02c6ff203854f1d96531827e8cfeff7/slide_0.jpg?436437)](https://speakerdeck.com/dotnetru/anton-shabanov-ispol-zovaniie-apache-cordova-v-rieal-nom-proiektie)
 
 ## Видео
 

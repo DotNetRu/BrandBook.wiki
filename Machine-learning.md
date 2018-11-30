@@ -12,7 +12,7 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/4d415ea7801145eba22cf5150ea2db07/slide_0.jpg)](https://speakerdeck.com/dotnetru/roman-nievolin-mashinnoie-obuchieniie-na-platformie-net)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/4d415ea7801145eba22cf5150ea2db07/slide_0.jpg?436273)](https://speakerdeck.com/dotnetru/roman-nievolin-mashinnoie-obuchieniie-na-platformie-net)
 
 ## Видео
 

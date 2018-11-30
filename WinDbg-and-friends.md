@@ -8,7 +8,7 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/5f7f3af0f4864f86ab8d5226cb6add53/slide_0.jpg)](https://speakerdeck.com/dotnetru/mikhail-shchierbakov-windbg-i-sotovarishchi)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/5f7f3af0f4864f86ab8d5226cb6add53/slide_0.jpg?436457)](https://speakerdeck.com/dotnetru/mikhail-shchierbakov-windbg-i-sotovarishchi)
 
 ## Видео
 

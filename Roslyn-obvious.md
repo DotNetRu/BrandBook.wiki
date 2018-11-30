@@ -8,7 +8,7 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/941ee51938db4f34aace3f8b11bf6379/slide_0.jpg)](https://speakerdeck.com/dotnetru/alieksandr-kughushiev-roslyn-ochievidnyie-nieochievidnosti)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/941ee51938db4f34aace3f8b11bf6379/slide_0.jpg?436379)](https://speakerdeck.com/dotnetru/alieksandr-kughushiev-roslyn-ochievidnyie-nieochievidnosti)
 
 ## Видео
 

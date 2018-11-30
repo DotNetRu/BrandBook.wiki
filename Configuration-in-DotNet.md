@@ -8,7 +8,7 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/11bfefbe2b1041ab9019b2147bb0ff26/slide_0.jpg)](https://speakerdeck.com/dotnetru/paviel-pritchin-konfighuratsii-v-net)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/11bfefbe2b1041ab9019b2147bb0ff26/slide_0.jpg?435208)](https://speakerdeck.com/dotnetru/paviel-pritchin-konfighuratsii-v-net)
 
 ## Видео
 

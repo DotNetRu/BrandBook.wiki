@@ -10,7 +10,7 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/a8d5a22a80e742a59c2460f153249ee8/slide_0.jpg)](https://speakerdeck.com/dotnetru/iakov-povar-sistiemy-obmiena-soobshchieniiami-na-primierie-masstransit)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/a8d5a22a80e742a59c2460f153249ee8/slide_0.jpg?436275)](https://speakerdeck.com/dotnetru/iakov-povar-sistiemy-obmiena-soobshchieniiami-na-primierie-masstransit)
 
 ## Видео
 

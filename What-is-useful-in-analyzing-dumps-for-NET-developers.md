@@ -12,7 +12,7 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/a209d42859d445f8af978b8c45ff003e/slide_0.jpg)](https://speakerdeck.com/dotnetru/alieksandr-romanov-chto-polieznogho-v-razborie-dampov-dlia-net-razrabotchikov)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/a209d42859d445f8af978b8c45ff003e/slide_0.jpg?436456)](https://speakerdeck.com/dotnetru/alieksandr-romanov-chto-polieznogho-v-razborie-dampov-dlia-net-razrabotchikov)
 
 ## Видео
 

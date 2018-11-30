@@ -8,7 +8,7 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/ee354629d50c4271b134c1b7b6e66dbc/slide_0.jpg)](https://speakerdeck.com/dotnetru/slava-bobik-nancyfx-dlia-samykh-malien-kikh)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/ee354629d50c4271b134c1b7b6e66dbc/slide_0.jpg?436365)](https://speakerdeck.com/dotnetru/slava-bobik-nancyfx-dlia-samykh-malien-kikh)
 
 ## Видео
 

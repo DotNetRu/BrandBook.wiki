@@ -8,7 +8,7 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/cbeaf1825ebb462fb17a8ddf983b212d/slide_0.jpg)](https://speakerdeck.com/dotnetru/ielizavieta-golienok-pieriekhodim-na-mono-ili-kak-eto-bylo)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/cbeaf1825ebb462fb17a8ddf983b212d/slide_0.jpg?436277)](https://speakerdeck.com/dotnetru/ielizavieta-golienok-pieriekhodim-na-mono-ili-kak-eto-bylo)
 
 ## Видео
 

@@ -8,7 +8,7 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/fe14c2db170b46fdab641338ae21d59e/slide_0.jpg)](https://speakerdeck.com/dotnetru/paviel-tupitsyn-apache-ignite-dot-net-v-dieistvii)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/fe14c2db170b46fdab641338ae21d59e/slide_0.jpg?436117)](https://speakerdeck.com/dotnetru/paviel-tupitsyn-apache-ignite-dot-net-v-dieistvii)
 
 ## Видео
 

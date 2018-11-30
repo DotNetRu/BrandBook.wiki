@@ -8,7 +8,7 @@ NuGet пакеты используют все. А рано или поздно 
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/564fabe04eb54d079e7b259b0cb6ca63/slide_0.jpg)](https://speakerdeck.com/dotnetru/ighor-labutin-prodvinutoie-ispol-zovaniie-nuget-i-msbuild)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/564fabe04eb54d079e7b259b0cb6ca63/slide_0.jpg?435194)](https://speakerdeck.com/dotnetru/ighor-labutin-prodvinutoie-ispol-zovaniie-nuget-i-msbuild)
 
 ## Видео
 

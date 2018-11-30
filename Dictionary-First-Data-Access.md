@@ -12,5 +12,5 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/8a7d25f1e577425cb19811b48c040acb/slide_0.jpg)](https://speakerdeck.com/dotnetru/tulieghien-kobdikov-dictionary-first-al-tiernativnyi-podkhod-dostupa-k-dannym)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/8a7d25f1e577425cb19811b48c040acb/slide_0.jpg?434477)](https://speakerdeck.com/dotnetru/tulieghien-kobdikov-dictionary-first-al-tiernativnyi-podkhod-dostupa-k-dannym)
 

@@ -8,7 +8,7 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/9f8b6cff8e3349a399cd91c2e0a89313/slide_0.jpg)](https://speakerdeck.com/dotnetru/viachieslav-smirnov-instrumienty-naghruzochnogho-tiestirovaniia)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/9f8b6cff8e3349a399cd91c2e0a89313/slide_0.jpg?436426)](https://speakerdeck.com/dotnetru/viachieslav-smirnov-instrumienty-naghruzochnogho-tiestirovaniia)
 
 ## Видео
 

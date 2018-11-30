@@ -8,7 +8,7 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/65eb5fcb914d4329874a89b559085e09/slide_0.jpg)](https://speakerdeck.com/dotnetru/di-na-primierie-autofac)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/65eb5fcb914d4329874a89b559085e09/slide_0.jpg?435196)](https://speakerdeck.com/dotnetru/di-na-primierie-autofac)
 
 ## Видео
 

@@ -8,5 +8,5 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/5c2b9899db244cb39289c197b5b07aae/slide_0.jpg)](https://speakerdeck.com/dotnetru/dmitrii-vierieskun-sintaksichieskii-sakhar-c-number)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/5c2b9899db244cb39289c197b5b07aae/slide_0.jpg?435210)](https://speakerdeck.com/dotnetru/dmitrii-vierieskun-sintaksichieskii-sakhar-c-number)
 

@@ -12,5 +12,5 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/09a28a6250f04924b297312fea7af1f1/slide_0.jpg)](https://speakerdeck.com/dotnetru/andriei-akin-shin-tieoriia-i-praktika-net-bienchmarkingha-2)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/09a28a6250f04924b297312fea7af1f1/slide_0.jpg?437299)](https://speakerdeck.com/dotnetru/andriei-akin-shin-tieoriia-i-praktika-net-bienchmarkingha-2)
 

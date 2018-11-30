@@ -8,5 +8,5 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/4cb77c8fe72b46f2a3aa4aa0f424a6e2/slide_0.jpg)](https://speakerdeck.com/dotnetru/maksim-arshinov-dieriev-ia-vyrazhienii-v-enterprise-razrabotkie)
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/4cb77c8fe72b46f2a3aa4aa0f424a6e2/slide_0.jpg?444396)](https://speakerdeck.com/dotnetru/maksim-arshinov-dieriev-ia-vyrazhienii-v-enterprise-razrabotkie)
 
