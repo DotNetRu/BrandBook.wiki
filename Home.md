@@ -10,3 +10,4 @@
 - [[Саратов|SarDotNet]]
 - [[Красноярск|KryDotNet]]
 - [[Казань|KznDotNet]]
+- [[Новосибирск|NskDotNet]]
