@@ -1,5 +1,6 @@
 ﻿## Встречи
 
+- [[Встреча SpbDotNet №38 (6 декабря 2018 г.)|SpbDotNet-38]]: _[[Даниил Доронкин|Daniel-Doronkin]]_, _[[Вячеслав Котрачев|Vyacheslav-Kotrachev]]_
 - [[Встреча SpbDotNet №37 (20 ноября 2018 г.)|SpbDotNet-37]]: _[[Jeffrey Richter|Jeffrey-Richter]]_
 - [[Встреча SpbDotNet №36 (25 октября 2018 г.)|SpbDotNet-36]]: _[[Дмитрий Левченко|Dmitry-Levchenko]]_, _[[Андрей Ганин|Andrey-Ganin]]_
 - [[Встреча SpbDotNet №35 (25 сентября 2018 г.)|SpbDotNet-35]]: _[[Кирилл Луценко|Kirill-Lutsenko]]_, _[[Павел Федотовский|Pavel-Fedotovsky]]_
@@ -40,4 +41,4 @@
 
 ## Друзья
 
-[![DotNext](./Friends/DotNext-small.png)](./DotNext) [![JetBrains](./Friends/JetBrains-small.png)](./JetBrains) [![IT Global Meetup](./Friends/ITGM-small.png)](./ITGM) [![Arcadia](./Friends/Arcadia-small.png)](./Arcadia) [![Intermedia](./Friends/Intermedia-small.png)](./Intermedia) [![Microsoft Corporation](./Friends/Microsoft-small.png)](./Microsoft) [![Luxoft](./Friends/Luxoft-small.png)](./Luxoft) [![DataArt](./Friends/DataArt-small.png)](./DataArt) [![EPAM](./Friends/EPAM-small.png)](./EPAM) [![Selectel](./Friends/Selectel-small.png)](./Selectel) [![EMC](./Friends/EMC-small.png)](./EMC) [![Контур](./Friends/Kontur-small.png)](./Kontur) [![T-Systems](./Friends/T-Systems-small.png)](./T-Systems) [![SEMrush](./Friends/SEMrush-small.png)](./SEMrush) [![Тинькофф](./Friends/Tinkoff-small.png)](./Tinkoff)
+[![DotNext](./Friends/DotNext-small.png)](./DotNext) [![JetBrains](./Friends/JetBrains-small.png)](./JetBrains) [![IT Global Meetup](./Friends/ITGM-small.png)](./ITGM) [![Arcadia](./Friends/Arcadia-small.png)](./Arcadia) [![Microsoft Corporation](./Friends/Microsoft-small.png)](./Microsoft) [![Intermedia](./Friends/Intermedia-small.png)](./Intermedia) [![Luxoft](./Friends/Luxoft-small.png)](./Luxoft) [![DataArt](./Friends/DataArt-small.png)](./DataArt) [![EPAM](./Friends/EPAM-small.png)](./EPAM) [![Selectel](./Friends/Selectel-small.png)](./Selectel) [![EMC](./Friends/EMC-small.png)](./EMC) [![Контур](./Friends/Kontur-small.png)](./Kontur) [![T-Systems](./Friends/T-Systems-small.png)](./T-Systems) [![SEMrush](./Friends/SEMrush-small.png)](./SEMrush) [![Тинькофф](./Friends/Tinkoff-small.png)](./Tinkoff)
