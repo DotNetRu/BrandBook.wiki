@@ -12,3 +12,7 @@
 
 Доклад представил [[Вячеслав Котрачев|Vyacheslav-Kotrachev]] в рамках [[Встречи SpbDotNet №38|SpbDotNet-38]].
 
+## Слайды
+
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/036788e9363e42178b225cc7acc35fce/slide_0.jpg?480721)](https://speakerdeck.com/dotnetru/viachieslav-kotrachiev-data-science-v-life-sciences)
+

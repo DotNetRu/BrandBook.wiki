@@ -6,3 +6,7 @@
 
 Доклад представил [[Даниил Доронкин|Daniel-Doronkin]] в рамках [[Встречи SpbDotNet №38|SpbDotNet-38]].
 
+## Слайды
+
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/cf09212242934a2c9c1bac1ebfd24a8b/slide_0.jpg?480720)](https://speakerdeck.com/dotnetru/cd-i-ikh-miesto-v-sovriemiennoi-it-kul-turie)
+
