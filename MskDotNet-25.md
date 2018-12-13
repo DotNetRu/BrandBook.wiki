@@ -5,7 +5,7 @@
 ## Доклады
 
 - [[Айрат Худайгулов|Ayrat-Hudaygulov]] [[«История функционального программирования и щепотка монад»|History-of-fp-and-the-monads]]
-- [[Андрей Тарицын|Andrey-Taritsyn]] [[«WebMarkupMin — HTML-минификатор для платформы .NET»|WebMarkupMin-HTML-minificator-for-the-platform-NET]]
+- [[Андрей Тарицын|Andrey-Taritsyn]] [[«WebMarkupMin — HTML-минификатор для платформы .NET»|WebMarkupMin-HTML-minifier-for-the-NET-platform]]
 
 ## Место
 
