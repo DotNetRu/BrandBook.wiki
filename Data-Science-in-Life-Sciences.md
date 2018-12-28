@@ -16,3 +16,7 @@
 
 [![Слайды](https://speakerd.s3.amazonaws.com/presentations/036788e9363e42178b225cc7acc35fce/slide_0.jpg?480721)](https://speakerdeck.com/dotnetru/viachieslav-kotrachiev-data-science-v-life-sciences)
 
+## Видео
+
+[![Видео](https://i.ytimg.com/vi/xugsU0tK3aA/sddefault.jpg)](https://www.youtube.com/watch?v=xugsU0tK3aA)
+

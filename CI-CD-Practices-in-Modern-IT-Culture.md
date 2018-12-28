@@ -10,3 +10,7 @@
 
 [![Слайды](https://speakerd.s3.amazonaws.com/presentations/cf09212242934a2c9c1bac1ebfd24a8b/slide_0.jpg?480720)](https://speakerdeck.com/dotnetru/cd-i-ikh-miesto-v-sovriemiennoi-it-kul-turie)
 
+## Видео
+
+[![Видео](https://i.ytimg.com/vi/ebPApQRanzE/sddefault.jpg)](https://www.youtube.com/watch?v=ebPApQRanzE)
+
