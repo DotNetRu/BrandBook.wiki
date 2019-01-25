@@ -1,4 +1,6 @@
-﻿## Встречи
+﻿Встреч: 29, Докладчиков: 56, Докладов: 62, Друзей: 15, Мест: 18
+
+## Встречи
 
 - [[Встреча MskDotNet №29 (21 ноября 2018 г.)|MskDotNet-29]]: _[[Вагиф Абилов|Vagif-Abilov]]_, _[[Raffaele Rialdi|Raffaele-Rialdi]]_
 - [[Встреча MskDotNet №28 (18 октября 2018 г.)|MskDotNet-28]]: _[[Виталий Езепчук|Vitaliy-Ezepchuk]]_, _[[Кирилл Маурин|Kirill-Maurin]]_

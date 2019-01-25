@@ -1,5 +1,8 @@
-﻿## Встречи
+﻿Встреч: 39, Докладчиков: 64, Докладов: 99, Друзей: 15, Мест: 17
 
+## Встречи
+
+- [[Встреча SpbDotNet №39 (24 января 2019 г.)|SpbDotNet-39]]: _[[Максим Маркелов|Maxim-Markelov]]_, _[[Павел Воронов|Pavel-Voronov]]_
 - [[Встреча SpbDotNet №38 (6 декабря 2018 г.)|SpbDotNet-38]]: _[[Даниил Доронкин|Daniel-Doronkin]]_, _[[Вячеслав Котрачев|Vyacheslav-Kotrachev]]_
 - [[Встреча SpbDotNet №37 (20 ноября 2018 г.)|SpbDotNet-37]]: _[[Jeffrey Richter|Jeffrey-Richter]]_
 - [[Встреча SpbDotNet №36 (25 октября 2018 г.)|SpbDotNet-36]]: _[[Дмитрий Левченко|Dmitry-Levchenko]]_, _[[Андрей Ганин|Andrey-Ganin]]_
@@ -41,4 +44,4 @@
 
 ## Друзья
 
-[![DotNext](./Friends/DotNext-small.png)](./DotNext) [![JetBrains](./Friends/JetBrains-small.png)](./JetBrains) [![IT Global Meetup](./Friends/ITGM-small.png)](./ITGM) [![Arcadia](./Friends/Arcadia-small.png)](./Arcadia) [![Microsoft Corporation](./Friends/Microsoft-small.png)](./Microsoft) [![Intermedia](./Friends/Intermedia-small.png)](./Intermedia) [![Luxoft](./Friends/Luxoft-small.png)](./Luxoft) [![DataArt](./Friends/DataArt-small.png)](./DataArt) [![EPAM](./Friends/EPAM-small.png)](./EPAM) [![Selectel](./Friends/Selectel-small.png)](./Selectel) [![EMC](./Friends/EMC-small.png)](./EMC) [![Контур](./Friends/Kontur-small.png)](./Kontur) [![T-Systems](./Friends/T-Systems-small.png)](./T-Systems) [![SEMrush](./Friends/SEMrush-small.png)](./SEMrush) [![Тинькофф](./Friends/Tinkoff-small.png)](./Tinkoff)
+[![DotNext](./Friends/DotNext-small.png)](./DotNext) [![JetBrains](./Friends/JetBrains-small.png)](./JetBrains) [![IT Global Meetup](./Friends/ITGM-small.png)](./ITGM) [![Arcadia](./Friends/Arcadia-small.png)](./Arcadia) [![Intermedia](./Friends/Intermedia-small.png)](./Intermedia) [![DataArt](./Friends/DataArt-small.png)](./DataArt) [![Luxoft](./Friends/Luxoft-small.png)](./Luxoft) [![Selectel](./Friends/Selectel-small.png)](./Selectel) [![EPAM](./Friends/EPAM-small.png)](./EPAM) [![Microsoft Corporation](./Friends/Microsoft-small.png)](./Microsoft) [![T-Systems](./Friends/T-Systems-small.png)](./T-Systems) [![EMC](./Friends/EMC-small.png)](./EMC) [![Тинькофф](./Friends/Tinkoff-small.png)](./Tinkoff) [![SEMrush](./Friends/SEMrush-small.png)](./SEMrush) [![Контур](./Friends/Kontur-small.png)](./Kontur)
