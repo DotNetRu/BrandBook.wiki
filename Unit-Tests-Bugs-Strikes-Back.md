@@ -14,3 +14,7 @@
 
 [![Слайды](https://speakerd.s3.amazonaws.com/presentations/283a4ba2a72b4d03bb13abf063e464f2/slide_0.jpg?486985)](https://speakerdeck.com/dotnetru/maksim-markielov-unit-tests-bugs-strikes-back)
 
+## Видео
+
+[![Видео](https://i.ytimg.com/vi/LixRYpRIOgE/sddefault.jpg)](https://www.youtube.com/watch?v=LixRYpRIOgE)
+

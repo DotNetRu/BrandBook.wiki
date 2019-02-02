@@ -10,3 +10,7 @@
 
 [![Слайды](https://speakerd.s3.amazonaws.com/presentations/90e2aed8140f4a2ca910699995c17c0f/slide_0.jpg?486986)](https://speakerdeck.com/dotnetru/paviel-voronov-devops-povsiudu-ot-msi-k-docker-for-windows)
 
+## Видео
+
+[![Видео](https://i.ytimg.com/vi/H76deF2_kZA/sddefault.jpg)](https://www.youtube.com/watch?v=H76deF2_kZA)
+

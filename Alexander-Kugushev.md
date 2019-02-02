@@ -4,7 +4,7 @@
 
 Работает в компании [EPAM](http://www.epam.com/)
 
-Senior Software Engineer в компании EPAM. Занимается back-end разработкой в немаленькой распределенной команде. Несколько лет назад увлёкся синтаксическим анализом, и всё ещё не отпустило.
+Lead Software Engineer в компании EPAM, где разрабатывает облачную платформу для рынка частных инвестиций (private capital market). В свободное от AWS, Docker и остального кровавого энтерпрайза время занимается обучением студентов.
 
 ## Контакты
 
@@ -16,3 +16,4 @@ Senior Software Engineer в компании EPAM. Занимается back-end
 - [[Roslyn: очевидные неочевидности|Roslyn-obvious]] (27 июля 2017 г.)
 - [[Круглый стол «Будущее платформы .NET»|Round-Table-Future-of-NET-Platform]] (28 июля 2018 г.)
 - [[Круглый стол «Платформа .NET для архитектора»|Round-Table-NET-Platform-for-Architect]] (28 июля 2018 г.)
+- [[Test Last, Test First, TDD: когда применять тот или иной подход|Test-Last-Test-First-TDD]] (7 февраля 2019 г.)
