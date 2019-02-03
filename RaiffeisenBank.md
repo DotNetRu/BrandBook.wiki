@@ -9,3 +9,4 @@ https://www.raiffeisen.ru
 ## Встречи
 
 - [[Встреча MskDotNet №26 (4 сентября 2018 г.)|MskDotNet-26]]
+- [[Встреча OmsDotNet №1 (7 февраля 2019 г.)|OmsDotNet-1]]

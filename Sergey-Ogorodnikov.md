@@ -1,0 +1,15 @@
+﻿# Сергей Огородников
+
+[![Photo](./Sergey-Ogorodnikov/Sergey-Ogorodnikov-small.jpg)](./Sergey-Ogorodnikov/Sergey-Ogorodnikov.jpg)
+
+Работает в компании []()
+
+Старший .NET разработчик с опытом от русских банков до американского фриланса.
+
+## Контакты
+
+- GitHub: https://github.com/sergeyo
+
+## Доклады
+
+- [[Roslyn code analyzers|Roslyn-Code-Analyzers]] (7 февраля 2019 г.)

@@ -11,3 +11,4 @@
 - [[Красноярск|KryDotNet]]
 - [[Казань|KznDotNet]]
 - [[Новосибирск|NskDotNet]]
+- [[Омск|OmsDotNet]]
