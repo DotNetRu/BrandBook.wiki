@@ -8,7 +8,7 @@
 
 ## Контакты
 
-- Блог: http://www.taritsyn.ru
+- Блог: http://www.taritsyn.ru/
 - Контакты: https://taritsyn.wordpress.com/about-me/
 - Twitter: https://twitter.com/taritsyn
 - Хабрахабр: https://habr.com/users/taritsyn/
