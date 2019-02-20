@@ -10,3 +10,7 @@
 
 Доклад представил [[Александр Кугушев|Alexander-Kugushev]] в рамках [[Встречи SpbDotNet №40|SpbDotNet-40]].
 
+## Слайды
+
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/5f44d9b4126849a9abff66e0fa3cd0e6/slide_0.jpg?494088)](https://speakerdeck.com/dotnetru/alieksandr-kughushiev-test-last-test-first-tdd-koghda-primieniat-tot-ili-inoi-podkhod)
+

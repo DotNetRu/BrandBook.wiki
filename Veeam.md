@@ -1,0 +1,11 @@
+﻿# Veeam Software
+
+[![Logo](./Friends/Veeam-small.png)](./Friends/Veeam.png)
+
+https://www.veeam.com/ru/
+
+Veeam Software — частная компания, специализирующаяся на разработке программного обеспечения для резервного копирования виртуальных машин и мониторинга виртуальных сред на базе платформ VMware и Hyper-V.
+
+## Встречи
+
+- [[Встреча SpbDotNet №41 (28 февраля 2019 г.)|SpbDotNet-41]]
