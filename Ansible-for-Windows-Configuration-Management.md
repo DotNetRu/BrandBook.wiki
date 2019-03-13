@@ -6,3 +6,7 @@
 
 Доклад представил [[Алексей Чернов|Alex-Chernov]] в рамках [[Встречи SpbDotNet №41|SpbDotNet-41]].
 
+## Слайды
+
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/3e34fbf555e642ff9f09f9c9bd66c2ff/slide_0.jpg?499261)](https://speakerdeck.com/dotnetru/alieksiei-chiernov-ansible-dlia-upravlieniia-konfighuratsiiei-windows)
+

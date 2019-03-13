@@ -6,3 +6,7 @@
 
 Доклад представили [[Станислав Капулкин|Stanislav-Kapulkin]] и [[Владислав Цендровский|Vladislav-Tsendrovsky]] в рамках [[Встречи SpbDotNet №41|SpbDotNet-41]].
 
+## Слайды
+
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/0cb7c45cfeda473d8de3eaa7ff3d9614/slide_0.jpg?499262)](https://speakerdeck.com/dotnetru/stanislav-kapulkin-vladislav-tsiendrovskii-tieoriia-katieghorii-dlia-opisaniia-arkhitiektury-proghramm-proiektirovaniie-i-dokumientirovaniie)
+

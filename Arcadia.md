@@ -13,3 +13,4 @@ http://www.arcadia.spb.ru/
 - [[Встреча SpbDotNet №31 (24 мая 2018 г.)|SpbDotNet-31]]
 - [[Встреча SpbDotNet №36 (25 октября 2018 г.)|SpbDotNet-36]]
 - [[Встреча SpbDotNet №38 (6 декабря 2018 г.)|SpbDotNet-38]]
+- [[Встреча SpbDotNet №42 (14 марта 2019 г.)|SpbDotNet-42]]

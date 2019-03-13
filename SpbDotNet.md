@@ -1,7 +1,8 @@
-﻿Встреч: 41, Докладчиков: 67, Докладов: 103, Друзей: 17, Мест: 17
+﻿Встреч: 42, Докладчиков: 69, Докладов: 105, Друзей: 17, Мест: 17
 
 ## Встречи
 
+- [[Встреча SpbDotNet №42 (14 марта 2019 г.)|SpbDotNet-42]]: _[[Николай Молчанов|Nikolay-Molchanov]]_, _[[Дмитрий Фёдоров|Dmitry-Fedorov]]_
 - [[Встреча SpbDotNet №41 (28 февраля 2019 г.)|SpbDotNet-41]]: _[[Алексей Чернов|Alex-Chernov]]_, _[[Станислав Капулкин|Stanislav-Kapulkin]]_, _[[Владислав Цендровский|Vladislav-Tsendrovsky]]_
 - [[Встреча SpbDotNet №40 (7 февраля 2019 г.)|SpbDotNet-40]]: _[[Александр Кугушев|Alexander-Kugushev]]_, _[[Егор Гришечко|Egor-Grishechko]]_
 - [[Встреча SpbDotNet №39 (24 января 2019 г.)|SpbDotNet-39]]: _[[Максим Маркелов|Maxim-Markelov]]_, _[[Павел Воронов|Pavel-Voronov]]_
@@ -46,4 +47,4 @@
 
 ## Друзья
 
-[![DotNext](./Friends/DotNext-small.png)](./DotNext) [![JetBrains](./Friends/JetBrains-small.png)](./JetBrains) [![IT Global Meetup](./Friends/ITGM-small.png)](./ITGM) [![Arcadia](./Friends/Arcadia-small.png)](./Arcadia) [![Intermedia](./Friends/Intermedia-small.png)](./Intermedia) [![Microsoft Corporation](./Friends/Microsoft-small.png)](./Microsoft) [![Selectel](./Friends/Selectel-small.png)](./Selectel) [![Luxoft](./Friends/Luxoft-small.png)](./Luxoft) [![DataArt](./Friends/DataArt-small.png)](./DataArt) [![T-Systems](./Friends/T-Systems-small.png)](./T-Systems) [![Sprintbox](./Friends/Sprintbox-small.png)](./Sprintbox) [![EPAM](./Friends/EPAM-small.png)](./EPAM) [![EMC](./Friends/EMC-small.png)](./EMC) [![Контур](./Friends/Kontur-small.png)](./Kontur) [![Veeam Software](./Friends/Veeam-small.png)](./Veeam) [![SEMrush](./Friends/SEMrush-small.png)](./SEMrush) [![Тинькофф](./Friends/Tinkoff-small.png)](./Tinkoff)
+[![DotNext](./Friends/DotNext-small.png)](./DotNext) [![JetBrains](./Friends/JetBrains-small.png)](./JetBrains) [![IT Global Meetup](./Friends/ITGM-small.png)](./ITGM) [![Arcadia](./Friends/Arcadia-small.png)](./Arcadia) [![Intermedia](./Friends/Intermedia-small.png)](./Intermedia) [![Luxoft](./Friends/Luxoft-small.png)](./Luxoft) [![Selectel](./Friends/Selectel-small.png)](./Selectel) [![DataArt](./Friends/DataArt-small.png)](./DataArt) [![Microsoft Corporation](./Friends/Microsoft-small.png)](./Microsoft) [![T-Systems](./Friends/T-Systems-small.png)](./T-Systems) [![Sprintbox](./Friends/Sprintbox-small.png)](./Sprintbox) [![EPAM](./Friends/EPAM-small.png)](./EPAM) [![Veeam Software](./Friends/Veeam-small.png)](./Veeam) [![EMC](./Friends/EMC-small.png)](./EMC) [![Контур](./Friends/Kontur-small.png)](./Kontur) [![Тинькофф](./Friends/Tinkoff-small.png)](./Tinkoff) [![SEMrush](./Friends/SEMrush-small.png)](./SEMrush)

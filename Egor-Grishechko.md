@@ -10,6 +10,7 @@
 
 - Блог: http://egorikas.com/
 - Контакты: https://www.linkedin.com/in/egor-grishechko
+- GitHub: https://github.com/egorikas
 
 ## Доклады
 

@@ -6,3 +6,11 @@
 
 Доклад представил [[Сергей Огородников|Sergey-Ogorodnikov]] в рамках [[Встречи OmsDotNet №1|OmsDotNet-1]].
 
+## Слайды
+
+https://speakerdeck.com/dotnetru/sierghiei-oghorodnikov-roslyn-code-analyzers
+
+## Видео
+
+[![Видео](https://i.ytimg.com/vi/9OxyvRnaICY/sddefault.jpg)](https://www.youtube.com/watch?v=9OxyvRnaICY)
+

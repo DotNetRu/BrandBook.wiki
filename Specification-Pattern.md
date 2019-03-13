@@ -6,3 +6,11 @@
 
 Доклад представил [[Владислав Шакиров|Vladislav-Shakirov]] в рамках [[Встречи OmsDotNet №1|OmsDotNet-1]].
 
+## Слайды
+
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/e5b04326904744c2b7c3c9557becadc7/slide_0.jpg?496159)](https://speakerdeck.com/dotnetru/vladislav-shakirov-pattiern-spietsifikatsiia)
+
+## Видео
+
+[![Видео](https://i.ytimg.com/vi/KON42vzlMvo/sddefault.jpg)](https://www.youtube.com/watch?v=KON42vzlMvo)
+
