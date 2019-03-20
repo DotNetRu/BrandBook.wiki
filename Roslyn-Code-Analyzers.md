@@ -8,7 +8,7 @@
 
 ## Слайды
 
-https://speakerdeck.com/dotnetru/sierghiei-oghorodnikov-roslyn-code-analyzers
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/8fef1335603f4040a8caa19343d95481/slide_0.jpg?496155)](https://speakerdeck.com/dotnetru/sierghiei-oghorodnikov-roslyn-code-analyzers)
 
 ## Видео
 

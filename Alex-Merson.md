@@ -2,7 +2,7 @@
 
 [![Photo](./Alex-Merson/Alex-Merson-small.jpg)](./Alex-Merson/Alex-Merson.jpg)
 
-Работает в компании [HiQo Solutions](https://www.hiqo-solutions.com/)
+Работает в компании [Intermedia](https://www.intermedia.net/)
 
 Software Developer, Architect, PhD. В HiQo Solutions работает на back-end довольно крупного enterprise-проекта. Любит красивую архитектуру и увлекательный код. С интересом поглядывает в сторону функционального программирования.
 
