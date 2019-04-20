@@ -19,3 +19,4 @@ Lead Software Engineer в компании EPAM, где разрабатывае
 - [[Test Last, Test First, TDD: когда применять тот или иной подход|Test-Last-Test-First-TDD]] (7 февраля 2019 г.)
 - [[Круглый стол HR и IT: дружить нельзя воевать|Round-Table-HR-and-IT-Friends-or-Fight]] (23 марта 2019 г.)
 - [[Садимся на два стула одновременно: изолированные функциональные тесты ASP.NET Core WebAPI|Sit-on-Two-Chairs-at-Same-Time-Isolated-Tests]] (23 марта 2019 г.)
+- [[Самые вкусные возможности Visual Studio 2019|Most-Delicious-Features-of-Visual-Studio-2019]] (18 апреля 2019 г.)

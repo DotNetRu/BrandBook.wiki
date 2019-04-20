@@ -13,3 +13,4 @@ DevOps в душе, Full Stack на практике, автор методол�
 ## Доклады
 
 - [[LXC/LXD или как мы переводили легаси проект на контейнеры|LXC-LXD-Legacy-Project-to-Containers]] (17 марта 2018 г.)
+- [[Pattern Matching в C# 8|CSharp-8-Pattern-Matching]] (18 апреля 2019 г.)
