@@ -6,3 +6,11 @@
 
 Доклад представил [[Дмитрий Фёдоров|Dmitry-Fedorov]] в рамках [[Встречи SpbDotNet №42|SpbDotNet-42]].
 
+## Слайды
+
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/b174da5adf314f46bdc0bef0199e8ed1/slide_0.jpg?506542)](https://speakerdeck.com/dotnetru/dmitrii-fiodorov-sso-na-bazie-openid-connect-v-korporativnoi-sistiemie)
+
+## Видео
+
+[![Видео](https://i.ytimg.com/vi/bF0JhYxeg7I/sddefault.jpg)](https://www.youtube.com/watch?v=bF0JhYxeg7I)
+

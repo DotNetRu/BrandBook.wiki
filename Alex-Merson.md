@@ -16,3 +16,4 @@ Software Developer, Architect, PhD. В HiQo Solutions работает на back
 - [[Domain Driven Design: профит малой кровью|Domain-Driven-Design-Profit-of-Little-Blood]] (28 сентября 2017 г.)
 - [[ASP.NET Boilerplate: фреймворк по заветам Domain Driven Design|ASP-NET-Boilerplate]] (21 июня 2018 г.)
 - [[Круглый стол «Платформа .NET для архитектора»|Round-Table-NET-Platform-for-Architect]] (28 июля 2018 г.)
+- [[Круглый стол HR и IT: дружить нельзя воевать|Round-Table-HR-and-IT-Friends-or-Fight]] (23 марта 2019 г.)
