@@ -6,3 +6,7 @@ Visual Studio 2019 вышла только в этом месяце, и не в�
 
 Доклад представил [[Александр Кугушев|Alexander-Kugushev]] в рамках [[Встречи SpbDotNet №44|SpbDotNet-44]].
 
+## Слайды
+
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/0265ea5f31c54a8baf53816f5c24055b/slide_0.jpg?512799)](https://speakerdeck.com/dotnetru/alieksandr-kughushiev-samyie-vkusnyie-vozmozhnosti-visual-studio-2019)
+

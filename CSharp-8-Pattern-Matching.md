@@ -6,3 +6,7 @@ Pattern Matching и с чем его едят. Пройдёмся по исто�
 
 Доклад представил [[Кирилл Полетаев|Kirill-Poletaev]] в рамках [[Встречи SpbDotNet №44|SpbDotNet-44]].
 
+## Слайды
+
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/f8a294b7d12048b7804413d03c26f83f/slide_0.jpg?512797)](https://speakerdeck.com/dotnetru/kirill-polietaiev-pattern-matching-v-c-number-8)
+

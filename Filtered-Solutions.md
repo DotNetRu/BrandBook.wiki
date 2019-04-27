@@ -6,3 +6,7 @@
 
 Доклад представил [[Роман Булдыгин|Roman-Bulygin]] в рамках [[Встречи SpbDotNet №44|SpbDotNet-44]].
 
+## Слайды
+
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/e5182643bdb64d808c92f0285a8109ab/slide_0.jpg?512800)](https://speakerdeck.com/dotnetru/roman-buldyghin-filtered-solutions)
+
