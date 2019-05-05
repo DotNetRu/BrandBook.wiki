@@ -10,3 +10,4 @@ https://selectel.ru/
 
 - [[Встреча SpbDotNet №19 (13 апреля 2017 г.)|SpbDotNet-19]]
 - [[Встреча SpbDotNet №30 (20 апреля 2018 г.)|SpbDotNet-30]]
+- [[Встреча SpbDotNet №45 (14 мая 2019 г.)|SpbDotNet-45]]

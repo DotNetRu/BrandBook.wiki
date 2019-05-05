@@ -15,3 +15,4 @@ Raffaele Rialdi is a senior Software Architect working as a consultant, speaker 
 ## Доклады
 
 - [[Migrating server apps from the .NET Framework to .NET Core|Migrating-from-NET-Framework-to-NET-Core]] (21 ноября 2018 г.)
+- [[Deep dive into the ASP.NET Core authorization framework|Deep-Div-into-ASP-Core-Authorization]] (14 мая 2019 г.)

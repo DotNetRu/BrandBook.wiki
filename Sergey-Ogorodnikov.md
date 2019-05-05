@@ -13,4 +13,4 @@
 ## Доклады
 
 - [[Roslyn code analyzers|Roslyn-Code-Analyzers]] (7 февраля 2019 г.)
-- [[A proper way to develop a REST service|A-proper-way-to-develop-a-REST-service]] (7 февраля 2019 г.)
+- [[A proper way to develop a REST service|A-proper-way-to-develop-a-REST-service]] (18 апреля 2019 г.)

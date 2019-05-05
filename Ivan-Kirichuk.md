@@ -8,4 +8,4 @@ Fullstack разработчик в Райффайзенбанк. Занимае
 
 ## Доклады
 
-- [[Background processes frameworks in ASP.NET|Background-processes-frameworks-in-ASP-NET]] (7 февраля 2019 г.)
+- [[Background processes frameworks in ASP.NET|Background-processes-frameworks-in-ASP-NET]] (18 апреля 2019 г.)
