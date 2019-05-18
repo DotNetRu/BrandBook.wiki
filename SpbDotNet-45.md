@@ -4,7 +4,7 @@
 
 ## Доклады
 
-- [[Raffaele Rialdi|Raffaele-Rialdi]] [[«Deep dive into the ASP.NET Core authorization framework»|Deep-Div-into-ASP-Core-Authorization]]
+- [[Raffaele Rialdi|Raffaele-Rialdi]] [[«Deep dive into the ASP.NET Core authorization framework»|Deep-Dive-into-ASP-Core-Authorization]]
 - [[Konrad Kokosa|Konrad-Kokosa]] [[«Ref struct, ref readonly struct, ref returning, ref everything!»|Ref-Everything]]
 
 ## Место

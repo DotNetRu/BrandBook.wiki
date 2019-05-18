@@ -15,3 +15,7 @@
 
 [![Слайды](https://speakerd.s3.amazonaws.com/presentations/43340bfcd6454cf59032094fedd9f5f1/slide_0.jpg?512798)](https://speakerdeck.com/dotnetru/dmitrii-pavlov-visual-studio-extensibility-osnovnyie-vozmozhnosti)
 
+## Видео
+
+[![Видео](https://i.ytimg.com/vi/zfl5IHJnr9I/sddefault.jpg)](https://www.youtube.com/watch?v=zfl5IHJnr9I)
+

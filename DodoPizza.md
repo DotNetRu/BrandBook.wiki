@@ -2,7 +2,7 @@
 
 [![Logo](./Friends/DodoPizza-small.png)](./Friends/DodoPizza.png)
 
-https://dodopizza.ru/
+https://dodois.com/
 
 Додо Пиццa — сеть пиццерий, использующая современные IT технологии.
 

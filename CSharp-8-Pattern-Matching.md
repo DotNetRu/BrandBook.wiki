@@ -10,3 +10,7 @@ Pattern Matching и с чем его едят. Пройдёмся по исто�
 
 [![Слайды](https://speakerd.s3.amazonaws.com/presentations/f8a294b7d12048b7804413d03c26f83f/slide_0.jpg?512797)](https://speakerdeck.com/dotnetru/kirill-polietaiev-pattern-matching-v-c-number-8)
 
+## Видео
+
+[![Видео](https://i.ytimg.com/vi/oEi23omYFek/sddefault.jpg)](https://www.youtube.com/watch?v=oEi23omYFek)
+
