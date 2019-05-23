@@ -8,6 +8,7 @@ Author of the Pro .NET Memory Management book. Programming for over a dozen year
 
 ## Контакты
 
+- Блог: http://tooslowexception.com/
 - Twitter: https://twitter.com/konradkokosa
 
 ## Доклады
