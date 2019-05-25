@@ -9,3 +9,4 @@ https://dodois.com/
 ## Встречи
 
 - [[Встреча MskDotNet №9 (20 апреля 2017 г.)|MskDotNet-9]]
+- [[Встреча NnvDotNet №1 (22 мая 2019 г.)|NnvDotNet-1]]

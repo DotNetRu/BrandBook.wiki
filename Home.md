@@ -12,3 +12,4 @@
 - [[Казань|KznDotNet]]
 - [[Новосибирск|NskDotNet]]
 - [[Омск|OmsDotNet]]
+- [[Нижний Новгород|NnvDotNet]]
