@@ -13,3 +13,4 @@
 - [[Новосибирск|NskDotNet]]
 - [[Омск|OmsDotNet]]
 - [[Нижний Новгород|NnvDotNet]]
+- [[Уфа|UfaDotNet]]
