@@ -12,3 +12,7 @@ I believe so, as all those changes perfectly fit into the ongoing process of spe
 
 [![Слайды](https://speakerd.s3.amazonaws.com/presentations/066164353af647e6b128b58edbef757d/slide_0.jpg?518491)](https://speakerdeck.com/dotnetru/konrad-kokosa-ref-struct-ref-readonly-struct-ref-returning-ref-everything)
 
+## Видео
+
+[![Видео](https://i.ytimg.com/vi/bYBbhqvC26Y/sddefault.jpg)](https://www.youtube.com/watch?v=bYBbhqvC26Y)
+

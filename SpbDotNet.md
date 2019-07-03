@@ -1,7 +1,8 @@
-﻿Встреч: 45, Докладчиков: 77, Докладов: 115, Друзей: 17, Мест: 18
+﻿Встреч: 46, Докладчиков: 78, Докладов: 117, Друзей: 17, Мест: 18
 
 ## Встречи
 
+- [[Встреча SpbDotNet №46 (27 июня 2019 г.)|SpbDotNet-46]]: _[[Даниил Доронкин|Daniel-Doronkin]]_, _[[Иван Патудин|Ivan-Patudin]]_
 - [[Встреча SpbDotNet №45 (14 мая 2019 г.)|SpbDotNet-45]]: _[[Raffaele Rialdi|Raffaele-Rialdi]]_, _[[Konrad Kokosa|Konrad-Kokosa]]_
 - [[Встреча SpbDotNet №44 (18 апреля 2019 г.)|SpbDotNet-44]]: _[[Андрей Карпов|Andrey-Karpov]]_, _[[Александр Шевченко|Alexander-Shevchenko]]_, _[[Кирилл Полетаев|Kirill-Poletaev]]_, _[[Роман Булдыгин|Roman-Bulygin]]_, _[[Дмитрий Павлов|Dmitry-Pavlov]]_, _[[Александр Кугушев|Alexander-Kugushev]]_
 - [[Встреча SpbDotNet №43 (23 марта 2019 г.)|SpbDotNet-43]]: _[[Анатолий Кулаков|Anatoly-Kulakov]]_, _[[Алексей Мерсон|Alex-Merson]]_, _[[Андрей Степанов|Andrey-Stepanov]]_, _[[Ирина Ананьева|Irina-Ananieva]]_, _[[Александр Кугушев|Alexander-Kugushev]]_

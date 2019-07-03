@@ -12,3 +12,7 @@ During the session, after analyzing all the pieces that builds up the new author
 
 [![Слайды](https://speakerd.s3.amazonaws.com/presentations/0fd7c1066a8d4adbad3c33d879d30636/slide_0.jpg?517362)](https://speakerdeck.com/dotnetru/raffaele-rialdi-deep-dive-into-the-asp-dot-net-core-authorization-framework)
 
+## Видео
+
+[![Видео](https://i.ytimg.com/vi/Fw2trz2HMvE/sddefault.jpg)](https://www.youtube.com/watch?v=Fw2trz2HMvE)
+

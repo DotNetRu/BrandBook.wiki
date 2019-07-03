@@ -8,3 +8,7 @@
 
 Доклад представил [[Роман Неволин|Roman-Nevolin]] в рамках [[Встречи NnvDotNet №1|NnvDotNet-1]].
 
+## Слайды
+
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/64e62e98a5744113b65bad89b835ce34/slide_0.jpg?520409)](https://speakerdeck.com/dotnetru/roman-nievolin-pochiemu-vasha-arkhitiektura-funktsional-naia-i-kak-s-etim-zhit)
+

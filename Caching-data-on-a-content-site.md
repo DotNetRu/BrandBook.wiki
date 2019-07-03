@@ -6,7 +6,3 @@
 
 Доклад представил [[Серафим Прозоров|Serafim-Prozorov]] в рамках [[Встречи MskDotNet №19|MskDotNet-19]].
 
-## Видео
-
-[![Видео](https://i.ytimg.com/vi/pvc9ZjuCZ64/sddefault.jpg)](https://www.youtube.com/watch?v=pvc9ZjuCZ64)
-

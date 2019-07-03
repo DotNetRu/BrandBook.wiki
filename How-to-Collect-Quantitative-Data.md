@@ -8,3 +8,7 @@
 
 Доклад представили [[Олег Блохин|Oleg-Blokhin]] и [[Матвей Григорьев|Matvey-Grigorev]] в рамках [[Встречи NnvDotNet №1|NnvDotNet-1]].
 
+## Слайды
+
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/6b9272752caa45bf9dc316db73f271b2/slide_0.jpg?520410)](https://speakerdeck.com/dotnetru/oliegh-blokhin-i-matviei-grighor-iev-kak-orghanizovat-sbor-kolichiestviennykh-dannykh-o-rabotie-net-prilozhieniia-iesli-niekomu-eto-sdielat-za-vas)
+
