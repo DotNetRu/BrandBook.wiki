@@ -2,7 +2,7 @@
 
 [![Photo](./Dmitry-Voznesensky/Dmitry-Voznesensky-small.jpg)](./Dmitry-Voznesensky/Dmitry-Voznesensky.jpg)
 
-Работает в компании [АО «Альфа-Банк»](https://alfabank.ru/)
+Работает в компании [Альфа-Банк](https://alfabank.ru/)
 
 Архитектор направления Центр компетенций .NET. Опыт проектирования и разработки более 8 лет. Обожает сложные интеграции и новые вызовы.
 

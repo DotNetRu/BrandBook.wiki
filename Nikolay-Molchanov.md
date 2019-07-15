@@ -2,7 +2,7 @@
 
 [![Photo](./Nikolay-Molchanov/Nikolay-Molchanov-small.jpg)](./Nikolay-Molchanov/Nikolay-Molchanov.jpg)
 
-Работает в компании [Альфа-Банк](https://alfabank.ru/)
+Работает в компании []()
 
 Руководитель центра компетенции .NET в Альфа-Банке
 
