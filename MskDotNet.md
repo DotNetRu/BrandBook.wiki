@@ -1,7 +1,8 @@
-﻿Встреч: 29, Докладчиков: 56, Докладов: 62, Друзей: 15, Мест: 18
+﻿Встреч: 30, Докладчиков: 58, Докладов: 64, Друзей: 16, Мест: 19
 
 ## Встречи
 
+- [[Встреча MskDotNet №30 (11 декабря 2018 г.)|MskDotNet-30]]: _[[Игорь Чакрыгин|Igor-Chakrygin]]_, _[[Владимир Куликов|Vladimir-Kulikov]]_
 - [[Встреча MskDotNet №29 (21 ноября 2018 г.)|MskDotNet-29]]: _[[Вагиф Абилов|Vagif-Abilov]]_, _[[Raffaele Rialdi|Raffaele-Rialdi]]_
 - [[Встреча MskDotNet №28 (18 октября 2018 г.)|MskDotNet-28]]: _[[Виталий Езепчук|Vitaliy-Ezepchuk]]_, _[[Кирилл Маурин|Kirill-Maurin]]_
 - [[Встреча MskDotNet №27 (18 сентября 2018 г.)|MskDotNet-27]]: _[[Дмитрий Дорогой|Dmitry-Dorogoy]]_, _[[Анна Рысина|Anna-Rysina]]_, _[[Антон Сысоев|Anton-Sysoev]]_, _[[Кирилл Маурин|Kirill-Maurin]]_, _[[Денис Куликов|Denis-Kulikov]]_, _[[Елизавета Голенок|Elizabeth-Holenok]]_, _[[Кирилл Литвеев|Kirill-Litveev]]_
@@ -34,4 +35,4 @@
 
 ## Друзья
 
-[![Microsoft Corporation](./Friends/Microsoft-small.png)](./Microsoft) [![CUSTIS](./Friends/CUSTIS-small.png)](./CUSTIS) [![Odin (Ingram Micro)](./Friends/Odin-small.png)](./Odin) [![Тинькофф](./Friends/Tinkoff-small.png)](./Tinkoff) [![Яндекс](./Friends/Yandex-small.png)](./Yandex) [![Rambler&Co](./Friends/Rambler-small.png)](./Rambler) [![ФИНАМ](./Friends/FINAM-small.png)](./FINAM) [![Luxoft](./Friends/Luxoft-small.png)](./Luxoft) [![АО Лаборатория Касперского](./Friends/Kaspersky-small.png)](./Kaspersky) [![Сбербанк-Технологии](./Friends/SberbankTechnology-small.png)](./SberbankTechnology) [![Deutsche Bank](./Friends/DeutscheBank-small.png)](./DeutscheBank) [![Додо Пиццa](./Friends/DodoPizza-small.png)](./DodoPizza) [![Райффайзенбанк](./Friends/RaiffeisenBank-small.png)](./RaiffeisenBank) [![Mail.Ru Group](./Friends/MailRu-small.png)](./MailRu) [![АО «Альфа-Банк»](./Friends/AlfaBank-small.png)](./AlfaBank)
+[![Odin (Ingram Micro)](./Friends/Odin-small.png)](./Odin) [![Microsoft Corporation](./Friends/Microsoft-small.png)](./Microsoft) [![CUSTIS](./Friends/CUSTIS-small.png)](./CUSTIS) [![Сбербанк-Технологии](./Friends/SberbankTechnology-small.png)](./SberbankTechnology) [![Тинькофф](./Friends/Tinkoff-small.png)](./Tinkoff) [![Яндекс](./Friends/Yandex-small.png)](./Yandex) [![Luxoft](./Friends/Luxoft-small.png)](./Luxoft) [![Deutsche Bank](./Friends/DeutscheBank-small.png)](./DeutscheBank) [![АО Лаборатория Касперского](./Friends/Kaspersky-small.png)](./Kaspersky) [![Rambler&Co](./Friends/Rambler-small.png)](./Rambler) [![ФИНАМ](./Friends/FINAM-small.png)](./FINAM) [![Додо Пиццa](./Friends/DodoPizza-small.png)](./DodoPizza) [![Райффайзенбанк](./Friends/RaiffeisenBank-small.png)](./RaiffeisenBank) [![OZON.ru](./Friends/OZON-small.png)](./OZON) [![АО «Альфа-Банк»](./Friends/AlfaBank-small.png)](./AlfaBank) [![Mail.Ru Group](./Friends/MailRu-small.png)](./MailRu)
