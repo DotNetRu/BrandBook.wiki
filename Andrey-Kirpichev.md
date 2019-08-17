@@ -9,3 +9,4 @@
 ## Доклады
 
 - [[Гибкая модульность инструментами АОП|Flexible-modularity-with-AOP-tools]] (12 октября 2017 г.)
+- [[Unity3d + Flyweight – Оптимизация сеточной 2d карты|Flyweight-pattern-in-Unity3D]] (11 декабря 2018 г.)
