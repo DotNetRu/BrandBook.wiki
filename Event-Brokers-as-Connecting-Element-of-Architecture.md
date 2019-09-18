@@ -10,3 +10,7 @@
 
 [![Слайды](https://speakerd.s3.amazonaws.com/presentations/536f6c491f664089a2b0a32367c6d9a9/slide_0.jpg?539520)](https://speakerdeck.com/dotnetru/dmitrii-niestieruk-brokiery-sobytii-kak-sviazuiushchii-eliemient-arkhitiektury)
 
+## Видео
+
+[![Видео](https://i.ytimg.com/vi/1m6DxBqirc8/sddefault.jpg)](https://www.youtube.com/watch?v=1m6DxBqirc8)
+

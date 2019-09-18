@@ -15,3 +15,7 @@
 
 [![Слайды](https://speakerd.s3.amazonaws.com/presentations/6959eb70ed0047b6a0337455ce499640/slide_0.jpg?536412)](https://speakerdeck.com/dotnetru/oliegh-tarasov-pomoch-vsiem-chieloviekam-zachiem-my-napisali-svoi-dvizhok-chat-bota)
 
+## Видео
+
+[![Видео](https://i.ytimg.com/vi/CPriMB30uZ4/sddefault.jpg)](https://www.youtube.com/watch?v=CPriMB30uZ4)
+

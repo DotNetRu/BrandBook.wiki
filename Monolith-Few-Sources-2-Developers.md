@@ -22,3 +22,7 @@
 
 [![Слайды](https://speakerd.s3.amazonaws.com/presentations/d243f86d349b49c7935004616a156490/slide_0.jpg?539519)](https://speakerdeck.com/dotnetru/nikita-kozlov-monolit-niemnogho-iskhodnikov-2-razrabotchika-ieshchio-odna-istoriia-mighratsii-prilozhieniia-v-oblako)
 
+## Видео
+
+[![Видео](https://i.ytimg.com/vi/ZSuk_6kkEA0/sddefault.jpg)](https://www.youtube.com/watch?v=ZSuk_6kkEA0)
+

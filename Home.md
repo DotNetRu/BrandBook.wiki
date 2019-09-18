@@ -14,3 +14,6 @@
 - [[Омск|OmsDotNet]]
 - [[Нижний Новгород|NnvDotNet]]
 - [[Уфа|UfaDotNet]]
+- [[Самара|SamDotNet]]
+- [[Пенза|PnzDotNet]]
+- [[Краснодар|KrdDotNet]]

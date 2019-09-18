@@ -13,3 +13,4 @@
 ## Доклады
 
 - [[Мутационное тестирование в .NET|Mutation-Testin-in-NET]] (14 марта 2019 г.)
+- [[Битва SQL vs DocumentDB|Battle-SQL-vs-DocumentDB]] (19 сентября 2019 г.)
