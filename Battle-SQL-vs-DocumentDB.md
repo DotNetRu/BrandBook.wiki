@@ -7,3 +7,11 @@
 
 Доклад представили [[Николай Молчанов|Nikolay-Molchanov]] и [[Дмитрий Елисеев|Dmitry-Eliseev]] в рамках [[Встречи SpbDotNet №51|SpbDotNet-51]].
 
+## Демо
+
+[![Демо](https://avatars3.githubusercontent.com/u/1502943?s=400&v=4)](https://github.com/kroniak/mongodb-benchmark-samples)
+
+## Слайды
+
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/2fb6d2d869974feb9f31631ca35f9298/slide_0.jpg?554697)](https://speakerdeck.com/dotnetru/nikolai-molchanov-i-dmitrii-ielisieiev-bitva-sql-vs-documentdb)
+

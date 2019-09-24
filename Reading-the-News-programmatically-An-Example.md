@@ -8,3 +8,7 @@ We explore an example use case of one approach to reading news programmatically 
 
 Доклад представил [[Stewart Ridgway|Stewart-Ridgway]] в рамках [[Встречи SpbDotNet №50|SpbDotNet-50]].
 
+## Слайды
+
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/2e4c5c7f24614cdd9138e8f98d8fa593/slide_0.jpg?554695)](https://speakerdeck.com/dotnetru/stewart-ridgway-reading-the-news-programmatically-an-example)
+

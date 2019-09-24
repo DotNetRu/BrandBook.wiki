@@ -17,3 +17,4 @@
 - [[Вдумчиво и подробно поговорим о практике, теории и инструментах поддержки модульности в .NET|Practice-theory-and-tools-in-NET-modules]] (22 мая 2018 г.)
 - [[Поговорим о Performance. Круглый стол.|Round-table-Talk-about-Performance]] (18 сентября 2018 г.)
 - [[Масштабирование паттерна Disposable в рамках проекта|Scaling-the-Disposable-pattern]] (18 октября 2018 г.)
+- [[Круглый стол по теме "Новые технологии: быть или не быть новым технологиям в существующих решениях"|Round-Table-New-Technologies-in-Existing-Projects]] (14 марта 2019 г.)

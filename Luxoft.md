@@ -12,5 +12,6 @@ Luxoft — международная компания, занимающаяся
 - [[Встреча SpbDotNet №11 (20 мая 2016 г.)|SpbDotNet-11]]
 - [[Встреча MskDotNet №14 (14 ноября 2017 г.)|MskDotNet-14]]
 - [[Встреча MskDotNet №29 (21 ноября 2018 г.)|MskDotNet-29]]
+- [[Встреча MskDotNet №33 (14 марта 2019 г.)|MskDotNet-33]]
 - [[Встреча OmsDotNet №3 (30 мая 2019 г.)|OmsDotNet-3]]
 - [[Встреча SpbDotNet №47 (18 июля 2019 г.)|SpbDotNet-47]]

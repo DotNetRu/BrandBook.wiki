@@ -11,3 +11,4 @@ Intermedia предоставляет облачные сервисы для к�
 - [[Встреча SpbDotNet №21 (15 июня 2017 г.)|SpbDotNet-21]]
 - [[Встреча SpbDotNet №26 (31 января 2018 г.)|SpbDotNet-26]]
 - [[Встреча SpbDotNet №39 (24 января 2019 г.)|SpbDotNet-39]]
+- [[Встреча SpbDotNet №52 (3 октября 2019 г.)|SpbDotNet-52]]

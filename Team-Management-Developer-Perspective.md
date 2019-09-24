@@ -6,3 +6,7 @@
 
 Доклад представил [[Михаил Галушко|Mikhail-Galushko]] в рамках [[Встречи SpbDotNet №51|SpbDotNet-51]].
 
+## Слайды
+
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/40c26a0ab50847feac86e1b19223018f/slide_0.jpg?554698)](https://speakerdeck.com/dotnetru/mikhail-galushko-upravlieniie-komandoi-vzghliad-so-storony-razrabotchika)
+
