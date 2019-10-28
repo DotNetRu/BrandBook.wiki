@@ -21,3 +21,5 @@
 - [[Интересные подходы в реализации паттернов проектирования в C#|Design-Pattern-Observations]] (15 июня 2017 г.)
 - [[Хорошие идеи в современных языках программирования|Good-Ideas-in-Programming-Languages]] (15 июня 2017 г.)
 - [[Брокеры событий как связующий элемент архитектуры|Event-Brokers-as-Connecting-Element-of-Architecture]] (15 августа 2019 г.)
+- [[Пролетая над уровнем абстракции|Flying-Over-the-Level-of-Abstraction]] (17 октября 2019 г.)
+- [[Разработка ПО для архитектуры и дизайна|Software-Development-for-Architecture-and-Design]] (17 октября 2019 г.)

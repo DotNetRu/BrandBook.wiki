@@ -6,3 +6,11 @@ HttpClient является неотъемлимой частью большин
 
 Доклад представил [[Риваль Абдрахманов|Rival-Abdrakhmanov]] в рамках [[Встречи SpbDotNet №52|SpbDotNet-52]].
 
+## Слайды
+
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/a46b0b6eea644f3e9f546595f044e856/slide_0.jpg?563710)](https://speakerdeck.com/dotnetru/rival-abdrakhmanov-httpclient-osnovnyie-oshibki-i-sposoby-kak-ikh-izbiezhat)
+
+## Видео
+
+[![Видео](https://i.ytimg.com/vi/r16Zx591LJs/sddefault.jpg)](https://www.youtube.com/watch?v=r16Zx591LJs)
+

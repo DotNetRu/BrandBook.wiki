@@ -15,3 +15,7 @@
 
 [![Слайды](https://speakerd.s3.amazonaws.com/presentations/2fb6d2d869974feb9f31631ca35f9298/slide_0.jpg?554697)](https://speakerdeck.com/dotnetru/nikolai-molchanov-i-dmitrii-ielisieiev-bitva-sql-vs-documentdb)
 
+## Видео
+
+[![Видео](https://i.ytimg.com/vi/E8EwG3RE1XE/sddefault.jpg)](https://www.youtube.com/watch?v=E8EwG3RE1XE)
+

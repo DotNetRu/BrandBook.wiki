@@ -12,3 +12,7 @@ The presentation will start with a Trading 101 before diving into how a collabor
 
 [![Слайды](https://speakerd.s3.amazonaws.com/presentations/e76b3510257f4486b62e7c2af9e24b04/slide_0.jpg?554694)](https://speakerdeck.com/dotnetru/chris-ryder-near-silent-trading)
 
+## Видео
+
+[![Видео](https://i.ytimg.com/vi/0t_S2KZaumw/sddefault.jpg)](https://www.youtube.com/watch?v=0t_S2KZaumw)
+

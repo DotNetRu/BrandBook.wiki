@@ -1,0 +1,20 @@
+﻿# Александр Кузнецов «Введение в SignalR»
+
+SignalR – это технология, которая позволяет обмениваться мгновенными сообщениями между клиентом и сервером. Мы поговорим о том, для чего нужна эта технология, как она изменилась с выходом .NET Core и как её можно применять на практике.
+
+---
+
+Доклад представил [[Александр Кузнецов|Alexander-Kuznetsov]] в рамках [[Встречи SarDotNet №4|SarDotNet-4]].
+
+## Демо
+
+[![Демо](https://avatars1.githubusercontent.com/u/28261519?s=400&v=4)](https://github.com/akuzn1/SpaceGameSignalRDemo)
+
+## Слайды
+
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/ae63a222179040f3abb9d38fba5e4b02/slide_0.jpg?475247)](https://speakerdeck.com/dotnetru/vviedieniie-v-signalr)
+
+## Видео
+
+[![Видео](https://i.ytimg.com/vi/n5SFKAAbIhk/sddefault.jpg)](https://www.youtube.com/watch?v=n5SFKAAbIhk)
+

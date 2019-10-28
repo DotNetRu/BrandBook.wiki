@@ -10,3 +10,11 @@
 
 Доклад представил [[Михаил Щербаков|Mikhail-Shcherbakov]] в рамках [[Встречи PnzDotNet №1|PnzDotNet-1]].
 
+## Слайды
+
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/d8db87fbc3144986a17124e57a1e495c/slide_0.jpg?566234)](https://speakerdeck.com/dotnetru/mikhail-shchierbakov-uiazvimosti-v-protsiessie-diesierializatsii-proshloie-nastoiashchieie-i-budushchieie)
+
+## Видео
+
+[![Видео](https://i.ytimg.com/vi/xOuaGzFGPG8/sddefault.jpg)](https://www.youtube.com/watch?v=xOuaGzFGPG8)
+

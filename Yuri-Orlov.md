@@ -14,3 +14,4 @@
 ## Доклады
 
 - [[Сервер для многопользовательской игры на .NET Core под Linux|Multiplayer-game-server-NET-Core-Linux]] (28 февраля 2018 г.)
+- [[Магия Dapper + Oracle|Magic-of-Dapper-plus-Oracle]] (3 ноября 2018 г.)
