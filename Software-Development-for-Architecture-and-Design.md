@@ -6,3 +6,11 @@
 
 Доклад представил [[Дмитрий Нестерук|Dmitri-Nesteruk]] в рамках [[Встречи SpbDotNet №53|SpbDotNet-53]].
 
+## Слайды
+
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/d168310e062544439c7b2cc7b445e997/slide_0.jpg?568722)](https://speakerdeck.com/dotnetru/dmitrii-niestieruk-razrabotka-po-dlia-arkhitiektury-i-dizaina)
+
+## Видео
+
+[![Видео](https://i.ytimg.com/vi/26bM0yiB5eE/sddefault.jpg)](https://www.youtube.com/watch?v=26bM0yiB5eE)
+

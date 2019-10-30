@@ -6,3 +6,11 @@
 
 Доклад представил [[Дмитрий Нестерук|Dmitri-Nesteruk]] в рамках [[Встречи SpbDotNet №53|SpbDotNet-53]].
 
+## Слайды
+
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/13b5811b89764b8e8700b72ec6fcd48d/slide_0.jpg?568721)](https://speakerdeck.com/dotnetru/dmitrii-niestieruk-prolietaia-nad-urovniem-abstraktsii)
+
+## Видео
+
+[![Видео](https://i.ytimg.com/vi/Fu67U2px2Jo/sddefault.jpg)](https://www.youtube.com/watch?v=Fu67U2px2Jo)
+
