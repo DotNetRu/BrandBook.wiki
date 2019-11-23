@@ -8,4 +8,4 @@
 
 ## Доклады
 
-- [[Этот замечательный GraphQL|This-is-wonderful-GraphQL]] (27 июня 2019 г.)
+- [[Этот замечательный GraphQL|This-is-wonderful-GraphQL]] (17 октября 2019 г.)

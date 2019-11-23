@@ -4,8 +4,8 @@
 
 ## Доклады
 
-- [[Владимир Рогожин|Vladimir-Rogozhin]] [[«Реактивное программирование и его применение в frontend разработке (WPF)»|Reactive-Programming-And-Its-Application-In-Frontend-Development-WPF]]
 - [[Александр Баранов|Alexander-Baranov]] [[«Облачные сервисы: что, где и зачем?»|Cloud-Services-What-Where-And-What-For]]
+- [[Владимир Рогожин|Vladimir-Rogozhin]] [[«Реактивное программирование и его применение в frontend разработке (WPF)»|Reactive-Programming-And-Its-Application-In-Frontend-Development-WPF]]
 
 ## Место
 

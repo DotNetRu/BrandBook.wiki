@@ -9,3 +9,4 @@
 ## Доклады
 
 - [[Системы обмена сообщениями на примере MassTransit|Messaging-systems-using-MassTransit-as-an-example]] (13 октября 2016 г.)
+- [[Event sourcing в .NET|Event-sourcing-in-NET]] (19 ноября 2019 г.)

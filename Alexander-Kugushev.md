@@ -20,3 +20,5 @@ Lead Software Engineer в компании EPAM, где разрабатывае
 - [[Круглый стол HR и IT: дружить нельзя воевать|Round-Table-HR-and-IT-Friends-or-Fight]] (23 марта 2019 г.)
 - [[Садимся на два стула одновременно: изолированные функциональные тесты ASP.NET Core WebAPI|Sit-on-Two-Chairs-at-Same-Time-Isolated-Tests]] (23 марта 2019 г.)
 - [[Самые вкусные возможности Visual Studio 2019|Most-Delicious-Features-of-Visual-Studio-2019]] (18 апреля 2019 г.)
+- [[Круглый стол: Правда и вымысел IT подкастов|Round-Table-The-Truth-And-Fiction-Of-IT-Podcasts]] (27 июля 2019 г.)
+- [[.NET и Java: на сторонах ли разных силы мы?|DotNet-And-Java-Are-We-On-The-Sides-Of-Different-Forces]] (27 июля 2019 г.)

@@ -17,3 +17,4 @@
 - [[Самара|SamDotNet]]
 - [[Пенза|PnzDotNet]]
 - [[Краснодар|KrdDotNet]]
+- [[Екатеринбург|EkbDotNet]]

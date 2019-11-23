@@ -1,13 +1,14 @@
-﻿Встреч: 53, Докладчиков: 86, Докладов: 131, Друзей: 19, Мест: 21
+﻿Встреч: 54, Докладчиков: 89, Докладов: 135, Друзей: 19, Мест: 22
 
 ## Встречи
 
-- [[Встреча SpbDotNet №54 (27 ноября 2019 г.)|SpbDotNet-54]]: _[[Владимир Рогожин|Vladimir-Rogozhin]]_, _[[Александр Баранов|Alexander-Baranov]]_
+- [[Встреча SpbDotNet №54 (27 ноября 2019 г.)|SpbDotNet-54]]: _[[Александр Баранов|Alexander-Baranov]]_, _[[Владимир Рогожин|Vladimir-Rogozhin]]_
 - [[Встреча SpbDotNet №53 (17 октября 2019 г.)|SpbDotNet-53]]: _[[Дмитрий Нестерук|Dmitri-Nesteruk]]_
 - [[Встреча SpbDotNet №52 (3 октября 2019 г.)|SpbDotNet-52]]: _[[Риваль Абдрахманов|Rival-Abdrakhmanov]]_, _[[Алексей Мерсон|Alex-Merson]]_
 - [[Встреча SpbDotNet №51 (19 сентября 2019 г.)|SpbDotNet-51]]: _[[Николай Молчанов|Nikolay-Molchanov]]_, _[[Дмитрий Елисеев|Dmitry-Eliseev]]_, _[[Михаил Галушко|Mikhail-Galushko]]_
 - [[Встреча SpbDotNet №50 (10 сентября 2019 г.)|SpbDotNet-50]]: _[[Chris Ryder|Chris-Ryder]]_, _[[Stewart Ridgway|Stewart-Ridgway]]_
 - [[Встреча SpbDotNet №49 (15 августа 2019 г.)|SpbDotNet-49]]: _[[Никита Козлов|Nikita-Kozlov]]_, _[[Дмитрий Нестерук|Dmitri-Nesteruk]]_
+- [[Встреча SpbDotNet №48 (27 июля 2019 г.)|SpbDotNet-48]]: _[[Алексей Мерсон|Alex-Merson]]_, _[[Иван Патудин|Ivan-Patudin]]_, _[[Николай Молчанов|Nikolay-Molchanov]]_, _[[Андрей Ганин|Andrey-Ganin]]_, _[[Александр Фатин|Alexander-Fatin]]_, _[[Александр Кугушев|Alexander-Kugushev]]_, _[[Максим Шошин|Maxim-Shoshin]]_, _[[Анатолий Кулаков|Anatoly-Kulakov]]_, _[[Александр Бармин|Alexander-Barmin]]_
 - [[Встреча SpbDotNet №47 (18 июля 2019 г.)|SpbDotNet-47]]: _[[Георгий Плотников|George-Plotnikov]]_, _[[Станислав Сидристый|Stanislav-Sidristy]]_
 - [[Встреча SpbDotNet №46 (27 июня 2019 г.)|SpbDotNet-46]]: _[[Даниил Доронкин|Daniel-Doronkin]]_, _[[Иван Патудин|Ivan-Patudin]]_
 - [[Встреча SpbDotNet №45 (14 мая 2019 г.)|SpbDotNet-45]]: _[[Raffaele Rialdi|Raffaele-Rialdi]]_, _[[Konrad Kokosa|Konrad-Kokosa]]_
@@ -58,4 +59,4 @@
 
 ## Друзья
 
-[![DotNext](./Friends/DotNext-small.png)](./DotNext) [![JetBrains](./Friends/JetBrains-small.png)](./JetBrains) [![IT Global Meetup](./Friends/ITGM-small.png)](./ITGM) [![Arcadia](./Friends/Arcadia-small.png)](./Arcadia) [![Intermedia](./Friends/Intermedia-small.png)](./Intermedia) [![Selectel](./Friends/Selectel-small.png)](./Selectel) [![EPAM](./Friends/EPAM-small.png)](./EPAM) [![DataArt](./Friends/DataArt-small.png)](./DataArt) [![T-Systems](./Friends/T-Systems-small.png)](./T-Systems) [![Luxoft](./Friends/Luxoft-small.png)](./Luxoft) [![Microsoft Corporation](./Friends/Microsoft-small.png)](./Microsoft) [![Sprintbox](./Friends/Sprintbox-small.png)](./Sprintbox) [![Veeam Software](./Friends/Veeam-small.png)](./Veeam) [![Тинькофф](./Friends/Tinkoff-small.png)](./Tinkoff) [![SEMrush](./Friends/SEMrush-small.png)](./SEMrush) [![EMC](./Friends/EMC-small.png)](./EMC) [![Gazprom Marketing & Trading Ltd (Gazprom Germania Group)](./Friends/GazpromMt-small.png)](./GazpromMt) [![АО «Альфа-Банк»](./Friends/AlfaBank-small.png)](./AlfaBank) [![Контур](./Friends/Kontur-small.png)](./Kontur)
+[![DotNext](./Friends/DotNext-small.png)](./DotNext) [![JetBrains](./Friends/JetBrains-small.png)](./JetBrains) [![IT Global Meetup](./Friends/ITGM-small.png)](./ITGM) [![Arcadia](./Friends/Arcadia-small.png)](./Arcadia) [![Intermedia](./Friends/Intermedia-small.png)](./Intermedia) [![EPAM](./Friends/EPAM-small.png)](./EPAM) [![Luxoft](./Friends/Luxoft-small.png)](./Luxoft) [![Selectel](./Friends/Selectel-small.png)](./Selectel) [![T-Systems](./Friends/T-Systems-small.png)](./T-Systems) [![DataArt](./Friends/DataArt-small.png)](./DataArt) [![Sprintbox](./Friends/Sprintbox-small.png)](./Sprintbox) [![Microsoft Corporation](./Friends/Microsoft-small.png)](./Microsoft) [![Veeam Software](./Friends/Veeam-small.png)](./Veeam) [![Тинькофф](./Friends/Tinkoff-small.png)](./Tinkoff) [![SEMrush](./Friends/SEMrush-small.png)](./SEMrush) [![EMC](./Friends/EMC-small.png)](./EMC) [![Gazprom Marketing & Trading Ltd (Gazprom Germania Group)](./Friends/GazpromMt-small.png)](./GazpromMt) [![АО «Альфа-Банк»](./Friends/AlfaBank-small.png)](./AlfaBank) [![Контур](./Friends/Kontur-small.png)](./Kontur)

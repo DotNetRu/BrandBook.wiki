@@ -14,4 +14,4 @@
 
 - [[Roslyn code analyzers|Roslyn-Code-Analyzers]] (7 февраля 2019 г.)
 - [[A proper way to develop a REST service|A-proper-way-to-develop-a-REST-service]] (18 апреля 2019 г.)
-- [[Этот замечательный GraphQL|This-is-wonderful-GraphQL]] (27 июня 2019 г.)
+- [[Этот замечательный GraphQL|This-is-wonderful-GraphQL]] (17 октября 2019 г.)

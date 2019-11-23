@@ -1,6 +1,6 @@
 ﻿# Октябрьский OmsFullStack Meetup
 
-Октябрьский OmsFullStack Meetup состоялась 27 июня 2019 г.
+Октябрьский OmsFullStack Meetup состоялась 17 октября 2019 г.
 
 ## Доклады
 

@@ -25,3 +25,4 @@
 - [[Круглый стол «Будущее платформы .NET»|Round-Table-Future-of-NET-Platform]] (28 июля 2018 г.)
 - [[Круглый стол «Платформа .NET для архитектора»|Round-Table-NET-Platform-for-Architect]] (28 июля 2018 г.)
 - [[Круглый стол HR и IT: дружить нельзя воевать|Round-Table-HR-and-IT-Friends-or-Fight]] (23 марта 2019 г.)
+- [[Круглый стол: Правда и вымысел IT подкастов|Round-Table-The-Truth-And-Fiction-Of-IT-Podcasts]] (27 июля 2019 г.)

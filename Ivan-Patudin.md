@@ -13,3 +13,4 @@
 ## Доклады
 
 - [[Clean Architectures|Clean-Architectures]] (27 июня 2019 г.)
+- [[Круглый стол: Практика применения чистой архитектуры|Round-Table-Practice-Of-Pure-Architecture]] (27 июля 2019 г.)
