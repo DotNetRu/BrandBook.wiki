@@ -18,3 +18,4 @@
 - [[Как перестать бояться и подружиться с MSBuild|Stop-being-afraid-and-make-friends-with-MSBuild]] (16 декабря 2017 г.)
 - [[C# в браузере — миф или реальность?|C-Sharp-in-the-browser-myth-or-reality]] (4 сентября 2018 г.)
 - [[Круглый стол по теме "Новые технологии: быть или не быть новым технологиям в существующих решениях"|Round-Table-New-Technologies-in-Existing-Projects]] (14 марта 2019 г.)
+- [[Кросс-платформенное объектно-ориентированное взаимодействие C# и C++|Crossplatform-OO-Interaction-between-Csharp-and-Cpp]] (15 августа 2019 г.)

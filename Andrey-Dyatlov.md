@@ -14,3 +14,4 @@
 ## Доклады
 
 - [[Кросс-процедурные анализы на примере локальных функций в ReSharper|Cross-procedural-Analysis-for-Local-Functions-in-Resharper]] (19 апреля 2019 г.)
+- [[Nullable reference types — advanced guide|Nullable-Reference-Types-Advanced-Guide]] (12 декабря 2019 г.)

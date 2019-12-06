@@ -7,3 +7,7 @@
 
 Доклад представил [[Владимир Рогожин|Vladimir-Rogozhin]] в рамках [[Встречи SpbDotNet №54|SpbDotNet-54]].
 
+## Слайды
+
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/a1b78862708a423eb65afb1daa6a8790/slide_0.jpg?579204)](https://speakerdeck.com/dotnetru/vladimir-roghozhin-rieaktivnoie-proghrammirovaniie-i-iegho-primienieniie-v-frontend-razrabotkie-wpf)
+

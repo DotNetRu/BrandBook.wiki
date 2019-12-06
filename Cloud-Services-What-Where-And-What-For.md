@@ -6,3 +6,7 @@
 
 Доклад представил [[Александр Баранов|Alexander-Baranov]] в рамках [[Встречи SpbDotNet №54|SpbDotNet-54]].
 
+## Слайды
+
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/061f109580df4584a1f8267e831f9593/slide_0.jpg?579203)](https://speakerdeck.com/dotnetru/alieksandr-baranov-oblachnyie-siervisy-chto-ghdie-i-zachiem)
+

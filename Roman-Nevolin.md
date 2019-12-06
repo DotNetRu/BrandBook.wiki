@@ -21,3 +21,4 @@
 - [[Провайдеры типов без боли и магии|Type-Providers-without-Pain-and-Magic]] (23 ноября 2017 г.)
 - [[Многоликий Machine Learning|Manyfaced-Machine-Learning]] (17 марта 2018 г.)
 - [[Почему ваша архитектура функциональная и как с этим жить|Why-is-Your-Architecture-Functional]] (22 мая 2019 г.)
+- [[Почему ваша архитектура функциональная и как с этим жить|Why-your-architecture-is-functional]] (15 августа 2019 г.)
