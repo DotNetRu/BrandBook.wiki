@@ -14,4 +14,5 @@ https://www.raiffeisen.ru/
 - [[Встреча OmsDotNet №2 (18 апреля 2019 г.)|OmsDotNet-2]]
 - [[Встреча MskDotNet №36 (25 июня 2019 г.)|MskDotNet-36]]
 - [[Встреча OmsDotNet №4 (27 июня 2019 г.)|OmsDotNet-4]]
+- [[Встреча MskDotNet №39 (12 сентября 2019 г.)|MskDotNet-39]]
 - [[Октябрьский OmsFullStack Meetup (17 октября 2019 г.)|OmsDotNet-5]]

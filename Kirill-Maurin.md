@@ -18,4 +18,4 @@
 - [[Поговорим о Performance. Круглый стол.|Round-table-Talk-about-Performance]] (18 сентября 2018 г.)
 - [[Масштабирование паттерна Disposable в рамках проекта|Scaling-the-Disposable-pattern]] (18 октября 2018 г.)
 - [[Круглый стол по теме "Новые технологии: быть или не быть новым технологиям в существующих решениях"|Round-Table-New-Technologies-in-Existing-Projects]] (14 марта 2019 г.)
-- [[Чем значимые типы отличаются от ссылочных?|Difference-between-value-and-reference-types]] (19 ноября 2019 г.)
+- [[Чем значимые типы отличаются от ссылочных?|Difference-between-value-and-reference-types]] (16 июля 2019 г.)

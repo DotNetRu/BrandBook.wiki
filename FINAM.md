@@ -10,4 +10,4 @@ https://www.finam.ru/
 
 - [[Встреча MskDotNet №12 (12 сентября 2017 г.)|MskDotNet-12]]
 - [[MskDotNet Новогодний Субботник (16 декабря 2017 г.)|MskDotNet-15]]
-- [[Встреча MskDotNet №37 (19 ноября 2019 г.)|MskDotNet-37]]
+- [[Встреча MskDotNet №37 (16 июля 2019 г.)|MskDotNet-37]]
