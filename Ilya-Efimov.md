@@ -9,3 +9,4 @@
 ## Доклады
 
 - [[IoC/DI на примере Autofac|Autofac-as-IoC-DI]] (21 февраля 2017 г.)
+- [[Обзор Xamarin Forms|Overview-Xamarin-Forms]] (10 октября 2019 г.)

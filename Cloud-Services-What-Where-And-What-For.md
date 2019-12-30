@@ -10,3 +10,7 @@
 
 [![Слайды](https://speakerd.s3.amazonaws.com/presentations/061f109580df4584a1f8267e831f9593/slide_0.jpg?579203)](https://speakerdeck.com/dotnetru/alieksandr-baranov-oblachnyie-siervisy-chto-ghdie-i-zachiem)
 
+## Видео
+
+[![Видео](https://i.ytimg.com/vi/Vs4HlPPN7Ms/sddefault.jpg)](https://www.youtube.com/watch?v=Vs4HlPPN7Ms)
+
