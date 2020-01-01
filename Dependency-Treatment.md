@@ -8,3 +8,11 @@
 
 Доклад представил [[Евгений Пешков|Evgeniy-Peshkov]] в рамках [[Встречи SpbDotNet №55|SpbDotNet-55]].
 
+## Слайды
+
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/062ea16d156f46f58a6e2fef542e8dc9/slide_0.jpg?587430)](https://speakerdeck.com/dotnetru/ievghienii-pieshkov-dot-net-liechieniie-zavisimostiei)
+
+## Видео
+
+[![Видео](https://i.ytimg.com/vi/WgB_YPf5mSU/sddefault.jpg)](https://www.youtube.com/watch?v=WgB_YPf5mSU)
+

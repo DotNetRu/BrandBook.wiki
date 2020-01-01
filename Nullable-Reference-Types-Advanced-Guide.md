@@ -15,3 +15,11 @@
 
 Доклад представил [[Андрей Дятлов|Andrey-Dyatlov]] в рамках [[Встречи SpbDotNet №55|SpbDotNet-55]].
 
+## Слайды
+
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/e9fa02a3554c4a56b957b9b3ce781c0b/slide_0.jpg?587645)](https://speakerdeck.com/dotnetru/andriei-diatlov-nullable-reference-types-advanced-guide)
+
+## Видео
+
+[![Видео](https://i.ytimg.com/vi/PgvSZlBNWr8/sddefault.jpg)](https://www.youtube.com/watch?v=PgvSZlBNWr8)
+
