@@ -9,3 +9,4 @@ https://europlan.ru/
 ## Встречи
 
 - [[Встреча MskDotNet №32 (31 января 2019 г.)|MskDotNet-32]]
+- [[Встреча MskDotNet №41 (5 ноября 2019 г.)|MskDotNet-41]]

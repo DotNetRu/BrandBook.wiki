@@ -8,7 +8,7 @@
 
 ## Демо
 
-[![Демо](https://avatars1.githubusercontent.com/u/809268?s=400&v=4)](https://github.com/m08pvv/MemoryModelDemos)
+[![Демо](https://avatars3.githubusercontent.com/u/40487664?s=400&v=4)](https://github.com/m08pvv/MemoryModelDemos)
 
 ## Слайды
 
