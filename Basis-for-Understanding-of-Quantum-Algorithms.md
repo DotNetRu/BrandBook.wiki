@@ -6,3 +6,7 @@
 
 Доклад представил [[Игорь Мамай|Igor-Mamay]] в рамках [[Встречи SpbDotNet №57|SpbDotNet-57]].
 
+## Слайды
+
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/632e23c97d6a49ed90f8f4069b37cc6c/slide_0.jpg?601191)](https://speakerdeck.com/dotnetru/ighor-mamai-ta-samaia-baza-dlia-ponimaniia-kvantovykh-alghoritmov)
+

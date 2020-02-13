@@ -6,3 +6,7 @@
 
 Доклад представил [[Анатолий Жмур|Anatoly-Zhmur]] в рамках [[Встречи SpbDotNet №57|SpbDotNet-57]].
 
+## Слайды
+
+[![Слайды](https://speakerd.s3.amazonaws.com/presentations/6034edc27aba4c2391df5f0f911c143d/slide_0.jpg?601193)](https://speakerdeck.com/dotnetru/anatolii-zhmur-corporate-cancerology)
+

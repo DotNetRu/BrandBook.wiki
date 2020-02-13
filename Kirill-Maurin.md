@@ -19,3 +19,4 @@
 - [[Масштабирование паттерна Disposable в рамках проекта|Scaling-the-Disposable-pattern]] (18 октября 2018 г.)
 - [[Круглый стол по теме "Новые технологии: быть или не быть новым технологиям в существующих решениях"|Round-Table-New-Technologies-in-Existing-Projects]] (14 марта 2019 г.)
 - [[Чем значимые типы отличаются от ссылочных?|Difference-between-value-and-reference-types]] (16 июля 2019 г.)
+- [[Круглый стол "Поговорим о TDD"|Round-Table-TDD]] (14 декабря 2019 г.)
