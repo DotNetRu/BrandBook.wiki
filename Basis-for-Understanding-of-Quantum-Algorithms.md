@@ -10,3 +10,7 @@
 
 [![Слайды](https://speakerd.s3.amazonaws.com/presentations/632e23c97d6a49ed90f8f4069b37cc6c/slide_0.jpg?601191)](https://speakerdeck.com/dotnetru/ighor-mamai-ta-samaia-baza-dlia-ponimaniia-kvantovykh-alghoritmov)
 
+## Видео
+
+[![Видео](https://i.ytimg.com/vi/cBaeO0K6_4g/sddefault.jpg)](https://www.youtube.com/watch?v=cBaeO0K6_4g)
+
