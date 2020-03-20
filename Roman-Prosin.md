@@ -13,3 +13,4 @@
 ## Доклады
 
 - [[REST of the best|REST-of-the-best]] (27 июня 2019 г.)
+- [[Code Review — искусство развивать|CodeReview-growth-art]] (25 февраля 2020 г.)
