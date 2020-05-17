@@ -1,7 +1,8 @@
-﻿Встреч: 58, Докладчиков: 94, Докладов: 143, Друзей: 21, Мест: 24
+﻿Встреч: 59, Докладчиков: 95, Докладов: 145, Друзей: 21, Мест: 24
 
 ## Встречи
 
+- [[Встреча SpbDotNet №59 (15 мая 2020 г.)|SpbDotNet-59]]: _[[Артём Лунёв|Artem-Lunev]]_, _[[Александр Кугушев|Alexander-Kugushev]]_
 - [[Встреча SpbDotNet №58 (12 марта 2020 г.)|SpbDotNet-58]]: _[[Дмитрий Елисеев|Dmitry-Eliseev]]_, _[[Роман Щербаков|Roman-Shcherbakov]]_, _[[Роман Лиман|Roman-Liman]]_
 - [[Встреча SpbDotNet №57 (30 января 2020 г.)|SpbDotNet-57]]: _[[Игорь Мамай|Igor-Mamay]]_, _[[Анатолий Жмур|Anatoly-Zhmur]]_
 - [[Встреча SpbDotNet №56 (16 января 2020 г.)|SpbDotNet-56]]: _[[Дмитрий Иванов|Dmitry-Ivanov]]_
@@ -63,4 +64,4 @@
 
 ## Друзья
 
-[![DotNext](./Friends/DotNext-small.png)](./DotNext) [![JetBrains](./Friends/JetBrains-small.png)](./JetBrains) [![IT Global Meetup](./Friends/ITGM-small.png)](./ITGM) [![Arcadia](./Friends/Arcadia-small.png)](./Arcadia) [![Intermedia](./Friends/Intermedia-small.png)](./Intermedia) [![Luxoft](./Friends/Luxoft-small.png)](./Luxoft) [![DataArt](./Friends/DataArt-small.png)](./DataArt) [![Selectel](./Friends/Selectel-small.png)](./Selectel) [![EPAM](./Friends/EPAM-small.png)](./EPAM) [![Sprintbox](./Friends/Sprintbox-small.png)](./Sprintbox) [![T-Systems](./Friends/T-Systems-small.png)](./T-Systems) [![Veeam Software](./Friends/Veeam-small.png)](./Veeam) [![Microsoft Corporation](./Friends/Microsoft-small.png)](./Microsoft) [![Тинькофф](./Friends/Tinkoff-small.png)](./Tinkoff) [![EMC](./Friends/EMC-small.png)](./EMC) [![Контур](./Friends/Kontur-small.png)](./Kontur) [![SEMrush](./Friends/SEMrush-small.png)](./SEMrush) [![АО «Альфа-Банк»](./Friends/AlfaBank-small.png)](./AlfaBank) [![Бар «Union»](./Friends/UnionBar-small.png)](./UnionBar) [![Группа компаний ЦРТ](./Friends/SpeechPro-small.png)](./SpeechPro) [![Gazprom Marketing & Trading Ltd (Gazprom Germania Group)](./Friends/GazpromMt-small.png)](./GazpromMt)
+[![DotNext](./Friends/DotNext-small.png)](./DotNext) [![JetBrains](./Friends/JetBrains-small.png)](./JetBrains) [![IT Global Meetup](./Friends/ITGM-small.png)](./ITGM) [![Arcadia](./Friends/Arcadia-small.png)](./Arcadia) [![Intermedia](./Friends/Intermedia-small.png)](./Intermedia) [![EPAM](./Friends/EPAM-small.png)](./EPAM) [![DataArt](./Friends/DataArt-small.png)](./DataArt) [![Selectel](./Friends/Selectel-small.png)](./Selectel) [![Luxoft](./Friends/Luxoft-small.png)](./Luxoft) [![T-Systems](./Friends/T-Systems-small.png)](./T-Systems) [![Sprintbox](./Friends/Sprintbox-small.png)](./Sprintbox) [![Microsoft Corporation](./Friends/Microsoft-small.png)](./Microsoft) [![Veeam Software](./Friends/Veeam-small.png)](./Veeam) [![Контур](./Friends/Kontur-small.png)](./Kontur) [![EMC](./Friends/EMC-small.png)](./EMC) [![SEMrush](./Friends/SEMrush-small.png)](./SEMrush) [![Тинькофф](./Friends/Tinkoff-small.png)](./Tinkoff) [![Бар «Union»](./Friends/UnionBar-small.png)](./UnionBar) [![АО «Альфа-Банк»](./Friends/AlfaBank-small.png)](./AlfaBank) [![Группа компаний ЦРТ](./Friends/SpeechPro-small.png)](./SpeechPro) [![Gazprom Marketing & Trading Ltd (Gazprom Germania Group)](./Friends/GazpromMt-small.png)](./GazpromMt)

@@ -22,3 +22,4 @@ Lead Software Engineer в компании EPAM, где разрабатывае
 - [[Самые вкусные возможности Visual Studio 2019|Most-Delicious-Features-of-Visual-Studio-2019]] (18 апреля 2019 г.)
 - [[Круглый стол: Правда и вымысел IT подкастов|Round-Table-The-Truth-And-Fiction-Of-IT-Podcasts]] (27 июля 2019 г.)
 - [[.NET и Java: на сторонах ли разных силы мы?|DotNet-And-Java-Are-We-On-The-Sides-Of-Different-Forces]] (27 июля 2019 г.)
+- [[GameDev как хобби|GameDev-as-a-Hobby]] (15 мая 2020 г.)

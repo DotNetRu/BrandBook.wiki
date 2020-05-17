@@ -8,6 +8,7 @@
 
 ## Контакты
 
+- Twitter: https://twitter.com/ilabutin
 - GitHub: https://github.com/ilabutin
 
 ## Доклады

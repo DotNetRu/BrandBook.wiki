@@ -10,3 +10,7 @@
 
 [![Слайды](https://speakerd.s3.amazonaws.com/presentations/6034edc27aba4c2391df5f0f911c143d/slide_0.jpg?601193)](https://speakerdeck.com/dotnetru/anatolii-zhmur-corporate-cancerology)
 
+## Видео
+
+[![Видео](https://i.ytimg.com/vi/Art4b1dmDRc/sddefault.jpg)](https://www.youtube.com/watch?v=Art4b1dmDRc)
+
