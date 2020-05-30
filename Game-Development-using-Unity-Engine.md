@@ -10,3 +10,7 @@
 
 [![Слайды](https://speakerd.s3.amazonaws.com/presentations/e59a161de94c44899f581c60bf8c9308/slide_0.jpg?639081)](https://speakerdeck.com/dotnetru/artiom-luniov-razrabotka-ighr-na-dvizhkie-unity)
 
+## Видео
+
+[![Видео](https://i.ytimg.com/vi/r7g0X0rgtYA/sddefault.jpg)](https://www.youtube.com/watch?v=r7g0X0rgtYA)
+

@@ -12,3 +12,7 @@
 
 [![Слайды](https://speakerd.s3.amazonaws.com/presentations/5a949d8a2e7843748975611a9b41a302/slide_0.jpg?639082)](https://speakerdeck.com/dotnetru/alieksandr-kughushiev-gamedev-kak-khobbi)
 
+## Видео
+
+[![Видео](https://i.ytimg.com/vi/AHlr-4bQpL4/sddefault.jpg)](https://www.youtube.com/watch?v=AHlr-4bQpL4)
+
