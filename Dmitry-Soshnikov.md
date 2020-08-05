@@ -16,3 +16,4 @@
 ## Доклады
 
 - [[Искусственный интеллект и нейросети для.NET-разработчиков|AI-and-neural-networks-for-NET-developers]] (16 декабря 2017 г.)
+- [[Всё, что разработчик .NET хотел знать про глубокое обучение, но боялся спросить|What-NET-Developer-Wanted-to-Know-About-Deep-Learning]] (13 февраля 2020 г.)

@@ -18,3 +18,4 @@ EPAM Systems — американская ИТ-компания, произво�
 - [[Встреча SpbDotNet №44 (18 апреля 2019 г.)|SpbDotNet-44]]
 - [[Встреча SamDotNet №1 (28 августа 2019 г.)|SamDotNet-1]]
 - [[Встреча SarDotNet №6 (29 сентября 2019 г.)|SarDotNet-6]]
+- [[Встреча SpbDotNet №60 (23 июля 2020 г.)|SpbDotNet-60]]

@@ -13,3 +13,4 @@
 ## Доклады
 
 - [[Практика использования .NET Core на ОС Linux с применением автоматизации|The-practice-of-using-NET-Core-on-Linux]] (14 ноября 2017 г.)
+- [[Круглый стол "Поговорим о микросервисах и DDD"|Round-Table-Microservices-and-DDD]] (27 февраля 2020 г.)

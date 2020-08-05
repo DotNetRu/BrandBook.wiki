@@ -10,3 +10,7 @@
 
 [![Слайды](https://speakerd.s3.amazonaws.com/presentations/0cb7c45cfeda473d8de3eaa7ff3d9614/slide_0.jpg?499262)](https://speakerdeck.com/dotnetru/stanislav-kapulkin-vladislav-tsiendrovskii-tieoriia-katieghorii-dlia-opisaniia-arkhitiektury-proghramm-proiektirovaniie-i-dokumientirovaniie)
 
+## Видео
+
+[![Видео](https://i.ytimg.com/vi/S7MUd3D0IVY/sddefault.jpg)](https://www.youtube.com/watch?v=S7MUd3D0IVY)
+

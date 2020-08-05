@@ -10,6 +10,7 @@
 
 - Блог: http://keks-n.net/
 - Хабрахабр: https://habrahabr.ru/users/kekekeks/
+- GitHub: https://github.com/kekekeks/
 
 ## Доклады
 

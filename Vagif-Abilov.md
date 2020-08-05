@@ -8,8 +8,7 @@
 
 ## Контакты
 
-- Контакты: https://ru-ru.facebook.com/VagifAbilov
-- Twitter: https://twitter.com/vagifabilov
+- Twitter: https://twitter.com/ooobject
 
 ## Доклады
 

@@ -10,3 +10,4 @@
 
 - [[DDD в унаследованном коде - способы борьбы со сложностью ПО|DDD-in-legacy-code-software-complexity]] (4 сентября 2018 г.)
 - [[Валидация в DDD|DDD-validation]] (25 февраля 2020 г.)
+- [[Как вырастить open source в банке|How-to-Grow-Open-Source-in-Bank]] (29 мая 2020 г.)

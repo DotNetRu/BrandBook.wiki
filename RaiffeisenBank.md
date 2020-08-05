@@ -17,3 +17,4 @@ https://www.raiffeisen.ru/
 - [[Встреча MskDotNet №39 (12 сентября 2019 г.)|MskDotNet-39]]
 - [[Октябрьский OmsFullStack Meetup (17 октября 2019 г.)|OmsDotNet-5]]
 - [[Выступление спикеров DotNext в Омске (25 февраля 2020 г.)|OmsDotNet-6]]
+- [[Встреча MskDotNet №47 (11 июня 2020 г.)|MskDotNet-47]]

@@ -2,9 +2,9 @@
 
 [![Photo](./Ivan-Patudin/Ivan-Patudin-small.jpg)](./Ivan-Patudin/Ivan-Patudin.jpg)
 
-Работает в компании [Arcadia](https://www.arcadia.spb.ru/)
+Работает в компании [Paragon Software](https://www.paragon-software.com/)
 
-Разработчик в компании Аркадия. Интересуется Open Source проектами и кросс-платформенными решениями.
+Интересуется open source-проектами и кросс-платформенными решениями, а также применением соответствующих архитектурных подходов в приложениях различной нагруженности и сложности.
 
 ## Контакты
 
@@ -14,3 +14,4 @@
 
 - [[Clean Architectures|Clean-Architectures]] (27 июня 2019 г.)
 - [[Круглый стол: Практика применения чистой архитектуры|Round-Table-Practice-Of-Pure-Architecture]] (27 июля 2019 г.)
+- [[gRPC и его реализация в .NET Core|GRPC-and-Implementation-in-NET-Core]] (23 июля 2020 г.)
