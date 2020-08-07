@@ -21,12 +21,12 @@
 
 ## Детализированные списки докладов
 
-- [[За 2015 год|DetailedTalks-2015]]
-- [[За 2016 год|DetailedTalks-2016]]
-- [[За 2017 год|DetailedTalks-2017]]
-- [[За 2018 год|DetailedTalks-2018]]
-- [[За 2019 год|DetailedTalks-2019]]
 - [[За 2020 год|DetailedTalks-2020]]
+- [[За 2019 год|DetailedTalks-2019]]
+- [[За 2018 год|DetailedTalks-2018]]
+- [[За 2017 год|DetailedTalks-2017]]
+- [[За 2016 год|DetailedTalks-2016]]
+- [[За 2015 год|DetailedTalks-2015]]
 
 ## Рейтинги докладов
 
