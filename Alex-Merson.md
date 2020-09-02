@@ -19,3 +19,4 @@ Software Developer, Architect, PhD. Любит красивую архитект
 - [[Круглый стол HR и IT: дружить нельзя воевать|Round-Table-HR-and-IT-Friends-or-Fight]] (23 марта 2019 г.)
 - [[Круглый стол: Практика применения чистой архитектуры|Round-Table-Practice-Of-Pure-Architecture]] (27 июля 2019 г.)
 - [[Integration hell: путеводитель|Integration-Hell-Guide]] (3 октября 2019 г.)
+- [[Круглый стол «Документируй это полностью»|Round-Table-Document-it-Completely]] (27 августа 2020 г.)

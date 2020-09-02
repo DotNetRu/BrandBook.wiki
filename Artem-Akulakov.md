@@ -13,3 +13,4 @@ Senior .NET Engineer в компании Tickeron.
 ## Доклады
 
 - [[F# for Data Analysis|FSharp-for-Data-Analysis]] (18 ноября 2017 г.)
+- [[Круглый стол «Документируй это полностью»|Round-Table-Document-it-Completely]] (27 августа 2020 г.)
