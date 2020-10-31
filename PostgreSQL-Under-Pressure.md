@@ -6,3 +6,11 @@
 
 Доклад представил [[Евгений Фирстов|Evgeniy-Firstov]] в рамках [[Встречи EkbDotNet №1|EkbDotNet-1]].
 
+## Слайды
+
+https://speakerdeck.com/dotnetru/ievghienii-firstov-postgresql-under-ressur
+
+## Видео
+
+[![Видео](https://i.ytimg.com/vi/ZH7VtsyYSGk/sddefault.jpg)](https://www.youtube.com/watch?v=ZH7VtsyYSGk)
+

@@ -9,3 +9,4 @@ https://kontur.ru/
 ## Встречи
 
 - [[Встреча SpbDotNet №30 (20 апреля 2018 г.)|SpbDotNet-30]]
+- [[Встреча EkbDotNet №1 (28 ноября 2019 г.)|EkbDotNet-1]]

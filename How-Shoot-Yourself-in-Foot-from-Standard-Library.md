@@ -6,3 +6,11 @@
 
 Доклад представил [[Сергей Марьин|Sergey-Marin]] в рамках [[Встречи EkbDotNet №1|EkbDotNet-1]].
 
+## Слайды
+
+[![Слайды](https://files.speakerdeck.com/presentations/12e964ae3df0479bad918da4b3c63c67/slide_0.jpg?587376)](https://speakerdeck.com/dotnetru/sierghiei-mar-in-kak-soviershienno-sluchaino-vystrielit-siebie-v-noghu-iz-standartnoi-bibliotieki)
+
+## Видео
+
+[![Видео](https://i.ytimg.com/vi/F_aiWs3ewng/sddefault.jpg)](https://www.youtube.com/watch?v=F_aiWs3ewng)
+
