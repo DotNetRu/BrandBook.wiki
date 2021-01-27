@@ -2,9 +2,11 @@
 
 [![Photo](./Roman-Shcherbakov/Roman-Shcherbakov-small.jpg)](./Roman-Shcherbakov/Roman-Shcherbakov.jpg)
 
-Работает в компании [Группа компаний ЦРТ](https://www.speechpro.ru/)
+Работает в компании [ЦРТ](https://www.speechpro.ru/)
 
-Software Engineer. Интересуется математикой, алгоритмами и Data Science.
+Участвует в разработке систем по сбору, хранению и анализу биометрических данных, а также занимается глубокой оптимизацией производительности полученных решений.
+
+Интересуется математикой, алгоритмами и Data Science.
 
 ## Контакты
 
@@ -13,3 +15,4 @@ Software Engineer. Интересуется математикой, алгори
 ## Доклады
 
 - [[Внедрение MongoDB в .NET проект|Using-MongoDB-in-NET-project]] (12 марта 2020 г.)
+- [[C# 9.0 Source Generators|CSharp9-Source-Generators]] (28 января 2021 г.)

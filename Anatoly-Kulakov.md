@@ -31,3 +31,4 @@
 - [[Круглый стол HR и IT: дружить нельзя воевать|Round-Table-HR-and-IT-Friends-or-Fight]] (23 марта 2019 г.)
 - [[Круглый стол: Правда и вымысел IT подкастов|Round-Table-The-Truth-And-Fiction-Of-IT-Podcasts]] (27 июля 2019 г.)
 - [[Круглый стол «Документируй это полностью»|Round-Table-Document-it-Completely]] (27 августа 2020 г.)
+- [[Web API: версионирование и дизайн|Round-Table-Web-API]] (18 ноября 2020 г.)

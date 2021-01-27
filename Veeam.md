@@ -11,3 +11,5 @@ Veeam Software — частная компания, специализирующ
 - [[Встреча SpbDotNet №41 (28 февраля 2019 г.)|SpbDotNet-41]]
 - [[Встреча SpbDotNet №54 (27 ноября 2019 г.)|SpbDotNet-54]]
 - [[Встреча SpbDotNet №61 (27 августа 2020 г.)|SpbDotNet-61]]
+- [[Встреча SpbDotNet №62 (18 ноября 2020 г.)|SpbDotNet-62]]
+- [[Встреча SpbDotNet №64 (28 января 2021 г.)|SpbDotNet-64]]

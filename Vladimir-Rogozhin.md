@@ -14,3 +14,4 @@
 ## Доклады
 
 - [[Реактивное программирование и его применение в frontend разработке (WPF)|Reactive-Programming-And-Its-Application-In-Frontend-Development-WPF]] (27 ноября 2019 г.)
+- [[Web API: версионирование и дизайн|Round-Table-Web-API]] (18 ноября 2020 г.)
