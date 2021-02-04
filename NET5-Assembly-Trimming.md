@@ -6,3 +6,11 @@
 
 Доклад представил [[Кирилл Лихтарович|Kirill-Likhtarovich]] в рамках [[Встречи SpbDotNet №64|SpbDotNet-64]].
 
+## Слайды
+
+[![Слайды](https://lh5.googleusercontent.com/X8BrS4ytEWiiBhobZMPRaJJyqM6IQhirGgE0FDhc39dzcuHHk910ursYeuyt3w0=w1200-h630-p)](https://drive.google.com/file/d/1ZYojzNXkK38CEar_O9WsbmYxQ8vmq3RU/view)
+
+## Видео
+
+https://www.youtube.com/watch?v=OI2S3uJfTQQ
+

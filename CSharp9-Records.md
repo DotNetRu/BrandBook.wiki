@@ -6,3 +6,11 @@
 
 Доклад представил [[Илья Шипунов|Ilya-Shipunov]] в рамках [[Встречи SpbDotNet №64|SpbDotNet-64]].
 
+## Слайды
+
+[![Слайды](https://lh5.googleusercontent.com/rb3v0PeDJbaG5RmTo-Hju8AE-zHsKPMjmpAlDsLAgSdpcSun52RdMA48BiixU_k=w1200-h630-p)](https://drive.google.com/file/d/14mPgxlP595C-qcKWFtvk9jn_5OSGCZws/view)
+
+## Видео
+
+https://www.youtube.com/watch?v=efOoVWf7PTY
+

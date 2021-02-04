@@ -6,3 +6,11 @@
 
 Доклад представил [[Женя Рыжикова|Evgeniya-Ryzhikova]] в рамках [[Встречи SpbDotNet №64|SpbDotNet-64]].
 
+## Слайды
+
+[![Слайды](https://lh6.googleusercontent.com/wcgCSzRdk9KMlFy2liV-XHdJY6QVrGkxcyvjxyY37owNyNHiIsaiPiLS1f4j89w=w1200-h630-p)](https://drive.google.com/file/d/1N5gMJ7-nKRILwAZ0JSF9k3imiEosmTLX/view)
+
+## Видео
+
+https://www.youtube.com/watch?v=Qt0VvcDWVNo
+
