@@ -1,7 +1,8 @@
-﻿Встреч: 6, Докладчиков: 12, Докладов: 14, Друзей: 1, Мест: 5
+﻿Встреч: 7, Докладчиков: 15, Докладов: 15, Друзей: 1, Мест: 5
 
 ## Встречи
 
+- [[Встреча SarDotNet №7 (30 января 2021 г.)|SarDotNet-7]]: _[[Валентин Кононов|Valentin-Kononov]]_, _[[Павел Агуров|Pavel-Agurov]]_, _[[Артём Акуляков|Artem-Akulakov]]_, _[[Сергей Буянов|Sergey-Buyanov]]_, _[[Никита Данилов|Nikita-Danilov]]_
 - [[Встреча SarDotNet №6 (29 сентября 2019 г.)|SarDotNet-6]]: _[[Рустам Шехмаметьев|Rustam-Shekhmametyev]]_, _[[Алексей Панкратьев|Alexey-Pankratev]]_
 - [[Встреча SarDotNet №5 (23 марта 2019 г.)|SarDotNet-5]]: _[[Антон Пудиков|Anton-Pudikov]]_, _[[Алексей Матвеев|Alexey-Matveev]]_
 - [[Встреча SarDotNet №4 (3 ноября 2018 г.)|SarDotNet-4]]: _[[Александр Кузнецов|Alexander-Kuznetsov]]_, _[[Рустам Шехмаметьев|Rustam-Shekhmametyev]]_, _[[Юрий Орлов|Yuri-Orlov]]_

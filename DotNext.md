@@ -13,3 +13,5 @@ DotNext — крупнейшая в России конференция, пос�
 - [[Встреча SpbDotNet №59 (15 мая 2020 г.)|SpbDotNet-59]]
 - [[Встреча MskDotNet №46 (29 мая 2020 г.)|MskDotNet-46]]
 - [[Встреча SpbDotNet №63 (17 декабря 2020 г.)|SpbDotNet-63]]
+- [[Встреча SpbDotNet №65 (11 февраля 2021 г.)|SpbDotNet-65]]
+- [[Встреча SpbDotNet №66 (25 февраля 2021 г.)|SpbDotNet-66]]
