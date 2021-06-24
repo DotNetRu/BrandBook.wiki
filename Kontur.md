@@ -10,3 +10,5 @@ https://kontur.ru/
 
 - [[Встреча SpbDotNet №30 (20 апреля 2018 г.)|SpbDotNet-30]]
 - [[Встреча EkbDotNet №1 (28 ноября 2019 г.)|EkbDotNet-1]]
+- [[Встреча SpbDotNet №67 (8 апреля 2021 г.)|SpbDotNet-67]]
+- [[Встреча SpbDotNet №68 (14 апреля 2021 г.)|SpbDotNet-68]]

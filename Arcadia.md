@@ -16,3 +16,4 @@ http://www.arcadia.spb.ru/
 - [[Встреча SpbDotNet №42 (14 марта 2019 г.)|SpbDotNet-42]]
 - [[Встреча SpbDotNet №46 (27 июня 2019 г.)|SpbDotNet-46]]
 - [[Встреча SpbDotNet №63 (17 декабря 2020 г.)|SpbDotNet-63]]
+- [[Встреча SpbDotNet №69 (13 мая 2021 г.)|SpbDotNet-69]]

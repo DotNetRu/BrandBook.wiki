@@ -20,3 +20,7 @@ JetBrains производит профессиональные инструме
 - [[Встреча SpbDotNet №56 (16 января 2020 г.)|SpbDotNet-56]]
 - [[Встреча SpbDotNet №64 (28 января 2021 г.)|SpbDotNet-64]]
 - [[Встреча SpbDotNet №65 (11 февраля 2021 г.)|SpbDotNet-65]]
+- [[Встреча SpbDotNet №67 (8 апреля 2021 г.)|SpbDotNet-67]]
+- [[Встреча SpbDotNet №68 (14 апреля 2021 г.)|SpbDotNet-68]]
+- [[Встреча SpbDotNet №70 (27 мая 2021 г.)|SpbDotNet-70]]
+- [[Встреча SpbDotNet №71 (17 июня 2021 г.)|SpbDotNet-71]]
