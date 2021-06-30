@@ -21,3 +21,7 @@
 
 [![Слайды](https://opengraph.githubassets.com/eb88caecda48f2dbea907520858e91750918b1ae2771941ef7bc088cd98e6861/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/Migrating-from-MSSQL-to-PostgreSQL.pdf)
 
+## Видео
+
+https://www.youtube.com/watch?v=MAl0BPYHoiM
+

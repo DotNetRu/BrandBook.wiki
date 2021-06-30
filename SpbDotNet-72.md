@@ -1,11 +1,11 @@
 ﻿# Встреча SpbDotNet №72
 
-Встреча SpbDotNet №72 состоялась 24 июня 2021 г.
+Встреча SpbDotNet №72 состоялась 30 июня 2021 г.
 
 ## Доклады
 
-- [[Даниил Доронкин|Daniel-Doronkin]] [[«Message based подход в распределённых системах»|Message-Based-Approach-in-Distributed-Systems]]
+- [[Сергей Ткачук|Sergey-Tkachuk]] [[«SQL Server: советы разработчика»|Sql-Server-Developer-Tips]]
 
 ## Место
 
-Встреча прошла в гостях у компании [[Intermedia]] во всемирной сети «Интернет».
+Встреча прошла в гостях у компании [[Veeam]] во всемирной сети «Интернет».
