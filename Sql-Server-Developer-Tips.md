@@ -14,3 +14,7 @@
 
 [![Слайды](https://opengraph.githubassets.com/1198bfde54ffcfd75acdd848ca1045140135fea1dbefc566b94505c6d90cfad7/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/Sql-Server-Developer-Tips.pdf)
 
+## Видео
+
+https://www.youtube.com/watch?v=y22zmNK5x4w
+
