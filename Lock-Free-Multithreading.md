@@ -8,7 +8,7 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/27cabe9990e44cf0b9a4e908fbf5adc2/slide_0.jpg?434753)](https://speakerdeck.com/dotnetru/iurii-kierbitskov-svoboda-ot-blokirovok-ili-lock-free-mnoghopotochnost)
+[![Слайды](https://opengraph.githubassets.com/b9f73cc753188037de7b49fceadf12a1573e95ce7ac1b7f78e002c24a1142c5c/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/Lock-Free-Multithreading.pdf)
 
 ## Видео
 

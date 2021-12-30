@@ -9,5 +9,5 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/10eb6ec883fd4780852dcceecd0f595a/slide_0.jpg?574768)](https://speakerdeck.com/dotnetru/kirill-maurin-chiem-znachimyie-tipy-otlichaiutsia-ot-ssylochnykh)
+[![Слайды](https://opengraph.githubassets.com/b9f73cc753188037de7b49fceadf12a1573e95ce7ac1b7f78e002c24a1142c5c/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/Difference-between-value-and-reference-types.pdf)
 

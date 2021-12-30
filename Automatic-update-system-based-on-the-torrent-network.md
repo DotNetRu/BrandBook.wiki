@@ -8,7 +8,7 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/81dc253742d3483597bdd7a4e66a80b4/slide_0.jpg?437359)](https://speakerdeck.com/dotnetru/ighor-sierkov-sistiema-avtomatichieskogho-obnovlieniia-na-osnovie-torrient-sieti)
+[![Слайды](https://opengraph.githubassets.com/b9f73cc753188037de7b49fceadf12a1573e95ce7ac1b7f78e002c24a1142c5c/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/Automatic-update-system-based-on-the-torrent-network.pdf)
 
 ## Видео
 

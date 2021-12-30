@@ -10,7 +10,7 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/16e2b97296e345daaa17137765416519/slide_0.jpg?436737)](https://speakerdeck.com/dotnetru/iuliia-kovaliova-fscheck-al-tiernativnyi-put-dlia-unit-tiestov)
+[![Слайды](https://opengraph.githubassets.com/b9f73cc753188037de7b49fceadf12a1573e95ce7ac1b7f78e002c24a1142c5c/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/Fscheck-alternative-way-for-unit-tests.pdf)
 
 ## Видео
 

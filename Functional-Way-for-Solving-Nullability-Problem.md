@@ -14,7 +14,7 @@
 
 ## Слайды
 
-[![Слайды](https://files.speakerdeck.com/presentations/4a7518399fbe4d669285fcab3553a049/slide_0.jpg?644951)](https://speakerdeck.com/dotnetru/andriei-sierghieiev-voprosy-nullabilily-v-platformie-net-primienieniie-funktsional-nogho-podkhoda-v-razrabotkie-s-ispol-zovaniiem-tipov-unit-tagged-union-optional-result-razdielieniie-iskliuchitiel-nykh-situatsii-i-ozhidaiemykh-riezul-tatov-pri-obrabotk)
+[![Слайды](https://opengraph.githubassets.com/b9f73cc753188037de7b49fceadf12a1573e95ce7ac1b7f78e002c24a1142c5c/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/Functional-Way-for-Solving-Nullability-Problem.pdf)
 
 ## Видео
 

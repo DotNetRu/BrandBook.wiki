@@ -8,5 +8,5 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/9e7a02acb56a4ec681f96cb38e452a5f/slide_0.jpg?436435)](https://speakerdeck.com/dotnetru/roman-iovliev-open-source-ui-automation-tests-on-c-number)
+[![Слайды](https://opengraph.githubassets.com/b9f73cc753188037de7b49fceadf12a1573e95ce7ac1b7f78e002c24a1142c5c/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/UI-Automation-Tests.pdf)
 

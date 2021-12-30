@@ -8,5 +8,5 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/255afe1c030e48b692f5670292f1de79/slide_0.jpg?435220)](https://speakerdeck.com/dotnetru/anatolii-kulakov-dotanietologhiia-spb-2017)
+[![Слайды](https://opengraph.githubassets.com/b9f73cc753188037de7b49fceadf12a1573e95ce7ac1b7f78e002c24a1142c5c/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/DotaNetoLogia-SPb-2017.pdf)
 

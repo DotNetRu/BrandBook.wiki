@@ -13,7 +13,7 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/300bc522a29d4fafad012e45ad51e1ff/slide_0.jpg?436270)](https://speakerdeck.com/dotnetru/sierghiei-baltiiskii-koghda-v-c-number-nie-khvataiet-c-plus-plus-chast-2-iz-3)
+[![Слайды](https://opengraph.githubassets.com/b9f73cc753188037de7b49fceadf12a1573e95ce7ac1b7f78e002c24a1142c5c/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/Lack-of-CPlusPlus-in-CSharp-2.pdf)
 
 ## Видео
 

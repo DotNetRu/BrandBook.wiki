@@ -8,7 +8,7 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/e1c5845cdb74482ba4a567c082945b3b/slide_0.jpg?565887)](https://speakerdeck.com/dotnetru/mariia-shchiekochikhina-granitsa-miezhdu-biznies-loghikoi-v-subd-i-siervierom-prilozhienii)
+[![Слайды](https://opengraph.githubassets.com/b9f73cc753188037de7b49fceadf12a1573e95ce7ac1b7f78e002c24a1142c5c/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/Boundary-Between-Database-Logic-and-Application-Server.pdf)
 
 ## Видео
 

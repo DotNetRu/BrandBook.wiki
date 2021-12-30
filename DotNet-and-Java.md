@@ -8,5 +8,5 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/df2d68aaeb984610802e1ee9e9d2848d/slide_0.jpg?435221)](https://speakerdeck.com/dotnetru/vladimir-ozierov-zakliatyie-druz-ia-ili-kak-podruzhit-net-i-java)
+[![Слайды](https://opengraph.githubassets.com/b9f73cc753188037de7b49fceadf12a1573e95ce7ac1b7f78e002c24a1142c5c/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/DotNet-and-Java.pdf)
 

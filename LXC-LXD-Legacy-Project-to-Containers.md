@@ -8,5 +8,5 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/e82dfb37813b480e8412d591f4e9ebfc/slide_0.jpg?434476)](https://speakerdeck.com/dotnetru/lxd-ili-kak-my-pierievodili-lieghasi-proiekt-na-kontieiniery)
+[![Слайды](https://opengraph.githubassets.com/b9f73cc753188037de7b49fceadf12a1573e95ce7ac1b7f78e002c24a1142c5c/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/LXC-LXD-Legacy-Project-to-Containers.pdf)
 

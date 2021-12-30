@@ -8,7 +8,7 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/8b7dabbe7a39452cb4b8875ad0fec68b/slide_0.jpg?580929)](https://speakerdeck.com/dotnetru/il-ia-iefimov-obzor-xamarin-forms)
+[![Слайды](https://opengraph.githubassets.com/b9f73cc753188037de7b49fceadf12a1573e95ce7ac1b7f78e002c24a1142c5c/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/Overview-Xamarin-Forms.pdf)
 
 ## Видео
 

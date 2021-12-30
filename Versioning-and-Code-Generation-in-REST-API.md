@@ -8,7 +8,7 @@
 
 ## Слайды
 
-[![Слайды](https://files.speakerdeck.com/presentations/5273c689451240cda2af29c8b91277f0/slide_0.jpg?16755456)](https://speakerdeck.com/dotnetru/kirill-likhtarovich-viersionirovaniie-i-kodoghienieratsiia-v-rest-api)
+[![Слайды](https://opengraph.githubassets.com/b9f73cc753188037de7b49fceadf12a1573e95ce7ac1b7f78e002c24a1142c5c/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/Versioning-and-Code-Generation-in-REST-API.pdf)
 
 ## Видео
 

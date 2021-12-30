@@ -8,7 +8,7 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/97f504ed492344e7a37d5da3a7fffb20/slide_0.jpg?475267)](https://speakerdeck.com/dotnetru/kirill-maurin-masshtabirovaniie-pattierna-disposable-v-ramkakh-proiekta)
+[![Слайды](https://opengraph.githubassets.com/b9f73cc753188037de7b49fceadf12a1573e95ce7ac1b7f78e002c24a1142c5c/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/Scaling-the-Disposable-pattern.pdf)
 
 ## Видео
 

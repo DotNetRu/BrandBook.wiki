@@ -8,5 +8,5 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/882b2dfb0c974a47a799f5e70366d80c/slide_0.jpg?434475)](https://speakerdeck.com/dotnetru/siemion-grighor-iev-tieoriia-formal-nykh-iazykov-eto-nie-tol-ko-napisaniie-parsierov)
+[![Слайды](https://opengraph.githubassets.com/b9f73cc753188037de7b49fceadf12a1573e95ce7ac1b7f78e002c24a1142c5c/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/Theory-of-Formal-Languages-is-Not-only-about-Writing-Parsers.pdf)
 

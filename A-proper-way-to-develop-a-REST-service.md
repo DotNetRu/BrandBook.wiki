@@ -8,7 +8,7 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/823e305c9b6446dd8744278e7319dabd/slide_0.jpg?511157)](https://speakerdeck.com/dotnetru/sierghiei-oghorodnikov-a-proper-way-to-develop-a-rest-service)
+[![Слайды](https://opengraph.githubassets.com/b9f73cc753188037de7b49fceadf12a1573e95ce7ac1b7f78e002c24a1142c5c/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/A-proper-way-to-develop-a-REST-service.pdf)
 
 ## Видео
 

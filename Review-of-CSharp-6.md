@@ -8,7 +8,7 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/a0eb7859d60b40ea9c83b2d20c6131c0/slide_0.jpg?436376)](https://speakerdeck.com/dotnetru/dmitrii-niestieruk-obzor-c-number-6)
+[![Слайды](https://opengraph.githubassets.com/b9f73cc753188037de7b49fceadf12a1573e95ce7ac1b7f78e002c24a1142c5c/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/Review-of-CSharp-6.pdf)
 
 ## Видео
 

@@ -9,7 +9,7 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/0f6dc5c5f7ac4670b50afd48e6798cd8/slide_0.jpg?491929)](https://speakerdeck.com/dotnetru/paviel-pitchin-monitoringh-dlia-razrabotchikov)
+[![Слайды](https://opengraph.githubassets.com/b9f73cc753188037de7b49fceadf12a1573e95ce7ac1b7f78e002c24a1142c5c/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/Monitoring-for-developers.pdf)
 
 ## Видео
 

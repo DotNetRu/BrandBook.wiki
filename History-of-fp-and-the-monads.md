@@ -8,7 +8,7 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/fad215b02b9c4ea1935c6f604121be94/slide_0.jpg?465606)](https://speakerdeck.com/dotnetru/airat-khudaighulov-istoriia-funktsional-nogho-proghrammirovaniia-i-shchiepotka-monad)
+[![Слайды](https://opengraph.githubassets.com/b9f73cc753188037de7b49fceadf12a1573e95ce7ac1b7f78e002c24a1142c5c/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/History-of-fp-and-the-monads.pdf)
 
 ## Видео
 

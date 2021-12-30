@@ -17,7 +17,7 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/e9fa02a3554c4a56b957b9b3ce781c0b/slide_0.jpg?587645)](https://speakerdeck.com/dotnetru/andriei-diatlov-nullable-reference-types-advanced-guide)
+[![Слайды](https://opengraph.githubassets.com/b9f73cc753188037de7b49fceadf12a1573e95ce7ac1b7f78e002c24a1142c5c/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/Nullable-Reference-Types-Advanced-Guide.pdf)
 
 ## Видео
 

@@ -10,7 +10,7 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/bb1c964100ec498caca12ad3ed862f12/slide_0.jpg?557617)](https://speakerdeck.com/dotnetru/alieksiei-pankrat-iev-alghoritmy-i-struktury-dannykh-fundamient-proizvoditiel-nosti-proghrammy)
+[![Слайды](https://opengraph.githubassets.com/b9f73cc753188037de7b49fceadf12a1573e95ce7ac1b7f78e002c24a1142c5c/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/Algorithms-and-data-structures-for-csharp.pdf)
 
 ## Видео
 

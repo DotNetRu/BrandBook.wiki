@@ -9,7 +9,7 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/a1b78862708a423eb65afb1daa6a8790/slide_0.jpg?579204)](https://speakerdeck.com/dotnetru/vladimir-roghozhin-rieaktivnoie-proghrammirovaniie-i-iegho-primienieniie-v-frontend-razrabotkie-wpf)
+[![Слайды](https://opengraph.githubassets.com/b9f73cc753188037de7b49fceadf12a1573e95ce7ac1b7f78e002c24a1142c5c/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/Reactive-Programming-And-Its-Application-In-Frontend-Development-WPF.pdf)
 
 ## Видео
 

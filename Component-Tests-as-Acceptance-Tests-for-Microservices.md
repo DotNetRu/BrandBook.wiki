@@ -8,7 +8,7 @@
 
 ## Слайды
 
-[![Слайды](https://files.speakerdeck.com/presentations/945089db4a0c4aef8f82f8caa494f78c/slide_0.jpg?613473)](https://speakerdeck.com/dotnetru/dmitrii-anikin-komponientnyie-tiesty-kak-sposob-napisaniia-priiemochnykh-tiestov-mikrosiervisov)
+[![Слайды](https://opengraph.githubassets.com/b9f73cc753188037de7b49fceadf12a1573e95ce7ac1b7f78e002c24a1142c5c/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/Component-Tests-as-Acceptance-Tests-for-Microservices.pdf)
 
 ## Видео
 

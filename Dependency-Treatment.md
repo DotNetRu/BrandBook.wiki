@@ -10,7 +10,7 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/062ea16d156f46f58a6e2fef542e8dc9/slide_0.jpg?587430)](https://speakerdeck.com/dotnetru/ievghienii-pieshkov-dot-net-liechieniie-zavisimostiei)
+[![Слайды](https://opengraph.githubassets.com/b9f73cc753188037de7b49fceadf12a1573e95ce7ac1b7f78e002c24a1142c5c/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/Dependency-Treatment.pdf)
 
 ## Видео
 

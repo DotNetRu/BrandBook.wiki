@@ -10,7 +10,7 @@ We explore an example use case of one approach to reading news programmatically 
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/2e4c5c7f24614cdd9138e8f98d8fa593/slide_0.jpg?554695)](https://speakerdeck.com/dotnetru/stewart-ridgway-reading-the-news-programmatically-an-example)
+[![Слайды](https://opengraph.githubassets.com/b9f73cc753188037de7b49fceadf12a1573e95ce7ac1b7f78e002c24a1142c5c/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/Reading-the-News-programmatically-An-Example.pdf)
 
 ## Видео
 

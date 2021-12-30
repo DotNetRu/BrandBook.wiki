@@ -8,7 +8,7 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/4597faabe34042108b3f5ec3574e3208/slide_0.jpg?491928)](https://speakerdeck.com/dotnetru/andriei-kirpichiev-unity3d-plus-flyweight-optimizatsiia-sietochnoi-2d-karty)
+[![Слайды](https://opengraph.githubassets.com/b9f73cc753188037de7b49fceadf12a1573e95ce7ac1b7f78e002c24a1142c5c/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/Flyweight-pattern-in-Unity3D.pdf)
 
 ## Видео
 

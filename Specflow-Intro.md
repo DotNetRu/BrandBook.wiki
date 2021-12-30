@@ -8,5 +8,5 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/ac4cf02072cf419a834c10657c72d6f8/slide_0.jpg?456965)](https://speakerdeck.com/dotnetru/dmitrii-vierieskun-specflow-nachalo)
+[![Слайды](https://opengraph.githubassets.com/b9f73cc753188037de7b49fceadf12a1573e95ce7ac1b7f78e002c24a1142c5c/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/Specflow-Intro.pdf)
 

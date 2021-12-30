@@ -8,7 +8,7 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/fd3f5c0f97c147bb8540b0ad3e8cde15/slide_0.jpg?612602)](https://speakerdeck.com/dotnetru/roman-liman-zachiem-my-pishiem-na-f-number-v-prodakshienie)
+[![Слайды](https://opengraph.githubassets.com/b9f73cc753188037de7b49fceadf12a1573e95ce7ac1b7f78e002c24a1142c5c/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/Why-do-We-Write-in-FSharp-in-Production.pdf)
 
 ## Видео
 

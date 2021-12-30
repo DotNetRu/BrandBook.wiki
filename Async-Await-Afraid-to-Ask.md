@@ -8,7 +8,7 @@ TAP появился достаточно давно. Однако, до сих 
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/f6046a78435c4e5c8458928e247adc41/slide_0.jpg?435195)](https://speakerdeck.com/dotnetru/await-i-vsio-chto-vy-boialis-sprosit)
+[![Слайды](https://opengraph.githubassets.com/b9f73cc753188037de7b49fceadf12a1573e95ce7ac1b7f78e002c24a1142c5c/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/Async-Await-Afraid-to-Ask.pdf)
 
 ## Видео
 

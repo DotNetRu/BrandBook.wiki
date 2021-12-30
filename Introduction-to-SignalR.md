@@ -12,7 +12,7 @@ SignalR – это технология, которая позволяет об�
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/ae63a222179040f3abb9d38fba5e4b02/slide_0.jpg?475247)](https://speakerdeck.com/dotnetru/vviedieniie-v-signalr)
+[![Слайды](https://opengraph.githubassets.com/b9f73cc753188037de7b49fceadf12a1573e95ce7ac1b7f78e002c24a1142c5c/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/Introduction-to-SignalR.pdf)
 
 ## Видео
 

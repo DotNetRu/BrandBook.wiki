@@ -8,7 +8,7 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/e360a8713377479d954a9fc2115569f7/slide_0.jpg?435200)](https://speakerdeck.com/dotnetru/andriei-matvieiev-osnovnyie-printsipy-mikrosiervisov-i-ikh-riealizatsii)
+[![Слайды](https://opengraph.githubassets.com/b9f73cc753188037de7b49fceadf12a1573e95ce7ac1b7f78e002c24a1142c5c/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/Basic-principles-of-micro-services.pdf)
 
 ## Видео
 

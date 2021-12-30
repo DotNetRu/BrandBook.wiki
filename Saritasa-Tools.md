@@ -12,7 +12,7 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/fedd9d3622f44d42a1cbb5634cc9cdec/slide_0.jpg?436418)](https://speakerdeck.com/dotnetru/ivan-kozhin-saritasa-tools-ili-ieshchio-odin-podkhod-k-arkhitiekturie-prilozhieniia)
+[![Слайды](https://opengraph.githubassets.com/b9f73cc753188037de7b49fceadf12a1573e95ce7ac1b7f78e002c24a1142c5c/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/Saritasa-Tools.pdf)
 
 ## Видео
 

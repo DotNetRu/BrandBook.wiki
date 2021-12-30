@@ -8,5 +8,5 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/704a45fbdd1f4249b39cb04d36ad063b/slide_0.jpg?435201)](https://speakerdeck.com/dotnetru/alieksandr-saitov-osnovy-profilirovaniia-i-optimizatsii-prilozhienii-v-net)
+[![Слайды](https://opengraph.githubassets.com/b9f73cc753188037de7b49fceadf12a1573e95ce7ac1b7f78e002c24a1142c5c/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/Basics-of-Profiling-and-Optimizing.pdf)
 

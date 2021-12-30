@@ -8,7 +8,7 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/bd52ea83e07244dbaa86dbe142bc8938/slide_0.jpg?583789)](https://speakerdeck.com/dotnetru/ievghienii-makarov-vitalii-iliukhin-tdd-obzornyi-kurs-dlia-novichkov-i-profi)
+[![Слайды](https://opengraph.githubassets.com/b9f73cc753188037de7b49fceadf12a1573e95ce7ac1b7f78e002c24a1142c5c/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/TDD-Overview-Course-for-Beginners-and-Professionals.pdf)
 
 ## Видео
 

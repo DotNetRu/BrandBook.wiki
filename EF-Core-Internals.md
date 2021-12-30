@@ -8,5 +8,5 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/381970fce67842d6a828947851b559db/slide_0.jpg?435224)](https://speakerdeck.com/dotnetru/andriei-tieriekhov-vnutriennieie-ustroistvo-ef-core)
+[![Слайды](https://opengraph.githubassets.com/b9f73cc753188037de7b49fceadf12a1573e95ce7ac1b7f78e002c24a1142c5c/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/EF-Core-Internals.pdf)
 

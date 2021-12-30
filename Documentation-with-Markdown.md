@@ -8,7 +8,7 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/254eb9829b0c41238d954d9a83ec8615/slide_0.jpg?475266)](https://speakerdeck.com/dotnetru/vitalii-ieziepchuk-dokumientirui-mienia-polnost-iu-markdown-i-sistiemy-dokumientirovaniia)
+[![Слайды](https://opengraph.githubassets.com/b9f73cc753188037de7b49fceadf12a1573e95ce7ac1b7f78e002c24a1142c5c/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/Documentation-with-Markdown.pdf)
 
 ## Видео
 

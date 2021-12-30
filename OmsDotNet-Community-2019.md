@@ -8,7 +8,7 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/67a4041d7b9c412dade79394945d34f4/slide_0.jpg?567975)](https://speakerdeck.com/dotnetru/paviel-kul-bida-omsdotnet-community)
+[![Слайды](https://opengraph.githubassets.com/b9f73cc753188037de7b49fceadf12a1573e95ce7ac1b7f78e002c24a1142c5c/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/OmsDotNet-Community-2019.pdf)
 
 ## Видео
 

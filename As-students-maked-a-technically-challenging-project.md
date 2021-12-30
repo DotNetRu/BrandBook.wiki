@@ -8,7 +8,7 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/769c1ce69eb9403b95eb06949d7c68b3/slide_0.jpg?520692)](https://speakerdeck.com/dotnetru/ievghienii-tiumientsiev-kak-studienty-i-filologh-pisali-tiekhnichieski-slozhnyi-proiekt-aktornaia-modiel-mietody-obnaruzhieniia-razladki-i-natural-language-processing)
+[![Слайды](https://opengraph.githubassets.com/b9f73cc753188037de7b49fceadf12a1573e95ce7ac1b7f78e002c24a1142c5c/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/As-students-maked-a-technically-challenging-project.pdf)
 
 ## Видео
 

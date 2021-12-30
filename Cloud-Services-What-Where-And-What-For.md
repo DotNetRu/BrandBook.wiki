@@ -8,7 +8,7 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/061f109580df4584a1f8267e831f9593/slide_0.jpg?579203)](https://speakerdeck.com/dotnetru/alieksandr-baranov-oblachnyie-siervisy-chto-ghdie-i-zachiem)
+[![Слайды](https://opengraph.githubassets.com/b9f73cc753188037de7b49fceadf12a1573e95ce7ac1b7f78e002c24a1142c5c/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/Cloud-Services-What-Where-And-What-For.pdf)
 
 ## Видео
 

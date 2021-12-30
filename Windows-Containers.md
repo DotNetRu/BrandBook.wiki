@@ -8,7 +8,7 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/1b1b67e0b2334c8ab2e97250d7a740b0/slide_0.jpg?436458)](https://speakerdeck.com/dotnetru/alieksandr-shapoval-kontieiniery-windows-v-microsoft-azure-i-on-premise)
+[![Слайды](https://opengraph.githubassets.com/b9f73cc753188037de7b49fceadf12a1573e95ce7ac1b7f78e002c24a1142c5c/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/Windows-Containers.pdf)
 
 ## Видео
 

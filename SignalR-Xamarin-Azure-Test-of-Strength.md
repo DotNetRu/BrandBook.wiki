@@ -27,7 +27,7 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/dcc4e25e06834000a872d732ee4bc8fd/slide_0.jpg?434661)](https://speakerdeck.com/dotnetru/dienis-krietov-signalr-xamarin-i-azure-provierka-na-prochnost-kak-my-obiedinili-tysiachi-boliel-shchikov-v-riezhimie-rieal-nogho-vriemieni)
+[![Слайды](https://opengraph.githubassets.com/b9f73cc753188037de7b49fceadf12a1573e95ce7ac1b7f78e002c24a1142c5c/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/SignalR-Xamarin-Azure-Test-of-Strength.pdf)
 
 ## Видео
 

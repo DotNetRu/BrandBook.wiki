@@ -8,7 +8,7 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/5c69e36a413b4007ae286d9824ecd819/slide_0.jpg?551164)](https://speakerdeck.com/dotnetru/alieksiei-kapustianienko-pochiemu-zhie-moi-zapros-na-entity-framework-6-tormozit-chast-9000)
+[![Слайды](https://opengraph.githubassets.com/b9f73cc753188037de7b49fceadf12a1573e95ce7ac1b7f78e002c24a1142c5c/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/Why-Request-for-EF6-so-Slow.pdf)
 
 ## Видео
 

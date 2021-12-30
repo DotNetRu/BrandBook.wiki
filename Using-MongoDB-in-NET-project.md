@@ -12,7 +12,7 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/e2ddfe9815a6459abef71f9134883b33/slide_0.jpg?612597)](https://speakerdeck.com/dotnetru/dmitrii-ielisieiev-i-roman-shchierbakov-vniedrieniie-mongodb-v-net-proiekt)
+[![Слайды](https://opengraph.githubassets.com/b9f73cc753188037de7b49fceadf12a1573e95ce7ac1b7f78e002c24a1142c5c/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/Using-MongoDB-in-NET-project.pdf)
 
 ## Видео
 

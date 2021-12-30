@@ -8,7 +8,7 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/5945e72e4ca64da1aaba98f36ff6f488/slide_0.jpg?475248)](https://speakerdeck.com/dotnetru/osnovy-f-number)
+[![Слайды](https://opengraph.githubassets.com/b9f73cc753188037de7b49fceadf12a1573e95ce7ac1b7f78e002c24a1142c5c/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/FSharp-basics.pdf)
 
 ## Видео
 

@@ -10,5 +10,5 @@ Service Fabric - весьма свежее решение, увидевшее с
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/cab830cc09fc4467a3907d3e15143109/slide_0.jpg?436459)](https://speakerdeck.com/dotnetru/nikita-kozlov-ivan-pashchienko-wtf-is-service-fabric)
+[![Слайды](https://opengraph.githubassets.com/b9f73cc753188037de7b49fceadf12a1573e95ce7ac1b7f78e002c24a1142c5c/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/WTF-is-Service-Fabric.pdf)
 

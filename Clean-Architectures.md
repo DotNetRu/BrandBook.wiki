@@ -12,7 +12,7 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/a55cabfba6564c1f8608af842366fbcb/slide_0.jpg?529491)](https://speakerdeck.com/dotnetru/ivan-patudin-clean-architectures)
+[![Слайды](https://opengraph.githubassets.com/b9f73cc753188037de7b49fceadf12a1573e95ce7ac1b7f78e002c24a1142c5c/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/Clean-Architectures.pdf)
 
 ## Видео
 

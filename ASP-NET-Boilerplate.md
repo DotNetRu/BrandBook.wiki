@@ -12,7 +12,7 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/823fe605abc44f008f5ba437c44b5198/slide_0.jpg?451919)](https://speakerdeck.com/dotnetru/alieksiei-mierson-asp-dot-net-boilerplate-frieimvork-po-zavietam-domain-driven-design)
+[![Слайды](https://opengraph.githubassets.com/b9f73cc753188037de7b49fceadf12a1573e95ce7ac1b7f78e002c24a1142c5c/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/ASP-NET-Boilerplate.pdf)
 
 ## Видео
 

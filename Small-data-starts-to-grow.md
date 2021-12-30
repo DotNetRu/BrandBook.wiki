@@ -8,7 +8,7 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/da35eeab30764f9da92bc58eec62e9e7/slide_0.jpg?475263)](https://speakerdeck.com/dotnetru/ksieniia-tomak-malien-kiie-dannyie-nachinaiut-rasti)
+[![Слайды](https://opengraph.githubassets.com/b9f73cc753188037de7b49fceadf12a1573e95ce7ac1b7f78e002c24a1142c5c/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/Small-data-starts-to-grow.pdf)
 
 ## Видео
 

@@ -8,5 +8,5 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/79cb59ccfbc94595a2ccf08e579575c6/slide_0.jpg?444397)](https://speakerdeck.com/dotnetru/timur-zamalieiev-instrumientarii-asp-dot-net-core)
+[![Слайды](https://opengraph.githubassets.com/b9f73cc753188037de7b49fceadf12a1573e95ce7ac1b7f78e002c24a1142c5c/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/ASP-NET-Core-Tools.pdf)
 

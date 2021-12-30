@@ -8,7 +8,7 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/01edbe8ecc4045e18f0a1063a7f3c61a/slide_0.jpg?465603)](https://speakerdeck.com/dotnetru/konstantin-gustov-ddd-v-unasliedovannom-kodie-sposoby-bor-by-so-slozhnost-iu-po)
+[![Слайды](https://opengraph.githubassets.com/b9f73cc753188037de7b49fceadf12a1573e95ce7ac1b7f78e002c24a1142c5c/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/DDD-in-legacy-code-software-complexity.pdf)
 
 ## Видео
 

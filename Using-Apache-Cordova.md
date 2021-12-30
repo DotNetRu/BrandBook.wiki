@@ -8,7 +8,7 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/d02c6ff203854f1d96531827e8cfeff7/slide_0.jpg?436437)](https://speakerdeck.com/dotnetru/anton-shabanov-ispol-zovaniie-apache-cordova-v-rieal-nom-proiektie)
+[![Слайды](https://opengraph.githubassets.com/b9f73cc753188037de7b49fceadf12a1573e95ce7ac1b7f78e002c24a1142c5c/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/Using-Apache-Cordova.pdf)
 
 ## Видео
 

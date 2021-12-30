@@ -8,7 +8,7 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/e5b04326904744c2b7c3c9557becadc7/slide_0.jpg?496159)](https://speakerdeck.com/dotnetru/vladislav-shakirov-pattiern-spietsifikatsiia)
+[![Слайды](https://opengraph.githubassets.com/b9f73cc753188037de7b49fceadf12a1573e95ce7ac1b7f78e002c24a1142c5c/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/Specification-Pattern.pdf)
 
 ## Видео
 

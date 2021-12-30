@@ -8,7 +8,7 @@
 
 ## Слайды
 
-[![Слайды](https://lh6.googleusercontent.com/wcgCSzRdk9KMlFy2liV-XHdJY6QVrGkxcyvjxyY37owNyNHiIsaiPiLS1f4j89w=w1200-h630-p)](https://drive.google.com/file/d/1N5gMJ7-nKRILwAZ0JSF9k3imiEosmTLX/view)
+[![Слайды](https://opengraph.githubassets.com/b9f73cc753188037de7b49fceadf12a1573e95ce7ac1b7f78e002c24a1142c5c/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/Performance-Improvements-of-NET5-GC.pdf)
 
 ## Видео
 

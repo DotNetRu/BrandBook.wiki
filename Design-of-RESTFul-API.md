@@ -8,7 +8,7 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/dae418f4ab62411d9b80cab60efaaf6f/slide_0.jpg?435215)](https://speakerdeck.com/dotnetru/viachieslav-mikhailov-podkhody-k-proiektirovaniiu-restful-api)
+[![Слайды](https://opengraph.githubassets.com/b9f73cc753188037de7b49fceadf12a1573e95ce7ac1b7f78e002c24a1142c5c/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/Design-of-RESTFul-API.pdf)
 
 ## Видео
 

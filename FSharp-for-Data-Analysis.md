@@ -12,7 +12,7 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/990d41bbc6bc4151837597fc1c60177b/slide_0.jpg?435229)](https://speakerdeck.com/dotnetru/artiom-akuliakov-f-number-for-data-analysis)
+[![Слайды](https://opengraph.githubassets.com/b9f73cc753188037de7b49fceadf12a1573e95ce7ac1b7f78e002c24a1142c5c/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/FSharp-for-Data-Analysis.pdf)
 
 ## Видео
 

@@ -12,7 +12,7 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/3eadafe002da4000808bc596d63bda58/slide_0.jpg?437298)](https://speakerdeck.com/dotnetru/andriei-akin-shin-rasprostranionnyie-oshibki-otsienki-proizvoditiel-nosti-net-prilozhienii-2)
+[![Слайды](https://opengraph.githubassets.com/b9f73cc753188037de7b49fceadf12a1573e95ce7ac1b7f78e002c24a1142c5c/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/Common-mistakes-in-Net-benchmarks-2.pdf)
 
 ## Видео
 

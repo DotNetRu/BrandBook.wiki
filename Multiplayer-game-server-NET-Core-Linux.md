@@ -8,7 +8,7 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/4cf15efb2e9a406aae1f40b885c1798c/slide_0.jpg?437742)](https://speakerdeck.com/dotnetru/iurii-orlov-siervier-dlia-mnoghopol-zovatiel-skoi-ighry-na-net-core-pod-linux)
+[![Слайды](https://opengraph.githubassets.com/b9f73cc753188037de7b49fceadf12a1573e95ce7ac1b7f78e002c24a1142c5c/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/Multiplayer-game-server-NET-Core-Linux.pdf)
 
 ## Видео
 

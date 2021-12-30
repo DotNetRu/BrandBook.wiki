@@ -8,7 +8,7 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/108c7bf173d84a0b90c9c08df436c0b0/slide_0.jpg?526464)](https://speakerdeck.com/dotnetru/oliegh-pieriesada-clrmd-kak-napisat-svoi-instrumientarii-otladki)
+[![Слайды](https://opengraph.githubassets.com/b9f73cc753188037de7b49fceadf12a1573e95ce7ac1b7f78e002c24a1142c5c/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/CLRMD-how-to-write-your-debug-tool.pdf)
 
 ## Видео
 

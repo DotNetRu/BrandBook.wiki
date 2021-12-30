@@ -12,7 +12,7 @@ During the session we will see all of those APIs in action, understanding how th
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/5721b0c092b447c18d935f9b2d458e73/slide_0.jpg?593567)](https://speakerdeck.com/dotnetru/raffaele-rialdi-span-memory-and-pipelines-the-apis-you-always-missed)
+[![Слайды](https://opengraph.githubassets.com/b9f73cc753188037de7b49fceadf12a1573e95ce7ac1b7f78e002c24a1142c5c/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/Span-Memory-and-Pipelines.pdf)
 
 ## Видео
 

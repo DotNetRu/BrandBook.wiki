@@ -8,7 +8,7 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/5c3270e78ca3456abf1e5074829a342f/slide_0.jpg?491927)](https://speakerdeck.com/dotnetru/ievghienii-makarov-utiechki-pamiati-v-wpf-prilozhieniiakh)
+[![Слайды](https://opengraph.githubassets.com/b9f73cc753188037de7b49fceadf12a1573e95ce7ac1b7f78e002c24a1142c5c/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/WPF-memory-leaks.pdf)
 
 ## Видео
 

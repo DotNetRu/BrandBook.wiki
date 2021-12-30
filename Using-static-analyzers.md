@@ -8,7 +8,7 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/acf77085a4c541a8a2640d7ec5805ba1/slide_0.jpg?436438)](https://speakerdeck.com/dotnetru/valierii-ighnat-iev-stsienarii-ispol-zovaniia-statichieskogho-analizatora)
+[![Слайды](https://opengraph.githubassets.com/b9f73cc753188037de7b49fceadf12a1573e95ce7ac1b7f78e002c24a1142c5c/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/Using-static-analyzers.pdf)
 
 ## Видео
 

@@ -8,5 +8,5 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/718d6b495f6948228c865eb1cbe8d333/slide_0.jpg?522320)](https://speakerdeck.com/dotnetru/gc-zhiest-o-kotoroi-my-nie-zabotimsia)
+[![Слайды](https://opengraph.githubassets.com/b9f73cc753188037de7b49fceadf12a1573e95ce7ac1b7f78e002c24a1142c5c/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/GC-Tin-which-We-do-Not-Care.pdf)
 

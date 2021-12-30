@@ -8,7 +8,7 @@
 
 ## Слайды
 
-[![Слайды](https://lh6.googleusercontent.com/Pq6ERn0w284dcALJ1PrzpxEhyhQPRo4wdLaJSgS8cMmk03ZTC3qKUESdBY3tQb0=w1200-h630-p)](https://drive.google.com/file/d/1UuiDw7JQ72SLe1Gots_27VyFknTdwhD5/view)
+[![Слайды](https://opengraph.githubassets.com/b9f73cc753188037de7b49fceadf12a1573e95ce7ac1b7f78e002c24a1142c5c/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/Quick-Excel-Calculation.pdf)
 
 ## Видео
 

@@ -12,7 +12,7 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/3b02e3d662b64ef282275c66667b95e2/slide_0.jpg?436274)](https://speakerdeck.com/dotnetru/valierii-pietrov-modiel-pamiati-net)
+[![Слайды](https://opengraph.githubassets.com/b9f73cc753188037de7b49fceadf12a1573e95ce7ac1b7f78e002c24a1142c5c/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/Memory-Model.pdf)
 
 ## Видео
 

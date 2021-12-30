@@ -24,3 +24,4 @@
 - [[Почему ваша архитектура функциональная и как с этим жить|Why-your-architecture-is-functional]] (15 августа 2019 г.)
 - [[Круглый стол "Поговорим о микросервисах и DDD"|Round-Table-Microservices-and-DDD]] (27 февраля 2020 г.)
 - [[Обзор перфомансных изменений в .NET 5|Overview-of-Performance-Changes-in-NET5]] (28 января 2021 г.)
+- [[Рефакторим сложный проект в прямом эфире|Refactor-Complex-Project-Live]] (11 ноября 2021 г.)

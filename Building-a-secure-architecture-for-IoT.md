@@ -8,5 +8,5 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/11d52879ad4245df8d12f9e605e70912/slide_0.jpg?435203)](https://speakerdeck.com/dotnetru/stas-pavlov-postroieniie-biezopasnoi-arkhitiektury-iot-rieshienii-na-primierie-azure-iot-riefieriensnoi-arkhitiektury)
+[![Слайды](https://opengraph.githubassets.com/b9f73cc753188037de7b49fceadf12a1573e95ce7ac1b7f78e002c24a1142c5c/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/Building-a-secure-architecture-for-IoT.pdf)
 

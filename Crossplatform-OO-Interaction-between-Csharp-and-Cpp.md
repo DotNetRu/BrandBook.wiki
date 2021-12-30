@@ -14,7 +14,7 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/cba9fc15c4534e5f9b7143ad6b1d301d/slide_0.jpg?576970)](https://speakerdeck.com/dotnetru/nikita-tsukanov-kross-platformiennoie-obiektno-oriientirovannoie-vzaimodieistviie-c-number-i-c-plus-plus)
+[![Слайды](https://opengraph.githubassets.com/b9f73cc753188037de7b49fceadf12a1573e95ce7ac1b7f78e002c24a1142c5c/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/Crossplatform-OO-Interaction-between-Csharp-and-Cpp.pdf)
 
 ## Видео
 

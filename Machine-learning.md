@@ -12,7 +12,7 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/4d415ea7801145eba22cf5150ea2db07/slide_0.jpg?436273)](https://speakerdeck.com/dotnetru/roman-nievolin-mashinnoie-obuchieniie-na-platformie-net)
+[![Слайды](https://opengraph.githubassets.com/b9f73cc753188037de7b49fceadf12a1573e95ce7ac1b7f78e002c24a1142c5c/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/Machine-learning.pdf)
 
 ## Видео
 

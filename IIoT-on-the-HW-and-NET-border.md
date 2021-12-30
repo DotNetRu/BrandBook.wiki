@@ -8,7 +8,7 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/40dde26732de4a1db6e13350c0b34cc6/slide_0.jpg?435232)](https://speakerdeck.com/dotnetru/anton-sysoiev-iiot-na-ghranitsie-hw-i-net)
+[![Слайды](https://opengraph.githubassets.com/b9f73cc753188037de7b49fceadf12a1573e95ce7ac1b7f78e002c24a1142c5c/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/IIoT-on-the-HW-and-NET-border.pdf)
 
 ## Видео
 

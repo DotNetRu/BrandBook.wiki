@@ -12,7 +12,7 @@ In this session, after analyzing the migration roadmap labyrinth, we will deep d
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/3756ecc012504dd3a7e39b9d81f1d1e1/slide_0.jpg?483234)](https://speakerdeck.com/dotnetru/raffaele-rialdi-migrating-server-apps-from-the-net-framework-to-net-core)
+[![Слайды](https://opengraph.githubassets.com/b9f73cc753188037de7b49fceadf12a1573e95ce7ac1b7f78e002c24a1142c5c/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/Migrating-from-NET-Framework-to-NET-Core.pdf)
 
 ## Видео
 

@@ -8,7 +8,7 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/6e4ceddc34af4605b6ea1cdd2e0e8b57/slide_0.jpg?437744)](https://speakerdeck.com/dotnetru/anna-rysina-osobiennosti-nastroiki-i-marshrutizatsii-v-nginx)
+[![Слайды](https://opengraph.githubassets.com/b9f73cc753188037de7b49fceadf12a1573e95ce7ac1b7f78e002c24a1142c5c/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/Features-of-configuration-and-routing-in-NGINX.pdf)
 
 ## Видео
 

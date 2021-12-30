@@ -13,5 +13,5 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/bfd88843e12541c18890bb78eaa1e3bc/slide_0.jpg?436424)](https://speakerdeck.com/dotnetru/paviel-fiedotovskii-dokumientatsiia-rest-api-c-ispol-zovaniiem-swagger)
+[![Слайды](https://opengraph.githubassets.com/b9f73cc753188037de7b49fceadf12a1573e95ce7ac1b7f78e002c24a1142c5c/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/Swagger.pdf)
 

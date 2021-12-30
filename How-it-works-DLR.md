@@ -8,7 +8,7 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/333b22c6dfbd4e4d8602a55ab7d41d4b/slide_0.jpg?436114)](https://speakerdeck.com/dotnetru/ighor-iakovliev-kak-eto-rabotaiet-dlr)
+[![Слайды](https://opengraph.githubassets.com/b9f73cc753188037de7b49fceadf12a1573e95ce7ac1b7f78e002c24a1142c5c/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/How-it-works-DLR.pdf)
 
 ## Видео
 

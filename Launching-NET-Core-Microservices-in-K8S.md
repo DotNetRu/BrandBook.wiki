@@ -12,7 +12,7 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/42e3e6ce8844473fbb12b83e32dc92a3/slide_0.jpg?475970)](https://speakerdeck.com/dotnetru/zaghir-aknazarov-zapuskaiem-v-k8s-mikrosiervisy-na-net-core-nash-opyt)
+[![Слайды](https://opengraph.githubassets.com/b9f73cc753188037de7b49fceadf12a1573e95ce7ac1b7f78e002c24a1142c5c/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/Launching-NET-Core-Microservices-in-K8S.pdf)
 
 ## Видео
 

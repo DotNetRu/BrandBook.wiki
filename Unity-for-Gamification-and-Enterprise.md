@@ -8,7 +8,7 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/e525c5c11df8476e8379b132cea15295/slide_0.jpg?505548)](https://speakerdeck.com/dotnetru/anton-pudikov-unity-dlia-ighrofikatsii-i-korporativnoi-razrabotki)
+[![Слайды](https://opengraph.githubassets.com/b9f73cc753188037de7b49fceadf12a1573e95ce7ac1b7f78e002c24a1142c5c/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/Unity-for-Gamification-and-Enterprise.pdf)
 
 ## Видео
 

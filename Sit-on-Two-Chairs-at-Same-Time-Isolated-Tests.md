@@ -12,5 +12,5 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/734450c02e2546c39878f3da2362669d/slide_0.jpg?507077)](https://speakerdeck.com/dotnetru/alieksandr-kughushiev-sadimsia-na-dva-stula-odnovriemienno-izolirovannyie-funktsional-nyie-tiesty-asp-dot-net-core-webapi)
+[![Слайды](https://opengraph.githubassets.com/b9f73cc753188037de7b49fceadf12a1573e95ce7ac1b7f78e002c24a1142c5c/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/Sit-on-Two-Chairs-at-Same-Time-Isolated-Tests.pdf)
 

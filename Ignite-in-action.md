@@ -8,7 +8,7 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/fe14c2db170b46fdab641338ae21d59e/slide_0.jpg?436117)](https://speakerdeck.com/dotnetru/paviel-tupitsyn-apache-ignite-dot-net-v-dieistvii)
+[![Слайды](https://opengraph.githubassets.com/b9f73cc753188037de7b49fceadf12a1573e95ce7ac1b7f78e002c24a1142c5c/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/Ignite-in-action.pdf)
 
 ## Видео
 

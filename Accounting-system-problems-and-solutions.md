@@ -8,7 +8,7 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/aa6bfbcdd80d4888bdb8f3f751f4aeb8/slide_0.jpg?579211)](https://speakerdeck.com/dotnetru/maksim-shiriaiev-uchiotnyie-sistiemy-probliemy-i-rieshieniia)
+[![Слайды](https://opengraph.githubassets.com/b9f73cc753188037de7b49fceadf12a1573e95ce7ac1b7f78e002c24a1142c5c/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/Accounting-system-problems-and-solutions.pdf)
 
 ## Видео
 

@@ -8,7 +8,7 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/a655417fb6b9449f8f24b9e8db98fa8b/slide_0.jpg?580932)](https://speakerdeck.com/dotnetru/filipp-bocharov-nabliudaiemost-net-prilozhienii)
+[![Слайды](https://opengraph.githubassets.com/b9f73cc753188037de7b49fceadf12a1573e95ce7ac1b7f78e002c24a1142c5c/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/Observability-NET-Applications.pdf)
 
 ## Видео
 

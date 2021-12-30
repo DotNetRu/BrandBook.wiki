@@ -14,7 +14,7 @@ gRPC — опенсорсный фреймворк для удалённого �
 
 ## Слайды
 
-[![Слайды](https://files.speakerdeck.com/presentations/d17134f8205342f2a2668bbb3f33bd21/slide_0.jpg?654349)](https://speakerdeck.com/dotnetru/ivan-patudin-grpc-i-iegho-riealizatsiia-v-net-core)
+[![Слайды](https://opengraph.githubassets.com/b9f73cc753188037de7b49fceadf12a1573e95ce7ac1b7f78e002c24a1142c5c/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/GRPC-and-Implementation-in-NET-Core.pdf)
 
 ## Видео
 

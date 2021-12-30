@@ -13,7 +13,7 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/43340bfcd6454cf59032094fedd9f5f1/slide_0.jpg?512798)](https://speakerdeck.com/dotnetru/dmitrii-pavlov-visual-studio-extensibility-osnovnyie-vozmozhnosti)
+[![Слайды](https://opengraph.githubassets.com/b9f73cc753188037de7b49fceadf12a1573e95ce7ac1b7f78e002c24a1142c5c/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/Visual-Studio-Extensibility-Key-Features.pdf)
 
 ## Видео
 

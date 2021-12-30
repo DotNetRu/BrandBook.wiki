@@ -10,5 +10,5 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/6b9272752caa45bf9dc316db73f271b2/slide_0.jpg?520410)](https://speakerdeck.com/dotnetru/oliegh-blokhin-i-matviei-grighor-iev-kak-orghanizovat-sbor-kolichiestviennykh-dannykh-o-rabotie-net-prilozhieniia-iesli-niekomu-eto-sdielat-za-vas)
+[![Слайды](https://opengraph.githubassets.com/b9f73cc753188037de7b49fceadf12a1573e95ce7ac1b7f78e002c24a1142c5c/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/How-to-Collect-Quantitative-Data.pdf)
 

@@ -10,7 +10,7 @@ The presentation will start with a Trading 101 before diving into how a collabor
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/e76b3510257f4486b62e7c2af9e24b04/slide_0.jpg?554694)](https://speakerdeck.com/dotnetru/chris-ryder-near-silent-trading)
+[![Слайды](https://opengraph.githubassets.com/b9f73cc753188037de7b49fceadf12a1573e95ce7ac1b7f78e002c24a1142c5c/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/Near-Silent-Trading.pdf)
 
 ## Видео
 

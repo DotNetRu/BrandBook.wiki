@@ -13,7 +13,7 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/6959eb70ed0047b6a0337455ce499640/slide_0.jpg?536412)](https://speakerdeck.com/dotnetru/oliegh-tarasov-pomoch-vsiem-chieloviekam-zachiem-my-napisali-svoi-dvizhok-chat-bota)
+[![Слайды](https://opengraph.githubassets.com/b9f73cc753188037de7b49fceadf12a1573e95ce7ac1b7f78e002c24a1142c5c/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/Help-all-humans-why-we-created-our-own-chatbot-engine.pdf)
 
 ## Видео
 

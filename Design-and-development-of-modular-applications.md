@@ -8,7 +8,7 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/0a2faa89a5f2482e841685f705fd870f/slide_0.jpg?435214)](https://speakerdeck.com/dotnetru/kirill-maurin-proiektirovaniie-i-razrabotka-modul-nykh-prilozhienii)
+[![Слайды](https://opengraph.githubassets.com/b9f73cc753188037de7b49fceadf12a1573e95ce7ac1b7f78e002c24a1142c5c/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/Design-and-development-of-modular-applications.pdf)
 
 ## Видео
 

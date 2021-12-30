@@ -10,7 +10,7 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/cb4ce4e86b5241a69ec6fa3aae7528a4/slide_0.jpg?441724)](https://speakerdeck.com/dotnetru/ighor-mamai-analizatory-koda-i-ikh-pol-za-dlia-prikladnoi-razrabotki)
+[![Слайды](https://opengraph.githubassets.com/b9f73cc753188037de7b49fceadf12a1573e95ce7ac1b7f78e002c24a1142c5c/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/Code-Analyzers-for-Application-Development.pdf)
 
 ## Видео
 

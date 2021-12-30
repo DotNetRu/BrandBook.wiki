@@ -8,5 +8,5 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/d75a38d8659b476fa50c4b8f4664155e/slide_0.jpg?436120)](https://speakerdeck.com/dotnetru/piotr-timoshievskii-industrial-iot-na-praktikie)
+[![Слайды](https://opengraph.githubassets.com/b9f73cc753188037de7b49fceadf12a1573e95ce7ac1b7f78e002c24a1142c5c/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/Industrial-IoT-in-practice.pdf)
 

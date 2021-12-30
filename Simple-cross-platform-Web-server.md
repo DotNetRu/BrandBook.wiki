@@ -11,7 +11,7 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/92ad3a2c997849c0b5474de094860f6f/slide_0.jpg?436419)](https://speakerdeck.com/dotnetru/alieksandr-ivanov-roman-pravuk-prostoi-i-kross-platformiennyi-web-siervier-na-bazie-net-framework)
+[![Слайды](https://opengraph.githubassets.com/b9f73cc753188037de7b49fceadf12a1573e95ce7ac1b7f78e002c24a1142c5c/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/Simple-cross-platform-Web-server.pdf)
 
 ## Видео
 

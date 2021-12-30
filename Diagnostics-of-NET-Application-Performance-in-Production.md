@@ -8,7 +8,7 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/0b99a273f1234cec99ad3beee843f5de/slide_0.jpg?472680)](https://speakerdeck.com/dotnetru/dmitrii-lievchienko-diaghnostika-proizvoditiel-nosti-net-prilozhienii-v-production)
+[![Слайды](https://opengraph.githubassets.com/b9f73cc753188037de7b49fceadf12a1573e95ce7ac1b7f78e002c24a1142c5c/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/Diagnostics-of-NET-Application-Performance-in-Production.pdf)
 
 ## Видео
 

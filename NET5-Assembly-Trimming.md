@@ -8,7 +8,7 @@
 
 ## Слайды
 
-[![Слайды](https://lh5.googleusercontent.com/X8BrS4ytEWiiBhobZMPRaJJyqM6IQhirGgE0FDhc39dzcuHHk910ursYeuyt3w0=w1200-h630-p)](https://drive.google.com/file/d/1ZYojzNXkK38CEar_O9WsbmYxQ8vmq3RU/view)
+[![Слайды](https://opengraph.githubassets.com/b9f73cc753188037de7b49fceadf12a1573e95ce7ac1b7f78e002c24a1142c5c/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/NET5-Assembly-Trimming.pdf)
 
 ## Видео
 

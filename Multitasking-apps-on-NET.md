@@ -12,7 +12,7 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/18f5fc693cc546b6b65229e140b618a3/slide_0.jpg?436364)](https://speakerdeck.com/dotnetru/dmitrii-ivanov-itak-vy-vsio-taki-rieshili-pisat-mnoghozadachnyie-prilozhieniia-na-net)
+[![Слайды](https://opengraph.githubassets.com/b9f73cc753188037de7b49fceadf12a1573e95ce7ac1b7f78e002c24a1142c5c/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/Multitasking-apps-on-NET.pdf)
 
 ## Видео
 

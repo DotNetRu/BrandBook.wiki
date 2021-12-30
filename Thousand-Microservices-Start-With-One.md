@@ -8,5 +8,5 @@
 
 ## Слайды
 
-[![Слайды](https://lh3.googleusercontent.com/Um2KL8GWTs5LhL_wzL9E7pIDkKv42ttUN7V-9-CdEWvYBvrJNHZ5OuLSD4CSNn4FCYY=w1200-h630-p)](https://drive.google.com/file/d/1Vqupl3QdAzsLAKB61GBeDiq1MvXMaQlR/view)
+[![Слайды](https://opengraph.githubassets.com/b9f73cc753188037de7b49fceadf12a1573e95ce7ac1b7f78e002c24a1142c5c/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/Thousand-Microservices-Start-With-One.pdf)
 

@@ -8,7 +8,7 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/6d99c0749d144d5588b6ec220ae07958/slide_0.jpg?435226)](https://speakerdeck.com/dotnetru/dmitrii-niestieruk-f-number-opyt-i-pierspiektivy)
+[![Слайды](https://opengraph.githubassets.com/b9f73cc753188037de7b49fceadf12a1573e95ce7ac1b7f78e002c24a1142c5c/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/Experience-and-prospects-of-F.pdf)
 
 ## Видео
 

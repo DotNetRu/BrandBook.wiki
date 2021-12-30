@@ -11,5 +11,5 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/072b8d61979e4d208882b9bda83edfa8/slide_0.jpg?551178)](https://speakerdeck.com/dotnetru/ievghienii-makarov-obzor-c-number-8-dot-0)
+[![Слайды](https://opengraph.githubassets.com/b9f73cc753188037de7b49fceadf12a1573e95ce7ac1b7f78e002c24a1142c5c/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/Review-of-CSharp-8.pdf)
 

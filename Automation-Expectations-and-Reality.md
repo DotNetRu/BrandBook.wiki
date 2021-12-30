@@ -8,7 +8,7 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/d94fad171789489d9db8d95669ffafe2/slide_0.jpg?472681)](https://speakerdeck.com/dotnetru/andriei-ganin-avtomatizatsiia-ozhidaniia-i-rieal-nost)
+[![Слайды](https://opengraph.githubassets.com/b9f73cc753188037de7b49fceadf12a1573e95ce7ac1b7f78e002c24a1142c5c/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/Automation-Expectations-and-Reality.pdf)
 
 ## Видео
 

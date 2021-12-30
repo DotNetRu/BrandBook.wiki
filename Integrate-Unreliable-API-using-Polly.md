@@ -14,7 +14,7 @@
 
 ## Слайды
 
-[![Слайды](https://files.speakerdeck.com/presentations/5dd8240869a4414d941562e235cfc488/slide_0.jpg?654265)](https://speakerdeck.com/dotnetru/artiom-mikulich-kak-intieghrirovat-sia-s-nie-nadiozhnym-third-party-api-pri-pomoshchi-polly)
+[![Слайды](https://opengraph.githubassets.com/b9f73cc753188037de7b49fceadf12a1573e95ce7ac1b7f78e002c24a1142c5c/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/Integrate-Unreliable-API-using-Polly.pdf)
 
 ## Видео
 

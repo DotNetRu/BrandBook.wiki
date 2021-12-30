@@ -8,7 +8,7 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/536f6c491f664089a2b0a32367c6d9a9/slide_0.jpg?539520)](https://speakerdeck.com/dotnetru/dmitrii-niestieruk-brokiery-sobytii-kak-sviazuiushchii-eliemient-arkhitiektury)
+[![Слайды](https://opengraph.githubassets.com/b9f73cc753188037de7b49fceadf12a1573e95ce7ac1b7f78e002c24a1142c5c/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/Event-Brokers-as-Connecting-Element-of-Architecture.pdf)
 
 ## Видео
 

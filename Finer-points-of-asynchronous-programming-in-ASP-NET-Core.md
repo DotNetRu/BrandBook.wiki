@@ -8,7 +8,7 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/f53cd2cc95ce46d3a0382206ccce2c99/slide_0.jpg?536413)](https://speakerdeck.com/dotnetru/alieksandr-shatilov-tonkosti-asinkhronnogho-proghrammirovaniia-v-asp-dot-net-core)
+[![Слайды](https://opengraph.githubassets.com/b9f73cc753188037de7b49fceadf12a1573e95ce7ac1b7f78e002c24a1142c5c/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/Finer-points-of-asynchronous-programming-in-ASP-NET-Core.pdf)
 
 ## Видео
 

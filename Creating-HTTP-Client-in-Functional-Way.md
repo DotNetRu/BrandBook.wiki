@@ -11,7 +11,7 @@
 
 ## Слайды
 
-[![Слайды](https://files.speakerdeck.com/presentations/0a4e9668e5c2405bbe68fa38815f8293/slide_0.jpg?644952)](https://speakerdeck.com/dotnetru/paviel-moskovoi-rabota-s-http-v-platformie-net-sobstviennyi-dvizhok-dlia-raboty-s-http-ispol-zuiushchii-funktsional-nyi-podkhod-na-osnovie-tipa-result-dlia-obrabotki-http-otvieta-vmiesto-iskliuchienii-dot)
+[![Слайды](https://opengraph.githubassets.com/b9f73cc753188037de7b49fceadf12a1573e95ce7ac1b7f78e002c24a1142c5c/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/Creating-HTTP-Client-in-Functional-Way.pdf)
 
 ## Видео
 

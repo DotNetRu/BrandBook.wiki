@@ -10,7 +10,7 @@
 
 ## Слайды
 
-[![Слайды](https://files.speakerdeck.com/presentations/767748975bee4ae5a43984368d852f31/slide_0.jpg?662329)](https://speakerdeck.com/dotnetru/dmitrii-babushkin-mierzhilka-sln-bystro-i-nadiozhno-biez-ui-i-iunit-tiestov)
+[![Слайды](https://opengraph.githubassets.com/b9f73cc753188037de7b49fceadf12a1573e95ce7ac1b7f78e002c24a1142c5c/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/Merge-Sln.pdf)
 
 ## Видео
 

@@ -8,7 +8,7 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/18619efffc1443ff8429e4b13ceb7684/slide_0.jpg?435197)](https://speakerdeck.com/dotnetru/vladimir-koshieliev-avtomatichieskii-poisk-oshibok)
+[![Слайды](https://opengraph.githubassets.com/b9f73cc753188037de7b49fceadf12a1573e95ce7ac1b7f78e002c24a1142c5c/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/Automatic-exception-search.pdf)
 
 ## Видео
 

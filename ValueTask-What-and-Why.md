@@ -8,5 +8,5 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/766bab088fcb4904b7074f08e847fa91/slide_0.jpg?494089)](https://speakerdeck.com/dotnetru/ieghor-grishiechko-valuetask-chto-zachiem-i-pochiemu)
+[![Слайды](https://opengraph.githubassets.com/b9f73cc753188037de7b49fceadf12a1573e95ce7ac1b7f78e002c24a1142c5c/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/ValueTask-What-and-Why.pdf)
 

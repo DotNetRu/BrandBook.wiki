@@ -8,7 +8,7 @@
 
 ## Слайды
 
-[![Слайды](https://lh6.googleusercontent.com/pljK1lR5YQEcyBQIlA4fJ6FB52Q1vmDTR8y3Cmsk-msm4zB27dbiKK4ksyPJ2Vk=w1200-h630-p)](https://drive.google.com/file/d/1vniz_z01AidYSNSo47LtyBxMr2lCBGZp/view)
+[![Слайды](https://opengraph.githubassets.com/b9f73cc753188037de7b49fceadf12a1573e95ce7ac1b7f78e002c24a1142c5c/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/CQRS-ES-for-Online-Auctions.pdf)
 
 ## Видео
 

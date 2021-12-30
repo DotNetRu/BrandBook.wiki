@@ -8,7 +8,7 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/99d65862bf5240fda1c0328ad08a39db/slide_0.jpg?567978)](https://speakerdeck.com/dotnetru/nikolai-moskalienko-kak-razrabotchiku-nakhodit-maksimum-baghov-za-minimum-vriemieni)
+[![Слайды](https://opengraph.githubassets.com/b9f73cc753188037de7b49fceadf12a1573e95ce7ac1b7f78e002c24a1142c5c/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/Find-maximum-bugs-in-minimum-time-for-developers.pdf)
 
 ## Видео
 

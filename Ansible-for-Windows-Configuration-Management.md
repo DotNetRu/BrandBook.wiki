@@ -8,7 +8,7 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/3e34fbf555e642ff9f09f9c9bd66c2ff/slide_0.jpg?499261)](https://speakerdeck.com/dotnetru/alieksiei-chiernov-ansible-dlia-upravlieniia-konfighuratsiiei-windows)
+[![Слайды](https://opengraph.githubassets.com/b9f73cc753188037de7b49fceadf12a1573e95ce7ac1b7f78e002c24a1142c5c/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/Ansible-for-Windows-Configuration-Management.pdf)
 
 ## Видео
 

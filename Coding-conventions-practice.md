@@ -8,7 +8,7 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/540dfb09262e4086b19e7710271a10e9/slide_0.jpg?569158)](https://speakerdeck.com/dotnetru/iurii-orlov-praktika-priniatiia-i-primienieniia-coding-sonventions-v-razrabotkie)
+[![Слайды](https://opengraph.githubassets.com/b9f73cc753188037de7b49fceadf12a1573e95ce7ac1b7f78e002c24a1142c5c/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/Coding-conventions-practice.pdf)
 
 ## Видео
 

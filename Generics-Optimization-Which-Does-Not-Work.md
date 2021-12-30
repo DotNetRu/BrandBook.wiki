@@ -8,7 +8,7 @@
 
 ## Слайды
 
-[![Слайды](https://files.speakerdeck.com/presentations/7663a38f02e54aa6a84c4a5f07ee6d9a/slide_0.jpg?655340)](https://speakerdeck.com/dotnetru/andriei-mikhailov-optimizatsiia-generics-kotoraia-nie-rabotaiet)
+[![Слайды](https://opengraph.githubassets.com/b9f73cc753188037de7b49fceadf12a1573e95ce7ac1b7f78e002c24a1142c5c/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/Generics-Optimization-Which-Does-Not-Work.pdf)
 
 ## Видео
 

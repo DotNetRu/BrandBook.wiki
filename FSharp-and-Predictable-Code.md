@@ -14,7 +14,7 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/c9238992c73b4275aa81eaec85acce72/slide_0.jpg?475969)](https://speakerdeck.com/dotnetru/dmitrii-siemionov-f-number-i-priedskazuiemyi-kod)
+[![Слайды](https://opengraph.githubassets.com/b9f73cc753188037de7b49fceadf12a1573e95ce7ac1b7f78e002c24a1142c5c/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/FSharp-and-Predictable-Code.pdf)
 
 ## Видео
 

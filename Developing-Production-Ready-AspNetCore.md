@@ -8,7 +8,7 @@ ASP.NET Core с каждой новой версией становится уд
 
 ## Слайды
 
-[![Слайды](https://files.speakerdeck.com/presentations/81f550f603824dd1a115c8368614ae68/slide_0.jpg?453353)](https://speakerdeck.com/dotnetru/dmitrii-polomoshnov-razrabotka-ghotovykh-k-production-web-prilozhienii-na-asp-dot-net-core?slide=21)
+[![Слайды](https://opengraph.githubassets.com/b9f73cc753188037de7b49fceadf12a1573e95ce7ac1b7f78e002c24a1142c5c/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/Developing-Production-Ready-AspNetCore.pdf)
 
 ## Видео
 

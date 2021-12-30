@@ -10,7 +10,7 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/6d1c9af9cdf84f539b76e0b5beb46da8/slide_0.jpg?435218)](https://speakerdeck.com/dotnetru/dmitrii-tiezhiel-nikov-razrabotka-veb-rieshienii-s-ispol-zovaniiem-asp-dot-net-core-i-react-dot-js)
+[![Слайды](https://opengraph.githubassets.com/b9f73cc753188037de7b49fceadf12a1573e95ce7ac1b7f78e002c24a1142c5c/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/Development-web-using-Asp-NET-Core-and-React-JS.pdf)
 
 ## Видео
 

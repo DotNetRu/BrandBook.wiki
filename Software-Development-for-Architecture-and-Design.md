@@ -8,7 +8,7 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/d168310e062544439c7b2cc7b445e997/slide_0.jpg?568722)](https://speakerdeck.com/dotnetru/dmitrii-niestieruk-razrabotka-po-dlia-arkhitiektury-i-dizaina)
+[![Слайды](https://opengraph.githubassets.com/b9f73cc753188037de7b49fceadf12a1573e95ce7ac1b7f78e002c24a1142c5c/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/Software-Development-for-Architecture-and-Design.pdf)
 
 ## Видео
 

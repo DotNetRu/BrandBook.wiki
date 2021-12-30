@@ -8,7 +8,7 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/655110eadc524bf1a2913d893def9dab/slide_0.jpg?436736)](https://speakerdeck.com/dotnetru/kirill-vietchinkin-praktika-ispol-zovaniia-net-core-na-os-linux-s-primienieniiem-avtomatizatsii)
+[![Слайды](https://opengraph.githubassets.com/b9f73cc753188037de7b49fceadf12a1573e95ce7ac1b7f78e002c24a1142c5c/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/The-practice-of-using-NET-Core-on-Linux.pdf)
 
 ## Видео
 

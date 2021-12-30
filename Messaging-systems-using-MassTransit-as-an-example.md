@@ -10,7 +10,7 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/a8d5a22a80e742a59c2460f153249ee8/slide_0.jpg?436275)](https://speakerdeck.com/dotnetru/iakov-povar-sistiemy-obmiena-soobshchieniiami-na-primierie-masstransit)
+[![Слайды](https://opengraph.githubassets.com/b9f73cc753188037de7b49fceadf12a1573e95ce7ac1b7f78e002c24a1142c5c/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/Messaging-systems-using-MassTransit-as-an-example.pdf)
 
 ## Видео
 

@@ -8,7 +8,7 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/cddd6a01df74421da5b7ad0f40fe2d71/slide_0.jpg?483233)](https://speakerdeck.com/dotnetru/vaghif-abilov-tri-ghoda-s-f-number-v-prodakshn-mozhno-li-eto-nazvat-uspiekhom)
+[![Слайды](https://opengraph.githubassets.com/b9f73cc753188037de7b49fceadf12a1573e95ce7ac1b7f78e002c24a1142c5c/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/Three-years-with-F-Sharp-in-production.pdf)
 
 ## Видео
 

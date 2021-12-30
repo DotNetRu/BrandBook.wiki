@@ -20,7 +20,7 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/d243f86d349b49c7935004616a156490/slide_0.jpg?539519)](https://speakerdeck.com/dotnetru/nikita-kozlov-monolit-niemnogho-iskhodnikov-2-razrabotchika-ieshchio-odna-istoriia-mighratsii-prilozhieniia-v-oblako)
+[![Слайды](https://opengraph.githubassets.com/b9f73cc753188037de7b49fceadf12a1573e95ce7ac1b7f78e002c24a1142c5c/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/Monolith-Few-Sources-2-Developers.pdf)
 
 ## Видео
 

@@ -8,7 +8,7 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/79c9bea2ca8e4117bb06d3e0658dd2f5/slide_0.jpg?436439)](https://speakerdeck.com/dotnetru/nikita-kamienskii-iest-li-zhizn-s-uwp)
+[![Слайды](https://opengraph.githubassets.com/b9f73cc753188037de7b49fceadf12a1573e95ce7ac1b7f78e002c24a1142c5c/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/UWP-life.pdf)
 
 ## Видео
 

@@ -8,7 +8,7 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/632e23c97d6a49ed90f8f4069b37cc6c/slide_0.jpg?601191)](https://speakerdeck.com/dotnetru/ighor-mamai-ta-samaia-baza-dlia-ponimaniia-kvantovykh-alghoritmov)
+[![Слайды](https://opengraph.githubassets.com/b9f73cc753188037de7b49fceadf12a1573e95ce7ac1b7f78e002c24a1142c5c/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/Basis-for-Understanding-of-Quantum-Algorithms.pdf)
 
 ## Видео
 

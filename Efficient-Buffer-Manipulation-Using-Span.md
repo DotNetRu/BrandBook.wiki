@@ -8,7 +8,7 @@ C# is a great language for developer productivity. However, a lot of this produc
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/1502bcb009dc485383867e9be8e5aba8/slide_0.jpg?478622)](https://speakerdeck.com/dotnetru/jeffrey-richter-efficient-buffer-manipulation-using-c-number-7-dot-2-s-span)
+[![Слайды](https://opengraph.githubassets.com/b9f73cc753188037de7b49fceadf12a1573e95ce7ac1b7f78e002c24a1142c5c/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/Efficient-Buffer-Manipulation-Using-Span.pdf)
 
 ## Видео
 

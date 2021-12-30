@@ -8,7 +8,7 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/b7fb6c174f2c4c94accb8fdbe3c176e5/slide_0.jpg?436110)](https://speakerdeck.com/dotnetru/dmitrii-niestieruk-khoroshiie-idiei-v-sovriemiennykh-iazykakh-proghrammirovaniia)
+[![Слайды](https://opengraph.githubassets.com/b9f73cc753188037de7b49fceadf12a1573e95ce7ac1b7f78e002c24a1142c5c/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/Good-Ideas-in-Programming-Languages.pdf)
 
 ## Видео
 

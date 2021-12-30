@@ -10,5 +10,5 @@ CQRS является достаточно известным подходом, 
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/d04d6163c1204fd1a489b266d7b872da/slide_0.jpg?456964)](https://speakerdeck.com/dotnetru/valientin-kononov-cqrs-i-event-sourcing-dlia-backend-sistiem)
+[![Слайды](https://opengraph.githubassets.com/b9f73cc753188037de7b49fceadf12a1573e95ce7ac1b7f78e002c24a1142c5c/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/CQRS-and-Event-Sourcing-in-Backend-Systems.pdf)
 

@@ -10,5 +10,5 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/64e62e98a5744113b65bad89b835ce34/slide_0.jpg?520409)](https://speakerdeck.com/dotnetru/roman-nievolin-pochiemu-vasha-arkhitiektura-funktsional-naia-i-kak-s-etim-zhit)
+[![Слайды](https://opengraph.githubassets.com/b9f73cc753188037de7b49fceadf12a1573e95ce7ac1b7f78e002c24a1142c5c/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/Why-is-Your-Architecture-Functional.pdf)
 

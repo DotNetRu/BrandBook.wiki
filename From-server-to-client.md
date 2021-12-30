@@ -8,7 +8,7 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/d730da68b86c4594ab12c5d655a68b38/slide_0.jpg?520691)](https://speakerdeck.com/dotnetru/vladimir-zarubin-ot-sierviera-kliientu-ili-kak-eto-rabotaiet-v-drughuiu-storonu)
+[![Слайды](https://opengraph.githubassets.com/b9f73cc753188037de7b49fceadf12a1573e95ce7ac1b7f78e002c24a1142c5c/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/From-server-to-client.pdf)
 
 ## Видео
 

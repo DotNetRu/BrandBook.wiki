@@ -12,7 +12,7 @@ Kubernetes - это популярная платформа для развер�
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/c2128b04eb1e4d06a7922df1db0a091d/slide_0.jpg?529490)](https://speakerdeck.com/dotnetru/daniil-doronkin-razvorachivaiem-asp-dot-net-core-prilozhieniie-v-kubernetes)
+[![Слайды](https://opengraph.githubassets.com/b9f73cc753188037de7b49fceadf12a1573e95ce7ac1b7f78e002c24a1142c5c/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/Deploy-ASP-NET-Core-Application-to-Kubernetes.pdf)
 
 ## Видео
 

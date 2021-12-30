@@ -14,7 +14,7 @@ C# 9 принёс нам давно ожидаемую возможность к
 
 ## Слайды
 
-[![Слайды](https://lh5.googleusercontent.com/SLNUdBkPHo0c5tIPQTYK_6SWvCzM9fUSXnT4d09cgIXdu2moDYA5Lz3NTIBnMvnzrbw=w1200-h630-p)](https://drive.google.com/file/d/1p86NPjg92SNOpOWwTnOVsLVTqrUjGeeB/view)
+[![Слайды](https://opengraph.githubassets.com/b9f73cc753188037de7b49fceadf12a1573e95ce7ac1b7f78e002c24a1142c5c/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/Source-Generators-in-Action.pdf)
 
 ## Видео
 

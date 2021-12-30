@@ -8,7 +8,7 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/4325e026396142768ac59e23036d9d8a/slide_0.jpg?511156)](https://speakerdeck.com/dotnetru/ivan-kirichuk-background-processes-frameworks-in-asp-dot-net)
+[![Слайды](https://opengraph.githubassets.com/b9f73cc753188037de7b49fceadf12a1573e95ce7ac1b7f78e002c24a1142c5c/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/Background-processes-frameworks-in-ASP-NET.pdf)
 
 ## Видео
 

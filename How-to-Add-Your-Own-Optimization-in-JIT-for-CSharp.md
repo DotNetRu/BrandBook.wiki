@@ -8,7 +8,7 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/111701ec44ea4ff996ce6698ad6707d9/slide_0.jpg?593566)](https://speakerdeck.com/dotnetru/ieghor-boghatov-kak-dobavit-svoiu-optimizatsiiu-v-jit-dlia-c-number)
+[![Слайды](https://opengraph.githubassets.com/b9f73cc753188037de7b49fceadf12a1573e95ce7ac1b7f78e002c24a1142c5c/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/How-to-Add-Your-Own-Optimization-in-JIT-for-CSharp.pdf)
 
 ## Видео
 

@@ -13,5 +13,5 @@ Event sourcing является достаточно мощным архитек
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/7b80cd50b63b43f38771915ee165ad0a/slide_0.jpg?574765)](https://speakerdeck.com/dotnetru/iakov-povar-event-sourcing-v-net)
+[![Слайды](https://opengraph.githubassets.com/b9f73cc753188037de7b49fceadf12a1573e95ce7ac1b7f78e002c24a1142c5c/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/Event-sourcing-in-NET.pdf)
 

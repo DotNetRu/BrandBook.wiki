@@ -14,7 +14,7 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/077ff6b656b44262b27feff94777e4e2/slide_0.jpg?579206)](https://speakerdeck.com/dotnetru/mark-shievchienko-fil-tratsiia-triekov-gps-na-f-number)
+[![Слайды](https://opengraph.githubassets.com/b9f73cc753188037de7b49fceadf12a1573e95ce7ac1b7f78e002c24a1142c5c/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/Filtering-GPS-tracks-FSharp.pdf)
 
 ## Видео
 

@@ -8,5 +8,5 @@
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/27e0e017d27145d2ae0d6191f27d67cd/slide_0.jpg?491930)](https://speakerdeck.com/dotnetru/iurii-kierbitskov-zhielieznyi-kod)
+[![Слайды](https://opengraph.githubassets.com/b9f73cc753188037de7b49fceadf12a1573e95ce7ac1b7f78e002c24a1142c5c/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/Hardware-code.pdf)
 

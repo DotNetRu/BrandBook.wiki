@@ -10,7 +10,7 @@ During the session, after analyzing all the pieces that builds up the new author
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/0fd7c1066a8d4adbad3c33d879d30636/slide_0.jpg?517362)](https://speakerdeck.com/dotnetru/raffaele-rialdi-deep-dive-into-the-asp-dot-net-core-authorization-framework)
+[![Слайды](https://opengraph.githubassets.com/b9f73cc753188037de7b49fceadf12a1573e95ce7ac1b7f78e002c24a1142c5c/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/Deep-Dive-into-ASP-Core-Authorization.pdf)
 
 ## Видео
 

@@ -8,7 +8,7 @@ Roslyn открывает возможности для появления мн�
 
 ## Слайды
 
-[![Слайды](https://speakerd.s3.amazonaws.com/presentations/39353a7cb06f470ba130942339ea3607/slide_0.jpg?436378)](https://speakerdeck.com/dotnetru/anatolii-kulakov-roslyn-code-analysis)
+[![Слайды](https://opengraph.githubassets.com/b9f73cc753188037de7b49fceadf12a1573e95ce7ac1b7f78e002c24a1142c5c/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/Roslyn-Code-Analysis.pdf)
 
 ## Видео
 
