@@ -12,3 +12,4 @@ https://kontur.ru/
 - [[Встреча EkbDotNet №1 (28 ноября 2019 г.)|EkbDotNet-1]]
 - [[Встреча SpbDotNet №67 (8 апреля 2021 г.)|SpbDotNet-67]]
 - [[Встреча SpbDotNet №68 (14 апреля 2021 г.)|SpbDotNet-68]]
+- [[​Launch of  .NET 6 (27 января 2022 г.)|SpbDotNet-80]]

@@ -25,3 +25,4 @@
 - [[Круглый стол "Поговорим о микросервисах и DDD"|Round-Table-Microservices-and-DDD]] (27 февраля 2020 г.)
 - [[Обзор перфомансных изменений в .NET 5|Overview-of-Performance-Changes-in-NET5]] (28 января 2021 г.)
 - [[Рефакторим сложный проект в прямом эфире|Refactor-Complex-Project-Live]] (11 ноября 2021 г.)
+- [[Как поживает Blazor WebAssembly и нужен ли он мне?|How-is-Blazer-WebAssembly-Doing]] (27 января 2022 г.)

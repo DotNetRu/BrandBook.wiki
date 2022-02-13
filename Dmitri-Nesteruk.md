@@ -23,3 +23,4 @@
 - [[Брокеры событий как связующий элемент архитектуры|Event-Brokers-as-Connecting-Element-of-Architecture]] (15 августа 2019 г.)
 - [[Пролетая над уровнем абстракции|Flying-Over-the-Level-of-Abstraction]] (17 октября 2019 г.)
 - [[Разработка ПО для архитектуры и дизайна|Software-Development-for-Architecture-and-Design]] (17 октября 2019 г.)
+- [[Инструментальная поддержка C#10 в Rider|CSharp10-in-Rider]] (27 января 2022 г.)
