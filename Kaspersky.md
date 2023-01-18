@@ -11,3 +11,4 @@ https://www.kaspersky.ru/
 - [[Встреча MskDotNet №4 (14 ноября 2016 г.)|MskDotNet-4]]
 - [[Встреча MskDotNet №27 (18 сентября 2018 г.)|MskDotNet-27]]
 - [[Встреча MskDotNet №44 (13 февраля 2020 г.)|MskDotNet-44]]
+- [[Встреча MskDotNet №48 (22 октября 2020 г.)|MskDotNet-48]]

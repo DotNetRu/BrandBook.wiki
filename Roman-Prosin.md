@@ -14,3 +14,4 @@
 
 - [[REST of the best|REST-of-the-best]] (27 июня 2019 г.)
 - [[Code Review — искусство развивать|CodeReview-growth-art]] (25 февраля 2020 г.)
+- [[Аутентификация и авторизация на платформе ASP.NET Core|ASP-NET-Authentication-and-Authorization]] (27 января 2022 г.)

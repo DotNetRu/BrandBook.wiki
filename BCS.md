@@ -9,3 +9,4 @@ https://bcs.ru/
 ## Встречи
 
 - [[Встреча MskDotNet №45 (27 февраля 2020 г.)|MskDotNet-45]]
+- [[Встреча MskDotNet №51 (27 января 2022 г.)|MskDotNet-51]]

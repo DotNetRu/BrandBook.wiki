@@ -6,3 +6,11 @@
 
 Доклад представил [[Антон Ерёмин|Anton-Eremin]] в рамках [[Встречи SpbDotNet №81|SpbDotNet-81]].
 
+## Слайды
+
+[![Слайды](https://opengraph.githubassets.com/d527f27479a0640daaeb7b74c2e6e957d892882ceb12cee3dfc751dc57e5f872/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/Introduction-to-DotNet-Compiler-Platform.pdf)
+
+## Видео
+
+https://www.youtube.com/watch?v=GxqClY4zzyE
+
