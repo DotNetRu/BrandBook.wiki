@@ -29,5 +29,5 @@
 
 ## Видео
 
-https://youtu.be/UNbsuF8RmHk
+[![Видео](https://i.ytimg.com/vi/UNbsuF8RmHk/sddefault.jpg?sqp=-oaymwEmCOADEOgC8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGGUgZShlMA8=&rs=AOn4CLD1-38CF9v_rR1gGhOqJyaTL37IGQ)](https://youtu.be/UNbsuF8RmHk)
 

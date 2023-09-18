@@ -15,3 +15,8 @@ DotNext — крупнейшая в России конференция, пос�
 - [[Встреча SpbDotNet №63 (17 декабря 2020 г.)|SpbDotNet-63]]
 - [[Встреча SpbDotNet №65 (11 февраля 2021 г.)|SpbDotNet-65]]
 - [[Встреча SpbDotNet №66 (25 февраля 2021 г.)|SpbDotNet-66]]
+- [[Launch of .NET 7 (16 февраля 2023 г.)|SpbDotNet-86]]
+- [[Встреча SpbDotNet №87 (21 марта 2023 г.)|SpbDotNet-87]]
+- [[Встреча SpbDotNet №88 (25 мая 2023 г.)|SpbDotNet-88]]
+- [[Встреча SpbDotNet №89 (8 июня 2023 г.)|SpbDotNet-89]]
+- [[Встреча SpbDotNet №90 (10 августа 2023 г.)|SpbDotNet-90]]

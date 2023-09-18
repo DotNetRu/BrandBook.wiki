@@ -2,7 +2,7 @@
 
 [![Photo](./Anatoly-Kulakov/Anatoly-Kulakov-small.jpg)](./Anatoly-Kulakov/Anatoly-Kulakov.jpg)
 
-Работает в компании [DotNetRu](https://dotnet.ru/)
+Работает в компании [Монополия](https://monopoly.ru/)
 
 Получил образование специалиста по информационной безопасности. Зарабатывал, как суровый C++ разработчик под Linux. Когда надоело кодировать и захотелось творить, перешёл на C#. Пишет на .NET с первых его версий. Занимается консультированием, проектированием и построением бизнес-приложений, распределённых и отказоустойчивых систем. Отдыхает с ES, CQRS и DDD.
 
@@ -14,7 +14,7 @@
 
 ## Контакты
 
-- Twitter: https://twitter.com/kulakovt
+- Контакты: https://t.me/kulakovt
 - GitHub: https://github.com/kulakovt
 
 ## Доклады
@@ -32,3 +32,4 @@
 - [[Круглый стол: Правда и вымысел IT подкастов|Round-Table-The-Truth-And-Fiction-Of-IT-Podcasts]] (27 июля 2019 г.)
 - [[Круглый стол «Документируй это полностью»|Round-Table-Document-it-Completely]] (27 августа 2020 г.)
 - [[Web API: версионирование и дизайн|Round-Table-Web-API]] (18 ноября 2020 г.)
+- [[Build as Code|Build-as-Code]] (25 мая 2023 г.)

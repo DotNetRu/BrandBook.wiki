@@ -2,9 +2,9 @@
 
 [![Photo](./Roman-Bulygin/Roman-Bulygin-small.jpg)](./Roman-Bulygin/Roman-Bulygin.jpg)
 
-Работает в компании [Контур](https://kontur.ru/)
+Работает в компании [Мединдекс](https://medindex.ru)
 
-Разработчик в компании Контур
+Разработчик в компании Мединдекс
 
 ## Контакты
 
@@ -14,3 +14,4 @@
 ## Доклады
 
 - [[Filtered Solutions|Filtered-Solutions]] (18 апреля 2019 г.)
+- [[Анатомия Nuke|Nuke-Anatomy]] (25 мая 2023 г.)

@@ -1,6 +1,6 @@
-﻿# ​Launch of  .NET 6
+﻿# Launch of .NET 6
 
-​Launch of  .NET 6 состоялась 27 января 2022 г.
+Launch of .NET 6 состоялась 27 января 2022 г.
 
 ## Доклады
 

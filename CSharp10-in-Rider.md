@@ -4,7 +4,7 @@
 
 ---
 
-Доклад представил [[Дмитрий Нестерук|Dmitri-Nesteruk]] в рамках [[​Launch of  .NET 6|SpbDotNet-80]].
+Доклад представил [[Дмитрий Нестерук|Dmitri-Nesteruk]] в рамках [[Launch of .NET 6|SpbDotNet-80]].
 
 ## Видео
 

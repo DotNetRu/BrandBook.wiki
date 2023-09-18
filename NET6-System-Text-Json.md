@@ -4,7 +4,7 @@
 
 ---
 
-Доклад представил [[Ренат Тазиев|Renat-Taziev]] в рамках [[​Launch of  .NET 6|SpbDotNet-80]].
+Доклад представил [[Ренат Тазиев|Renat-Taziev]] в рамках [[Launch of .NET 6|SpbDotNet-80]].
 
 ## Слайды
 

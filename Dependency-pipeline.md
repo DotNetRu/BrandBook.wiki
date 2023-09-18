@@ -16,5 +16,5 @@
 
 ## Видео
 
-https://youtu.be/pI_FCRAoUQs
+[![Видео](https://i.ytimg.com/vi/pI_FCRAoUQs/sddefault.jpg?sqp=-oaymwEmCOADEOgC8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGGUgZShlMA8=&rs=AOn4CLBYq8dpC3pSrqttU5KAQ6d8XgBFTg)](https://youtu.be/pI_FCRAoUQs)
 
