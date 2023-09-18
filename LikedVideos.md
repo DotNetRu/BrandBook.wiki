@@ -1,13 +1,13 @@
 ﻿# Рейтинг любимых докладов по версии YouTube зрителей
 
-_Рейтинг актуален на 18 сентября 2023 г._
+_Рейтинг актуален на 19 сентября 2023 г._
 
 ## За всё время
 
-_Всего 353 записи, общая продолжительность 317 часов_, 485 215 просмотров, 13 235 лайков
+_Всего 353 записи, общая продолжительность 317 часов_, 485 229 просмотров, 13 235 лайков
 
-1. [Федор Щудло "Эволюция Enterprise-архитектур. От MVC до Clean Architecture"](https://www.youtube.com/watch?v=WXelYPjwmk0) (:+1: 817  :tv: 21524  :pager: 20)
-1. [Денис Цветцих "Repository и UnitOfWork в 2020 году, must have или антипаттерн?"](https://www.youtube.com/watch?v=3yPpL1rEK9o) (:+1: 518  :tv: 16971  :pager: 31)
+1. [Федор Щудло "Эволюция Enterprise-архитектур. От MVC до Clean Architecture"](https://www.youtube.com/watch?v=WXelYPjwmk0) (:+1: 817  :tv: 21525  :pager: 20)
+1. [Денис Цветцих "Repository и UnitOfWork в 2020 году, must have или антипаттерн?"](https://www.youtube.com/watch?v=3yPpL1rEK9o) (:+1: 518  :tv: 16972  :pager: 31)
 1. [Роман Лиман «Зачем мы пишем на F# в продакшене»](https://www.youtube.com/watch?v=pLUV5vJM0TA) (:+1: 302  :tv: 8470  :pager: 12)
 1. [Игорь Лабутин «Коллекционируем данные в .NET»](https://www.youtube.com/watch?v=wVZhlsYQkf8) (:+1: 256  :tv: 5949  :pager: 6)
 1. [Владимир Хориков "Effective Unit Testing"](https://www.youtube.com/watch?v=AAD9se2LjuI) (:+1: 240  :tv: 6356  :pager: 10)
@@ -19,7 +19,7 @@ _Всего 353 записи, общая продолжительность 317 
 
 ## DotNetRu 2023
 
-_Всего 23 записи, общая продолжительность 20 часов_, 36 651 просмотр, 1 171 лайк
+_Всего 23 записи, общая продолжительность 20 часов_, 36 655 просмотров, 1 171 лайк
 
 1. [Игорь Лабутин «Что нового в .NET 7 и C# 11»](https://www.youtube.com/watch?v=LLKvQrkwO60) (:+1: 202  :tv: 5277  :pager: 16)
 1. [Андрей Парамонов "MediatR не нужен"](https://www.youtube.com/watch?v=isrl_zJa1GY) (:+1: 141  :tv: 7759  :pager: 34)
@@ -30,13 +30,13 @@ _Всего 23 записи, общая продолжительность 20 ч
 1. [Александр Катин «Обобщённые атрибуты»](https://www.youtube.com/watch?v=BNqH2Iekl2Q) (:+1: 59  :tv: 1091  :pager: 5)
 1. [Иван Кулага «Entity Framework 7 interceptors: что такое и с чем едят?»](https://www.youtube.com/watch?v=lCEOrAK6Qgs) (:+1: 58  :tv: 1034  :pager: 6)
 1. [Сергей Кузьмин «Кеширование в .NET 7»](https://www.youtube.com/watch?v=g188kDPIMxI) (:+1: 55  :tv: 1574  :pager: 4)
-1. [Никита Маслов «Простая архитектура»](https://www.youtube.com/watch?v=FfT45ZEoxJ8) (:+1: 54  :tv: 2279  :pager: 10)
-1. [Георгий Круглов «Entity Framework 7: Table Per Concrete type»](https://www.youtube.com/watch?v=vf4KzhAEN18) (:+1: 42  :tv: 1065  :pager: 4)
+1. [Никита Маслов «Простая архитектура»](https://www.youtube.com/watch?v=FfT45ZEoxJ8) (:+1: 54  :tv: 2281  :pager: 10)
+1. [Георгий Круглов «Entity Framework 7: Table Per Concrete type»](https://www.youtube.com/watch?v=vf4KzhAEN18) (:+1: 42  :tv: 1066  :pager: 4)
 1. [Анатолий Кулаков «Build as Code»](https://www.youtube.com/watch?v=yaQsQvPwlvg) (:+1: 42  :tv: 1290  :pager: 13)
 1. [Антон Шевченко «.NET Интерактивно — Polyglot Notebooks»](https://www.youtube.com/watch?v=KWwrhqozMRw) (:+1: 32  :tv: 886  :pager: 4)
 1. [Валерий Никитин «.NET 7 user-jwts Tool»](https://www.youtube.com/watch?v=SIT-tDMkEkk) (:+1: 31  :tv: 585  :pager: 9)
 1. [Николай Пьяников «Pure.DI»](https://www.youtube.com/watch?v=mr9zmZhboNM) (:+1: 21  :tv: 768  :pager: 5)
-1. [Николай Гущарин «Автогенерация клиента SignalR с использованием Source Generator»](https://www.youtube.com/watch?v=4vqFU2BjhEs) (:+1: 21  :tv: 467  :pager: 5)
+1. [Николай Гущарин «Автогенерация клиента SignalR с использованием Source Generator»](https://www.youtube.com/watch?v=4vqFU2BjhEs) (:+1: 21  :tv: 468  :pager: 5)
 1. [Роман Булдыгин «Анатомия Nuke»](https://www.youtube.com/watch?v=eepBpVt4WmE) (:+1: 18  :tv: 797  :pager: 4)
 1. [Серафима Лебедева «Как подготовиться к выступлению (докладу)? Структура, логика, приёмы»](https://www.youtube.com/watch?v=lVBi5RbIu5w) (:+1: 15  :tv: 476  :pager: 1)
 1. [Сергей Васильев "Анализ C# кода на Roslyn: от теории к практике"](https://www.youtube.com/watch?v=WaIYZspF8ys) (:+1: 15  :tv: 556  :pager: 0)
@@ -47,10 +47,10 @@ _Всего 23 записи, общая продолжительность 20 ч
 
 ## DotNetRu 2022
 
-_Всего 10 записей, общая продолжительность 6 часов_, 20 426 просмотров, 648 лайков
+_Всего 10 записей, общая продолжительность 6 часов_, 20 428 просмотров, 648 лайков
 
-1. [Игорь Лопушко «Чистая архитектура»](https://www.youtube.com/watch?v=13OfxIRBsO4) (:+1: 164  :tv: 6230  :pager: 13)
-1. [Роман Неволин «Как поживает Blazor WebAssembly и нужен ли он мне?»](https://www.youtube.com/watch?v=BPD-Jhqz6n0) (:+1: 122  :tv: 4489  :pager: 15)
+1. [Игорь Лопушко «Чистая архитектура»](https://www.youtube.com/watch?v=13OfxIRBsO4) (:+1: 164  :tv: 6231  :pager: 13)
+1. [Роман Неволин «Как поживает Blazor WebAssembly и нужен ли он мне?»](https://www.youtube.com/watch?v=BPD-Jhqz6n0) (:+1: 122  :tv: 4490  :pager: 15)
 1. [Роман Гашков «.NET 6: LINQ improvements»](https://www.youtube.com/watch?v=8cIWceVcaQk) (:+1: 88  :tv: 1502  :pager: 4)
 1. [Илья Шипунов «C# 10 Record structs»](https://www.youtube.com/watch?v=Qtlw-AbLysQ) (:+1: 64  :tv: 1138  :pager: 2)
 1. [Антон Ерёмин «Знакомство с .NET Compiler Platform»](https://www.youtube.com/watch?v=GxqClY4zzyE) (:+1: 52  :tv: 1732  :pager: 5)
@@ -62,7 +62,7 @@ _Всего 10 записей, общая продолжительность 6 �
 
 ## DotNetRu 2021
 
-_Всего 26 записей, общая продолжительность 34 часа_, 41 422 просмотра, 1 422 лайка
+_Всего 26 записей, общая продолжительность 34 часа_, 41 423 просмотра, 1 422 лайка
 
 1. [Евгений Пешков «Клиентский HTTP в .NET: От WebRequest до SocketsHttpHandler»](https://www.youtube.com/watch?v=Y9QfF0OsYLc) (:+1: 121  :tv: 2949  :pager: 10)
 1. [Сергей Баранов «Event Storming: избавляемся от предположений в коде»](https://www.youtube.com/watch?v=n2RFyLi0sgc) (:+1: 109  :tv: 4747  :pager: 3)
@@ -70,9 +70,9 @@ _Всего 26 записей, общая продолжительность 34 
 1. [Станислав Сидристый «Делаем zero-allocation код на примере оптимизации крупной библиотеки»](https://www.youtube.com/watch?v=zShUzBxj1Pk) (:+1: 87  :tv: 2294  :pager: 14)
 1. [Роман Щербаков «C# 9.0 Source Generators»](https://www.youtube.com/watch?v=Xeuewv-5nOA) (:+1: 78  :tv: 2065  :pager: 4)
 1. [Андрей Дятлов «Source generators v2.0 — инкрементальные генераторы»](https://www.youtube.com/watch?v=p6rxDJwQpoI) (:+1: 77  :tv: 1588  :pager: 7)
-1. [Сергей Баранов «Воркшоп Event Storming»](https://www.youtube.com/watch?v=dDArnlZ4VQw) (:+1: 72  :tv: 3436  :pager: 2)
+1. [Сергей Баранов «Воркшоп Event Storming»](https://www.youtube.com/watch?v=dDArnlZ4VQw) (:+1: 72  :tv: 3438  :pager: 2)
 1. [Андрей Дятлов «Source Generators в действии»](https://www.youtube.com/watch?v=1Oszqg5Y82I) (:+1: 70  :tv: 1282  :pager: 3)
-1. [Роман Неволин «Рефакторим сложный проект в прямом эфире»](https://www.youtube.com/watch?v=kzT0Cof4GKk) (:+1: 69  :tv: 1870  :pager: 1)
+1. [Роман Неволин «Рефакторим сложный проект в прямом эфире»](https://www.youtube.com/watch?v=kzT0Cof4GKk) (:+1: 69  :tv: 1869  :pager: 1)
 1. [Станислав Флусов «Миграция приложения с MS SQL Server на PostgreSQL»](https://www.youtube.com/watch?v=MAl0BPYHoiM) (:+1: 62  :tv: 1671  :pager: 7)
 1. [Роман Неволин «Обзор перфомансных изменений в .NET 5»](https://www.youtube.com/watch?v=wC4Ki6YF5y0) (:+1: 62  :tv: 1455  :pager: 8)
 1. [Станислав Сидристый «ThreadPool для сервиса, адаптирующегося под внешнюю нагрузку»](https://www.youtube.com/watch?v=LbiuLwNJd1I) (:+1: 55  :tv: 1656  :pager: 7)
@@ -93,9 +93,9 @@ _Всего 26 записей, общая продолжительность 34 
 
 ## DotNetRu 2020
 
-_Всего 49 записей, общая продолжительность 46 часов_, 75 061 просмотр, 2 341 лайк
+_Всего 49 записей, общая продолжительность 46 часов_, 75 063 просмотра, 2 341 лайк
 
-1. [Денис Цветцих "Repository и UnitOfWork в 2020 году, must have или антипаттерн?"](https://www.youtube.com/watch?v=3yPpL1rEK9o) (:+1: 518  :tv: 16971  :pager: 31)
+1. [Денис Цветцих "Repository и UnitOfWork в 2020 году, must have или антипаттерн?"](https://www.youtube.com/watch?v=3yPpL1rEK9o) (:+1: 518  :tv: 16972  :pager: 31)
 1. [Роман Лиман «Зачем мы пишем на F# в продакшене»](https://www.youtube.com/watch?v=pLUV5vJM0TA) (:+1: 302  :tv: 8470  :pager: 12)
 1. [Владимир Хориков "Effective Unit Testing"](https://www.youtube.com/watch?v=AAD9se2LjuI) (:+1: 240  :tv: 6356  :pager: 10)
 1. [Иван Патудин «gRPC и его реализация в .NET Core»](https://www.youtube.com/watch?v=kD_Ad37GLDw) (:+1: 111  :tv: 3665  :pager: 6)
@@ -123,7 +123,7 @@ _Всего 49 записей, общая продолжительность 46 
 1. [Павел Шалаев «.NET + GraphQL. Особенности, пути внедрения и необходимые библиотеки»](https://www.youtube.com/watch?v=tvebsGEsXEw) (:+1: 24  :tv: 705  :pager: 4)
 1. [Дмитрий Иванов «JetBrains.RdFramework — консистентное реактивное программирование»](https://www.youtube.com/watch?v=GYTaDQIksDI) (:+1: 24  :tv: 990  :pager: 0)
 1. [Кулаков, Кугушев, Акуляков, Мерсон, Данилов «Круглый стол: Документируй это полностью»](https://www.youtube.com/watch?v=94cJU14qkis) (:+1: 24  :tv: 734  :pager: 1)
-1. [Леонид Андриевский. Защита программного кода .NET: разумное применение обфускации](https://www.youtube.com/watch?v=w9Qbxg5Krqc) (:+1: 22  :tv: 827  :pager: 2)
+1. [Леонид Андриевский. Защита программного кода .NET: разумное применение обфускации](https://www.youtube.com/watch?v=w9Qbxg5Krqc) (:+1: 22  :tv: 828  :pager: 2)
 1. [Роман Просин «Code Review — искусство развивать»](https://www.youtube.com/watch?v=2qwn_i4KGrg) (:+1: 19  :tv: 615  :pager: 1)
 1. [Ринат Абдуллин «DDDesign на практике»](https://www.youtube.com/watch?v=WY6yQQSAi0Y) (:+1: 19  :tv: 670  :pager: 1)
 1. [Игорь Мамай «Та самая база для понимания квантовых алгоритмов»](https://www.youtube.com/watch?v=cBaeO0K6_4g) (:+1: 18  :tv: 734  :pager: 4)
@@ -147,9 +147,9 @@ _Всего 49 записей, общая продолжительность 46 
 
 ## DotNetRu 2019
 
-_Всего 102 записи, общая продолжительность 82 часа_, 108 702 просмотра, 3 074 лайка
+_Всего 102 записи, общая продолжительность 82 часа_, 108 704 просмотра, 3 074 лайка
 
-1. [Федор Щудло "Эволюция Enterprise-архитектур. От MVC до Clean Architecture"](https://www.youtube.com/watch?v=WXelYPjwmk0) (:+1: 817  :tv: 21524  :pager: 20)
+1. [Федор Щудло "Эволюция Enterprise-архитектур. От MVC до Clean Architecture"](https://www.youtube.com/watch?v=WXelYPjwmk0) (:+1: 817  :tv: 21525  :pager: 20)
 1. [Дмитрий Елисеев «DDD. Почему это правильно, и почему не работает»](https://www.youtube.com/watch?v=_Rq8t3K_YsA) (:+1: 159  :tv: 13243  :pager: 23)
 1. [Рустам Шехмаметьев «Функциональные паттерны программирования на примере F#»](https://www.youtube.com/watch?v=o2G22AIhplU) (:+1: 102  :tv: 2554  :pager: 8)
 1. [Риваль Абдрахманов «HttpClient: основные ошибки и способы как их избежать»](https://www.youtube.com/watch?v=r16Zx591LJs) (:+1: 94  :tv: 1586  :pager: 2)
@@ -173,7 +173,7 @@ _Всего 102 записи, общая продолжительность 82 �
 1. [Иван Патудин «Clean Architectures»](https://www.youtube.com/watch?v=flLFXTJQHko) (:+1: 33  :tv: 1010  :pager: 3)
 1. [Роман Просин «REST of the best»](https://www.youtube.com/watch?v=kLG1Dt2zrDI) (:+1: 33  :tv: 744  :pager: 5)
 1. [Дмитрий Фёдоров «SSO на базе OpenId Connect в корпоративной системе»](https://www.youtube.com/watch?v=bF0JhYxeg7I) (:+1: 31  :tv: 1566  :pager: 3)
-1. [Дмитрий Нестерук «Брокеры событий как связующий элемент архитектуры»](https://www.youtube.com/watch?v=1m6DxBqirc8) (:+1: 30  :tv: 957  :pager: 3)
+1. [Дмитрий Нестерук «Брокеры событий как связующий элемент архитектуры»](https://www.youtube.com/watch?v=1m6DxBqirc8) (:+1: 30  :tv: 958  :pager: 3)
 1. [Егор Богатов "Как добавить свою оптимизацию в JIT для C#"](https://www.youtube.com/watch?v=s-0FXVP9w8w) (:+1: 30  :tv: 816  :pager: 3)
 1. [Евгений Пешков «.NET: Лечение зависимостей»](https://www.youtube.com/watch?v=WgB_YPf5mSU) (:+1: 30  :tv: 951  :pager: 0)
 1. [Александр Чертов "gRPC для   .NET разработчика"](https://www.youtube.com/watch?v=axxhK9lWfYQ) (:+1: 29  :tv: 1490  :pager: 3)
@@ -254,7 +254,7 @@ _Всего 102 записи, общая продолжительность 82 �
 
 ## DotNetRu 2018
 
-_Всего 68 записей, общая продолжительность 61 час_, 79 613 просмотра, 2 066 лайков
+_Всего 68 записей, общая продолжительность 61 час_, 79 616 просмотров, 2 066 лайков
 
 1. [Александр Кузнецов «Введение в SignalR»](https://www.youtube.com/watch?v=n5SFKAAbIhk) (:+1: 239  :tv: 6181  :pager: 2)
 1. [Дорогой Дмитрий "Сложные задачи на языке C#"](https://www.youtube.com/watch?v=imONgstP1Lg) (:+1: 199  :tv: 4846  :pager: 4)
@@ -265,8 +265,8 @@ _Всего 68 записей, общая продолжительность 61 
 1. [Рустам Шехмаметьев «Основы F#»](https://www.youtube.com/watch?v=yD6D1u7974E) (:+1: 87  :tv: 3481  :pager: 15)
 1. [Иван Кожин - Имитируем с Moq](https://www.youtube.com/watch?v=XmVhRPZlj8g) (:+1: 84  :tv: 3340  :pager: 5)
 1. [Алексей Мерсон «ASP.NET Boilerplate: фреймворк по заветам Domain Driven Design»](https://www.youtube.com/watch?v=ci1klCHQE6k) (:+1: 81  :tv: 3582  :pager: 6)
-1. [Валентин Кононов «CQRS и Event Sourcing для Backend систем»](https://www.youtube.com/watch?v=grtNzcLzwtM) (:+1: 74  :tv: 2798  :pager: 0)
-1. [Jeffrey Richter «Q&A session»](https://www.youtube.com/watch?v=NoR4NXWLuy4) (:+1: 65  :tv: 2392  :pager: 3)
+1. [Валентин Кононов «CQRS и Event Sourcing для Backend систем»](https://www.youtube.com/watch?v=grtNzcLzwtM) (:+1: 74  :tv: 2799  :pager: 0)
+1. [Jeffrey Richter «Q&A session»](https://www.youtube.com/watch?v=NoR4NXWLuy4) (:+1: 65  :tv: 2393  :pager: 3)
 1. [Кирилл Луценко «Знакомство с Docker»](https://www.youtube.com/watch?v=n4P4OVo3Nlo) (:+1: 55  :tv: 1605  :pager: 8)
 1. [Станислав Ладохин "Razor Pages: New page-based framework in ASP.NET Core"](https://www.youtube.com/watch?v=J64TdCjgJHo) (:+1: 42  :tv: 1904  :pager: 3)
 1. [Игорь Чакрыгин «Использование OpenTracing в  .NET»](https://www.youtube.com/watch?v=-siZv8TZoMg) (:+1: 33  :tv: 1188  :pager: 0)
@@ -305,7 +305,7 @@ _Всего 68 записей, общая продолжительность 61 
 1. [Владислав Чистяков "Nitra — современные методы реализации языков программирования"](https://www.youtube.com/watch?v=X6G1dPUj-eo) (:+1: 10  :tv: 209  :pager: 1)
 1. [Станислав Сидристый «Исключительные ситуации: не так всё унифицировано как хотелось бы»](https://www.youtube.com/watch?v=272iL_gcY1A) (:+1: 10  :tv: 660  :pager: 0)
 1. [Илья Щетинин «Параноидальное программирование»](https://www.youtube.com/watch?v=gGI9urm3hcw) (:+1: 9  :tv: 478  :pager: 0)
-1. [Анна Рысина. Особенности настройки и маршрутизации в NGINX](https://www.youtube.com/watch?v=8NJFVUs2pKE) (:+1: 9  :tv: 415  :pager: 2)
+1. [Анна Рысина. Особенности настройки и маршрутизации в NGINX](https://www.youtube.com/watch?v=8NJFVUs2pKE) (:+1: 9  :tv: 416  :pager: 2)
 1. [Кирилл Маурин «Масштабирование паттерна Disposable в рамках проекта»](https://www.youtube.com/watch?v=6lz3R-zE8U4) (:+1: 8  :tv: 421  :pager: 2)
 1. [Андрей Кирпичев «Unity3d + Flyweight – Оптимизация сеточной 2d карты»](https://www.youtube.com/watch?v=rMChHUk2ba8) (:+1: 8  :tv: 303  :pager: 3)
 1. [Константин Васильев - FODY против рутины](https://www.youtube.com/watch?v=e-uj8SMOjh8) (:+1: 8  :tv: 537  :pager: 0)

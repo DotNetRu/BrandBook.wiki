@@ -7,4 +7,5 @@
 
 ## Друзья
 
-[![Моё дело](./Friends/MoeDelo-small.png)](./MoeDelo) [![Smartway](./Friends/Smartway-small.png)](./Smartway)
+- [[Моё дело|MoeDelo]]
+- [[Smartway|Smartway]]

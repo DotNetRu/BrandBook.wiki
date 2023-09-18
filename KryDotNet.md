@@ -7,4 +7,4 @@
 
 ## Друзья
 
-[![МТБЦ «Пилот»](./Friends/Pilot-small.png)](./Pilot)
+- [[МТБЦ «Пилот»|Pilot]]

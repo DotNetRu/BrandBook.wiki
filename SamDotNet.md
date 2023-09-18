@@ -6,4 +6,4 @@
 
 ## Друзья
 
-[![EPAM](./Friends/EPAM-small.png)](./EPAM)
+- [[EPAM|EPAM]]

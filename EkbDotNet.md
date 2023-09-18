@@ -6,4 +6,4 @@
 
 ## Друзья
 
-[![Контур](./Friends/Kontur-small.png)](./Kontur)
+- [[Контур|Kontur]]

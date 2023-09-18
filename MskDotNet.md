@@ -57,4 +57,23 @@
 
 ## Друзья
 
-[![DotNext](./Friends/DotNext-small.png)](./DotNext) [![Райффайзенбанк](./Friends/RaiffeisenBank-small.png)](./RaiffeisenBank) [![CUSTIS](./Friends/CUSTIS-small.png)](./CUSTIS) [![АО Лаборатория Касперского](./Friends/Kaspersky-small.png)](./Kaspersky) [![Додо Пиццa](./Friends/DodoPizza-small.png)](./DodoPizza) [![Luxoft](./Friends/Luxoft-small.png)](./Luxoft) [![ФИНАМ](./Friends/FINAM-small.png)](./FINAM) [![Odin (Ingram Micro)](./Friends/Odin-small.png)](./Odin) [![Microsoft Corporation](./Friends/Microsoft-small.png)](./Microsoft) [![Ozon Tech](./Friends/Ozon-small.png)](./Ozon) [![Сбербанк-Технологии](./Friends/SberbankTechnology-small.png)](./SberbankTechnology) [![Яндекс](./Friends/Yandex-small.png)](./Yandex) [![Rambler&Co](./Friends/Rambler-small.png)](./Rambler) [![Европлан](./Friends/Europlan-small.png)](./Europlan) [![Тинькофф](./Friends/Tinkoff-small.png)](./Tinkoff) [![БКС](./Friends/BCS-small.png)](./BCS) [![Deutsche Bank](./Friends/DeutscheBank-small.png)](./DeutscheBank) [![МТС](./Friends/MTS-small.png)](./MTS) [![Mail.Ru Group](./Friends/MailRu-small.png)](./MailRu) [![АО «Альфа-Банк»](./Friends/AlfaBank-small.png)](./AlfaBank)
+- [[DotNext|DotNext]]
+- [[Райффайзенбанк|RaiffeisenBank]]
+- [[CUSTIS|CUSTIS]]
+- [[АО Лаборатория Касперского|Kaspersky]]
+- [[Додо Пиццa|DodoPizza]]
+- [[Luxoft|Luxoft]]
+- [[ФИНАМ|FINAM]]
+- [[Odin (Ingram Micro)|Odin]]
+- [[Microsoft Corporation|Microsoft]]
+- [[Ozon Tech|Ozon]]
+- [[Сбербанк-Технологии|SberbankTechnology]]
+- [[Яндекс|Yandex]]
+- [[Rambler&Co|Rambler]]
+- [[Европлан|Europlan]]
+- [[Тинькофф|Tinkoff]]
+- [[БКС|BCS]]
+- [[Deutsche Bank|DeutscheBank]]
+- [[МТС|MTS]]
+- [[Mail.Ru Group|MailRu]]
+- [[АО «Альфа-Банк»|AlfaBank]]

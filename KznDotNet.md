@@ -9,4 +9,5 @@
 
 ## Друзья
 
-[![БАРС Груп](./Friends/BarsGroup-small.png)](./BarsGroup) [![ICL](./Friends/ICL-small.png)](./ICL)
+- [[БАРС Груп|BarsGroup]]
+- [[ICL|ICL]]
