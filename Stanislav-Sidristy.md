@@ -21,3 +21,4 @@
 - [[Делаем zero-allocation код на примере оптимизации крупной библиотеки|Zero-Allocation-Code]] (11 февраля 2021 г.)
 - [[ThreadPool для сервиса, адаптирующегося под внешнюю нагрузку|ThreadPool-Adapts-to-External-Load]] (25 ноября 2021 г.)
 - [[Гибридная архитектура: слияние микросервисов в монолит по необходимости|Hybrid-Architecture-Merging-Microservices-into-Monolith]] (20 июля 2022 г.)
+- [[Реактивная сборка огромного проекта|Reactive-Build-Big-Project]] (28 сентября 2023 г.)

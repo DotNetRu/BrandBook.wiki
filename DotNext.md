@@ -20,3 +20,7 @@ DotNext — крупнейшая в России конференция, пос�
 - [[Встреча SpbDotNet №88 (25 мая 2023 г.)|SpbDotNet-88]]
 - [[Встреча SpbDotNet №89 (8 июня 2023 г.)|SpbDotNet-89]]
 - [[Встреча SpbDotNet №90 (10 августа 2023 г.)|SpbDotNet-90]]
+- [[Встреча SpbDotNet №94 (18 января 2024 г.)|SpbDotNet-94]]
+- [[Launch of .NET 8 (29 февраля 2024 г.)|SpbDotNet-95]]
+- [[Встреча SpbDotNet №96 (11 апреля 2024 г.)|SpbDotNet-96]]
+- [[Встреча SpbDotNet №98 (16 мая 2024 г.)|SpbDotNet-98]]

@@ -1,7 +1,15 @@
-﻿Встреч: 90, Докладчиков: 131, Докладов: 205, Друзей: 26, Мест: 27
+﻿Встреч: 98, Докладчиков: 143, Докладов: 226, Друзей: 29, Мест: 31
 
 ## Встречи
 
+- [[Встреча SpbDotNet №98 (16 мая 2024 г.)|SpbDotNet-98]]: _[[Елена Щелкунова|Elena-Shchelkunova]]_, _[[Роман Булдыгин|Roman-Bulygin]]_
+- [[Встреча SpbDotNet №97 (4 мая 2024 г.)|SpbDotNet-97]]: _[[Никита Мошкалов|Nikita-Moshkalov]]_, _[[Анатолий Кулаков|Anatoly-Kulakov]]_, _[[Мария Константиниди|Mariya-Constantinidi]]_, _[[Виталий Левченко|Vitaly-Levchenko]]_
+- [[Встреча SpbDotNet №96 (11 апреля 2024 г.)|SpbDotNet-96]]: _[[Андрей Рягузов|Andrey-Ryaguzov]]_, _[[Артём Квашнин|Artem-Kvashnin]]_
+- [[Launch of .NET 8 (29 февраля 2024 г.)|SpbDotNet-95]]: _[[Андрей Порожняков|Andrey-Porozhnyakov]]_, _[[Евгений Федотов|Evgeniy-Fedotov]]_, _[[Никита Маслов|Nikita-Maslov]]_, _[[Александр Гольдебаев|Alexander-Goldebaev]]_, _[[Андрей Александров|Andrey-Alexandrov]]_, _[[Валерий Никитин|Valery-Nikitin]]_, _[[Руслан Каменский|Ruslan-Kaminsky]]_
+- [[Встреча SpbDotNet №94 (18 января 2024 г.)|SpbDotNet-94]]: _[[Денис Цветцих|Denis-Tsvettsikh]]_, _[[Юрий Малич|Yuri-Malich]]_
+- [[Встреча SpbDotNet №93 (14 декабря 2023 г.)|SpbDotNet-93]]: _[[Евгений Пешков|Evgeniy-Peshkov]]_, _[[Георгий Круглов|Georgy-Kruglov]]_
+- [[Встреча SpbDotNet №92 (21 ноября 2023 г.)|SpbDotNet-92]]: _[[Вадим Мартынов|Vadim-Martynov]]_, _[[Максим Шошин|Maxim-Shoshin]]_
+- [[Встреча SpbDotNet №91 (28 сентября 2023 г.)|SpbDotNet-91]]: _[[Евгений Пешков|Evgeniy-Peshkov]]_, _[[Станислав Сидристый|Stanislav-Sidristy]]_
 - [[Встреча SpbDotNet №90 (10 августа 2023 г.)|SpbDotNet-90]]: _[[Михаил Руковишников|Mikhail-Rukavishnikov]]_, _[[Николай Пьяников|Nikolay-Pianikov]]_
 - [[Встреча SpbDotNet №89 (8 июня 2023 г.)|SpbDotNet-89]]: _[[Никита Мошкалов|Nikita-Moshkalov]]_, _[[Никита Маслов|Nikita-Maslov]]_
 - [[Встреча SpbDotNet №88 (25 мая 2023 г.)|SpbDotNet-88]]: _[[Анатолий Кулаков|Anatoly-Kulakov]]_, _[[Роман Булдыгин|Roman-Bulygin]]_
@@ -97,27 +105,30 @@
 
 - [[DotNext|DotNext]]
 - [[JetBrains|JetBrains]]
-- [[Arcadia|Arcadia]]
 - [[IT Global Meetup|ITGM]]
+- [[Arcadia|Arcadia]]
 - [[Veeam Software|Veeam]]
 - [[Intermedia|Intermedia]]
 - [[EPAM|EPAM]]
 - [[Контур|Kontur]]
+- [[Тинькофф|Tinkoff]]
+- [[Selectel|Selectel]]
+- [[Luxoft|Luxoft]]
+- [[DataArt|DataArt]]
 - [[T-Systems|T-Systems]]
 - [[Sprintbox|Sprintbox]]
-- [[Selectel|Selectel]]
-- [[DataArt|DataArt]]
-- [[Luxoft|Luxoft]]
-- [[Тинькофф|Tinkoff]]
-- [[IT-Бар «Failover Bar»|FailoverBar]]
-- [[Монополия|Monopoly]]
 - [[Microsoft Corporation|Microsoft]]
-- [[EMC|EMC]]
-- [[SEMrush|SEMrush]]
 - [[ATI.SU|AtiSu]]
+- [[Монополия|Monopoly]]
+- [[Nexign|Nexign]]
+- [[IT-Бар «Failover Bar»|FailoverBar]]
+- [[Ozon Tech|Ozon]]
+- [[EMC|EMC]]
+- [[2ГИС|DoubleGis]]
+- [[SEMrush|SEMrush]]
+- [[Яндекс|Yandex]]
+- [[Группа компаний ЦРТ|SpeechPro]]
 - [[Крок|Croc]]
 - [[Бар «Union»|UnionBar]]
-- [[Группа компаний ЦРТ|SpeechPro]]
-- [[Ozon Tech|Ozon]]
 - [[Gazprom Marketing & Trading Ltd (Gazprom Germania Group)|GazpromMt]]
 - [[АО «Альфа-Банк»|AlfaBank]]

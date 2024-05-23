@@ -33,3 +33,4 @@
 - [[Круглый стол «Документируй это полностью»|Round-Table-Document-it-Completely]] (27 августа 2020 г.)
 - [[Web API: версионирование и дизайн|Round-Table-Web-API]] (18 ноября 2020 г.)
 - [[Build as Code|Build-as-Code]] (25 мая 2023 г.)
+- [[Круглый стол «Задача классификации разработчиков»|Round-Table-Developer-Classifications]] (4 мая 2024 г.)
