@@ -13,3 +13,4 @@
 ## Доклады
 
 - [[Bootstrapping .NET 8 SDK: собираем дотнет из исходников|Bootstrapping-DotNet-8-Sdk]] (29 февраля 2024 г.)
+- [[Хранение секретов и обеспечение безопасности .NET приложений: уроки и выводы|Secrets-and-Security-in-DotNet-Applications]] (24 июля 2024 г.)

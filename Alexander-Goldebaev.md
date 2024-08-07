@@ -13,3 +13,4 @@
 ## Доклады
 
 - [[.NET Aspire in Action|DotNet-Aspire-in-Action]] (29 февраля 2024 г.)
+- [[OpenTelemetry для самых маленьких|OpenTelemetry-for-Little-Ones]] (24 июля 2024 г.)

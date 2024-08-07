@@ -24,3 +24,4 @@ DotNext — крупнейшая в России конференция, пос�
 - [[Launch of .NET 8 (29 февраля 2024 г.)|SpbDotNet-95]]
 - [[Встреча SpbDotNet №96 (11 апреля 2024 г.)|SpbDotNet-96]]
 - [[Встреча SpbDotNet №98 (16 мая 2024 г.)|SpbDotNet-98]]
+- [[Встреча SpbDotNet №99 (24 июля 2024 г.)|SpbDotNet-99]]
