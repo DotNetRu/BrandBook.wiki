@@ -1,7 +1,8 @@
-﻿Встреч: 99, Докладчиков: 143, Докладов: 228, Друзей: 29, Мест: 31
+﻿Встреч: 100, Докладчиков: 143, Докладов: 229, Друзей: 30, Мест: 32
 
 ## Встречи
 
+- [[Встреча SpbDotNet №100 (14 августа 2024 г.)|SpbDotNet-100]]: _[[Дмитрий Нестерук|Dmitri-Nesteruk]]_
 - [[Встреча SpbDotNet №99 (24 июля 2024 г.)|SpbDotNet-99]]: _[[Александр Гольдебаев|Alexander-Goldebaev]]_, _[[Руслан Каменский|Ruslan-Kaminsky]]_
 - [[Встреча SpbDotNet №98 (16 мая 2024 г.)|SpbDotNet-98]]: _[[Елена Щелкунова|Elena-Shchelkunova]]_, _[[Роман Булдыгин|Roman-Bulygin]]_
 - [[Встреча SpbDotNet №97 (4 мая 2024 г.)|SpbDotNet-97]]: _[[Никита Мошкалов|Nikita-Moshkalov]]_, _[[Анатолий Кулаков|Anatoly-Kulakov]]_, _[[Мария Константиниди|Mariya-Constantinidi]]_, _[[Виталий Левченко|Vitaly-Levchenko]]_
@@ -112,24 +113,25 @@
 - [[Intermedia|Intermedia]]
 - [[EPAM|EPAM]]
 - [[Контур|Kontur]]
-- [[T-Systems|T-Systems]]
 - [[Nexign|Nexign]]
-- [[Selectel|Selectel]]
 - [[DataArt|DataArt]]
-- [[Luxoft|Luxoft]]
+- [[Selectel|Selectel]]
 - [[Sprintbox|Sprintbox]]
+- [[Luxoft|Luxoft]]
+- [[T-Systems|T-Systems]]
 - [[Тинькофф|Tinkoff]]
 - [[Microsoft Corporation|Microsoft]]
-- [[Ozon Tech|Ozon]]
-- [[ATI.SU|AtiSu]]
-- [[IT-Бар «Failover Bar»|FailoverBar]]
 - [[Монополия|Monopoly]]
-- [[EMC|EMC]]
-- [[2ГИС|DoubleGis]]
+- [[ATI.SU|AtiSu]]
+- [[Ozon Tech|Ozon]]
+- [[IT-Бар «Failover Bar»|FailoverBar]]
+- [[Gazprom Marketing & Trading Ltd (Gazprom Germania Group)|GazpromMt]]
 - [[SEMrush|SEMrush]]
+- [[EMC|EMC]]
+- [[ИТМО|ITMO]]
+- [[Яндекс|Yandex]]
+- [[2ГИС|DoubleGis]]
+- [[Крок|Croc]]
+- [[АО «Альфа-Банк»|AlfaBank]]
 - [[Бар «Union»|UnionBar]]
 - [[Группа компаний ЦРТ|SpeechPro]]
-- [[Крок|Croc]]
-- [[Gazprom Marketing & Trading Ltd (Gazprom Germania Group)|GazpromMt]]
-- [[АО «Альфа-Банк»|AlfaBank]]
-- [[Яндекс|Yandex]]

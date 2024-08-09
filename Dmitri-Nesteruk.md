@@ -24,3 +24,4 @@
 - [[Пролетая над уровнем абстракции|Flying-Over-the-Level-of-Abstraction]] (17 октября 2019 г.)
 - [[Разработка ПО для архитектуры и дизайна|Software-Development-for-Architecture-and-Design]] (17 октября 2019 г.)
 - [[Инструментальная поддержка C#10 в Rider|CSharp10-in-Rider]] (27 января 2022 г.)
+- [[Разработка с использованием искусственного интеллекта|Development-Using-Artificial-Intelligence]] (14 августа 2024 г.)
