@@ -1,7 +1,11 @@
-﻿Встреч: 100, Докладчиков: 143, Докладов: 229, Друзей: 30, Мест: 32
+﻿Встреч: 104, Докладчиков: 146, Докладов: 237, Друзей: 31, Мест: 32
 
 ## Встречи
 
+- [[Встреча SpbDotNet №104 (5 декабря 2024 г.)|SpbDotNet-104]]: _[[Антон Черняев|Anton-Chernyaev]]_, _[[Георгий Круглов|Georgy-Kruglov]]_
+- [[Встреча SpbDotNet №103 (14 ноября 2024 г.)|SpbDotNet-103]]: _[[Виктор Греков|Victor-Grekov]]_, _[[Александр Гольдебаев|Alexander-Goldebaev]]_
+- [[Встреча SpbDotNet №102 (17 октября 2024 г.)|SpbDotNet-102]]: _[[Дмитрий Егоров|Dmitry-Egorov]]_, _[[Андрей Порожняков|Andrey-Porozhnyakov]]_
+- [[Встреча SpbDotNet №101 (4 октября 2024 г.)|SpbDotNet-101]]: _[[Станислав Сидристый|Stanislav-Sidristy]]_, _[[Евгений Пешков|Evgeniy-Peshkov]]_
 - [[Встреча SpbDotNet №100 (14 августа 2024 г.)|SpbDotNet-100]]: _[[Дмитрий Нестерук|Dmitri-Nesteruk]]_
 - [[Встреча SpbDotNet №99 (24 июля 2024 г.)|SpbDotNet-99]]: _[[Александр Гольдебаев|Alexander-Goldebaev]]_, _[[Руслан Каменский|Ruslan-Kaminsky]]_
 - [[Встреча SpbDotNet №98 (16 мая 2024 г.)|SpbDotNet-98]]: _[[Елена Щелкунова|Elena-Shchelkunova]]_, _[[Роман Булдыгин|Roman-Bulygin]]_
@@ -113,25 +117,26 @@
 - [[Intermedia|Intermedia]]
 - [[EPAM|EPAM]]
 - [[Контур|Kontur]]
-- [[Nexign|Nexign]]
-- [[DataArt|DataArt]]
-- [[Selectel|Selectel]]
-- [[Sprintbox|Sprintbox]]
 - [[Luxoft|Luxoft]]
 - [[T-Systems|T-Systems]]
+- [[DataArt|DataArt]]
+- [[Sprintbox|Sprintbox]]
+- [[Selectel|Selectel]]
+- [[ИТМО|ITMO]]
+- [[Nexign|Nexign]]
+- [[ATI.SU|AtiSu]]
 - [[Тинькофф|Tinkoff]]
+- [[Ozon Tech|Ozon]]
+- [[Altenar|Altenar]]
 - [[Microsoft Corporation|Microsoft]]
 - [[Монополия|Monopoly]]
-- [[ATI.SU|AtiSu]]
-- [[Ozon Tech|Ozon]]
 - [[IT-Бар «Failover Bar»|FailoverBar]]
-- [[Gazprom Marketing & Trading Ltd (Gazprom Germania Group)|GazpromMt]]
+- [[Крок|Croc]]
 - [[SEMrush|SEMrush]]
 - [[EMC|EMC]]
-- [[ИТМО|ITMO]]
 - [[Яндекс|Yandex]]
-- [[2ГИС|DoubleGis]]
-- [[Крок|Croc]]
-- [[АО «Альфа-Банк»|AlfaBank]]
 - [[Бар «Union»|UnionBar]]
+- [[2ГИС|DoubleGis]]
 - [[Группа компаний ЦРТ|SpeechPro]]
+- [[Gazprom Marketing & Trading Ltd (Gazprom Germania Group)|GazpromMt]]
+- [[АО «Альфа-Банк»|AlfaBank]]

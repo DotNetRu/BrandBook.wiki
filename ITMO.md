@@ -9,3 +9,5 @@ https://itmo.ru/
 ## Встречи
 
 - [[Встреча SpbDotNet №100 (14 августа 2024 г.)|SpbDotNet-100]]
+- [[Встреча SpbDotNet №101 (4 октября 2024 г.)|SpbDotNet-101]]
+- [[Встреча SpbDotNet №104 (5 декабря 2024 г.)|SpbDotNet-104]]

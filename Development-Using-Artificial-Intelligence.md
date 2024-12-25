@@ -8,3 +8,11 @@
 
 Доклад представил [[Дмитрий Нестерук|Dmitri-Nesteruk]] в рамках [[Встречи SpbDotNet №100|SpbDotNet-100]].
 
+## Слайды
+
+[![Слайды](https://opengraph.githubassets.com/c33ecedfe5eb9ae605596df37c2a7ed2cb1902c94a0917cb73816ecf40f31271/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/Development-Using-Artificial-Intelligence.pdf)
+
+## Видео
+
+https://www.youtube.com/watch?v=rmxRxpyYtZA
+

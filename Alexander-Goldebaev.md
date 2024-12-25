@@ -2,9 +2,9 @@
 
 [![Photo](./Alexander-Goldebaev/Alexander-Goldebaev-small.jpg)](./Alexander-Goldebaev/Alexander-Goldebaev.jpg)
 
-Работает в компании [Profit](https://profit-biz.com/profitjet)
+Работает в компании [Ozon Tech](https://ozon.tech)
 
-Переехал из Самары учиться в Санкт-Петербург. Студент 2-го курса ГУАПа. Fullstack (.NET + React) разработчик в компании Profit.
+Full stack web-разработчик на стеке технологий C# + React. Студент ИТМО.
 
 ## Контакты
 
@@ -14,3 +14,4 @@
 
 - [[.NET Aspire in Action|DotNet-Aspire-in-Action]] (29 февраля 2024 г.)
 - [[OpenTelemetry для самых маленьких|OpenTelemetry-for-Little-Ones]] (24 июля 2024 г.)
+- [[Aspire in Action|Aspire-in-Action]] (14 ноября 2024 г.)

@@ -4,7 +4,7 @@
 
 Работает в компании []()
 
-.NET разработчик. 10+ лет разрабатывает Web API на С#.
+.NET-разработчик, специализируется на разработке Web API. Автор серии докладов по Minimal API.
 
 ## Контакты
 
@@ -15,3 +15,4 @@
 
 - [[Minimal Web API на ASP.NET Core 7|Minimal-Web-Api-7]] (16 февраля 2023 г.)
 - [[Что нового в Minimal API на ASP.NET Core 8|What-is-New-in-Minimal-API-on-ASP-8]] (29 февраля 2024 г.)
+- [[Native AOT. Возможности и ограничения|Native-AOT-Opportunities-and-Limitations]] (17 октября 2024 г.)

@@ -26,3 +26,7 @@ DotNext — крупнейшая в России конференция, пос�
 - [[Встреча SpbDotNet №98 (16 мая 2024 г.)|SpbDotNet-98]]
 - [[Встреча SpbDotNet №99 (24 июля 2024 г.)|SpbDotNet-99]]
 - [[Встреча SpbDotNet №100 (14 августа 2024 г.)|SpbDotNet-100]]
+- [[Встреча SpbDotNet №101 (4 октября 2024 г.)|SpbDotNet-101]]
+- [[Встреча SpbDotNet №102 (17 октября 2024 г.)|SpbDotNet-102]]
+- [[Встреча SpbDotNet №103 (14 ноября 2024 г.)|SpbDotNet-103]]
+- [[Встреча SpbDotNet №104 (5 декабря 2024 г.)|SpbDotNet-104]]
