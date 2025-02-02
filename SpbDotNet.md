@@ -1,7 +1,9 @@
-﻿Встреч: 104, Докладчиков: 146, Докладов: 237, Друзей: 31, Мест: 32
+﻿Встреч: 106, Докладчиков: 148, Докладов: 247, Друзей: 31, Мест: 32
 
 ## Встречи
 
+- [[Встреча SpbDotNet №106 (13 февраля 2025 г.)|SpbDotNet-106]]: _[[Дмитрий Нестерук|Dmitri-Nesteruk]]_, _[[Юрий Малич|Yuri-Malich]]_, _[[Ренат Тазиев|Renat-Taziev]]_, _[[Виктор Дзицкий|Victor-Dzitskiy]]_, _[[Георгий Гуцол|George-Gutsol]]_, _[[Дмитрий Егоров|Dmitry-Egorov]]_, _[[Андрей Порожняков|Andrey-Porozhnyakov]]_, _[[Валерий Никитин|Valery-Nikitin]]_
+- [[Встреча SpbDotNet №105 (23 января 2025 г.)|SpbDotNet-105]]: _[[Елена Щелкунова|Elena-Shchelkunova]]_, _[[Юрий Малич|Yuri-Malich]]_
 - [[Встреча SpbDotNet №104 (5 декабря 2024 г.)|SpbDotNet-104]]: _[[Антон Черняев|Anton-Chernyaev]]_, _[[Георгий Круглов|Georgy-Kruglov]]_
 - [[Встреча SpbDotNet №103 (14 ноября 2024 г.)|SpbDotNet-103]]: _[[Виктор Греков|Victor-Grekov]]_, _[[Александр Гольдебаев|Alexander-Goldebaev]]_
 - [[Встреча SpbDotNet №102 (17 октября 2024 г.)|SpbDotNet-102]]: _[[Дмитрий Егоров|Dmitry-Egorov]]_, _[[Андрей Порожняков|Andrey-Porozhnyakov]]_
@@ -116,27 +118,27 @@
 - [[Veeam Software|Veeam]]
 - [[Intermedia|Intermedia]]
 - [[EPAM|EPAM]]
+- [[Nexign|Nexign]]
 - [[Контур|Kontur]]
-- [[Luxoft|Luxoft]]
-- [[T-Systems|T-Systems]]
-- [[DataArt|DataArt]]
-- [[Sprintbox|Sprintbox]]
+- [[ATI.SU|AtiSu]]
 - [[Selectel|Selectel]]
 - [[ИТМО|ITMO]]
-- [[Nexign|Nexign]]
-- [[ATI.SU|AtiSu]]
+- [[Sprintbox|Sprintbox]]
+- [[DataArt|DataArt]]
+- [[T-Systems|T-Systems]]
+- [[Luxoft|Luxoft]]
 - [[Тинькофф|Tinkoff]]
-- [[Ozon Tech|Ozon]]
+- [[IT-Бар «Failover Bar»|FailoverBar]]
+- [[Монополия|Monopoly]]
 - [[Altenar|Altenar]]
 - [[Microsoft Corporation|Microsoft]]
-- [[Монополия|Monopoly]]
-- [[IT-Бар «Failover Bar»|FailoverBar]]
-- [[Крок|Croc]]
+- [[Ozon Tech|Ozon]]
 - [[SEMrush|SEMrush]]
 - [[EMC|EMC]]
-- [[Яндекс|Yandex]]
-- [[Бар «Union»|UnionBar]]
-- [[2ГИС|DoubleGis]]
-- [[Группа компаний ЦРТ|SpeechPro]]
 - [[Gazprom Marketing & Trading Ltd (Gazprom Germania Group)|GazpromMt]]
+- [[Крок|Croc]]
+- [[2ГИС|DoubleGis]]
+- [[Яндекс|Yandex]]
 - [[АО «Альфа-Банк»|AlfaBank]]
+- [[Бар «Union»|UnionBar]]
+- [[Группа компаний ЦРТ|SpeechPro]]

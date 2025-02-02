@@ -9,3 +9,4 @@
 ## Доклады
 
 - [[Сложность алгоритмов|Algorithm-Complexity]] (16 мая 2024 г.)
+- [[Практики и техники работы с Legacy-кодом|Legacy-Code-Practices-and-Techniques]] (23 января 2025 г.)
