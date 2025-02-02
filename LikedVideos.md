@@ -19,7 +19,7 @@ _Всего 385 записей, общая продолжительность 34
 
 ## DotNetRu 2024
 
-_Всего 24 записи, общая продолжительность 22 часа_, 49 079 просмотров, 1 762 лайка
+_Всего 24 записи, общая продолжительность 22 часа_, 49 080 просмотров, 1 762 лайка
 
 1. [Дмитрий Нестерук «Разработка с использованием искусственного интеллекта»](https://www.youtube.com/watch?v=rmxRxpyYtZA) (:+1: 192  :tv: 6008  :pager: 31)
 1. [Денис Цветцих «LINQ Expressions: искусство запрашивать данные»](https://www.youtube.com/watch?v=RaYI7rJOzzU) (:+1: 163  :tv: 3892  :pager: 14)
@@ -27,7 +27,7 @@ _Всего 24 записи, общая продолжительность 22 ч
 1. [Евгений Пешков «Асинхронность: не только async/await»](https://www.youtube.com/watch?v=wCZE8f-fmFc) (:+1: 145  :tv: 4189  :pager: 13)
 1. [Роман Булдыгин «Дроны и .NET»](https://www.youtube.com/watch?v=L4AcpRRhBh8) (:+1: 123  :tv: 3065  :pager: 4)
 1. [Юрий Малич «Повышение производительности .NET-приложения на примере программы поиска дубликатов»](https://www.youtube.com/watch?v=ppJBfL11WQo) (:+1: 94  :tv: 2523  :pager: 9)
-1. [Андрей Рягузов «Как мы перешли на Microsoft.Extensions.Configuration и стало хорошо»](https://www.youtube.com/watch?v=Bx2juP6dKV0) (:+1: 94  :tv: 2629  :pager: 9)
+1. [Андрей Рягузов «Как мы перешли на Microsoft.Extensions.Configuration и стало хорошо»](https://www.youtube.com/watch?v=Bx2juP6dKV0) (:+1: 94  :tv: 2630  :pager: 9)
 1. [Александр Гольдебаев «.NET Aspire in Action»](https://www.youtube.com/watch?v=9xe8FelZf34) (:+1: 87  :tv: 2348  :pager: 0)
 1. [Евгений Федотов «А что там собственно нового в C# 12?»](https://www.youtube.com/watch?v=L6ItJc2Av6Q) (:+1: 82  :tv: 1705  :pager: 4)
 1. [Александр Гольдебаев «OpenTelemetry для самых маленьких»](https://www.youtube.com/watch?v=X3faF3xw3m8) (:+1: 80  :tv: 2199  :pager: 2)
@@ -130,7 +130,7 @@ _Всего 26 записей, общая продолжительность 34 
 
 ## DotNetRu 2020
 
-_Всего 49 записей, общая продолжительность 46 часов_, 89 260 просмотров, 2 623 лайка
+_Всего 49 записей, общая продолжительность 46 часов_, 89 259 просмотров, 2 623 лайка
 
 1. [Денис Цветцих "Repository и UnitOfWork в 2020 году, must have или антипаттерн?"](https://www.youtube.com/watch?v=3yPpL1rEK9o) (:+1: 605  :tv: 21110  :pager: 34)
 1. [Роман Лиман «Зачем мы пишем на F# в продакшене»](https://www.youtube.com/watch?v=pLUV5vJM0TA) (:+1: 342  :tv: 10089  :pager: 14)
@@ -140,7 +140,7 @@ _Всего 49 записей, общая продолжительность 46 
 1. [Анатолий Жмур «Corporate Cancerology»](https://www.youtube.com/watch?v=Art4b1dmDRc) (:+1: 77  :tv: 2085  :pager: 3)
 1. [Роман Букин «Uuid — большая история маленькой структуры»](https://www.youtube.com/watch?v=OGK4Lkd6p6s) (:+1: 63  :tv: 2479  :pager: 4)
 1. [Дмитрий Иванов «Библиотека JetBrains.Lifetimes — новый взгляд на реактивное программирование»](https://www.youtube.com/watch?v=Sq_h5bVWJ0k) (:+1: 60  :tv: 2744  :pager: 1)
-1. [Марк Шевченко "Микросервисы на С#"](https://www.youtube.com/watch?v=Gdiewr3Ux8o) (:+1: 57  :tv: 1518  :pager: 7)
+1. [Марк Шевченко "Микросервисы на С#"](https://www.youtube.com/watch?v=Gdiewr3Ux8o) (:+1: 57  :tv: 1517  :pager: 7)
 1. [Константин Густов «Валидация в DDD»](https://www.youtube.com/watch?v=JqqHbrzJLi4) (:+1: 57  :tv: 1954  :pager: 6)
 1. [Константин Рудниченко "Туда и обратно. Темная сторона сериализации"](https://www.youtube.com/watch?v=DhzT8Abpsso) (:+1: 51  :tv: 1500  :pager: 4)
 1. [Дмитрий Сошников «Всё, что разработчик .NET хотел знать про глубокое обучение, но боялся спросить»](https://www.youtube.com/watch?v=hgKa7DgRLDI) (:+1: 48  :tv: 1001  :pager: 1)
