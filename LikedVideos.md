@@ -6,7 +6,7 @@ _Рейтинг актуален на 2 февраля 2025 г._
 
 _Всего 385 записей, общая продолжительность 348 часов_, 625 992 просмотра, 17 110 лайков
 
-1. [Федор Щудло "Эволюция Enterprise-архитектур. От MVC до Clean Architecture"](https://www.youtube.com/watch?v=WXelYPjwmk0) (:+1: 928  :tv: 24968  :pager: 20)
+1. [Федор Щудло "Эволюция Enterprise-архитектур. От MVC до Clean Architecture"](https://www.youtube.com/watch?v=WXelYPjwmk0) (:+1: :+1: :+1: 928  :tv: 24968  :pager: 20)
 1. [Денис Цветцих "Repository и UnitOfWork в 2020 году, must have или антипаттерн?"](https://www.youtube.com/watch?v=3yPpL1rEK9o) (:+1: 605  :tv: 21110  :pager: 34)
 1. [Роман Лиман «Зачем мы пишем на F# в продакшене»](https://www.youtube.com/watch?v=pLUV5vJM0TA) (:+1: 342  :tv: 10089  :pager: 14)
 1. [Владимир Хориков "Effective Unit Testing"](https://www.youtube.com/watch?v=AAD9se2LjuI) (:+1: 275  :tv: 7756  :pager: 11)
