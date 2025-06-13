@@ -1,8 +1,12 @@
-﻿Встреч: 106, Докладчиков: 148, Докладов: 247, Друзей: 31, Мест: 32
+﻿Встреч: 110, Докладчиков: 153, Докладов: 255, Друзей: 31, Мест: 34
 
 ## Встречи
 
-- [[Встреча SpbDotNet №106 (13 февраля 2025 г.)|SpbDotNet-106]]: _[[Дмитрий Нестерук|Dmitri-Nesteruk]]_, _[[Юрий Малич|Yuri-Malich]]_, _[[Ренат Тазиев|Renat-Taziev]]_, _[[Виктор Дзицкий|Victor-Dzitskiy]]_, _[[Георгий Гуцол|George-Gutsol]]_, _[[Дмитрий Егоров|Dmitry-Egorov]]_, _[[Андрей Порожняков|Andrey-Porozhnyakov]]_, _[[Валерий Никитин|Valery-Nikitin]]_
+- [[Встреча SpbDotNet №110 (29 мая 2025 г.)|SpbDotNet-110]]: _[[Владимир Куропатка|Vladimir-Kuropatka]]_, _[[Константин Финагин|Konstantin-Finagin]]_
+- [[Встреча SpbDotNet №109 (18 апреля 2025 г.)|SpbDotNet-109]]: _[[Егор Стрелов|Egor-Strelov]]_, _[[Алексей Троепольский|Alexey-Troepolskiy]]_
+- [[Встреча SpbDotNet №108 на ITGM (13 апреля 2025 г.)|SpbDotNet-108]]: _[[Елена Щелкунова|Elena-Shchelkunova]]_, _[[Никита Мошкалов|Nikita-Moshkalov]]_, _[[Виктория Щербинина|Victoria-Shcherbinina]]_
+- [[Встреча SpbDotNet №107 (27 марта 2025 г.)|SpbDotNet-107]]: _[[Дмитрий Нестерук|Dmitri-Nesteruk]]_
+- [[Запуск .NET 9 (13 февраля 2025 г.)|SpbDotNet-106]]: _[[Дмитрий Нестерук|Dmitri-Nesteruk]]_, _[[Юрий Малич|Yuri-Malich]]_, _[[Ренат Тазиев|Renat-Taziev]]_, _[[Виктор Дзицкий|Victor-Dzitskiy]]_, _[[Георгий Гуцол|George-Gutsol]]_, _[[Дмитрий Егоров|Dmitry-Egorov]]_, _[[Андрей Порожняков|Andrey-Porozhnyakov]]_, _[[Валерий Никитин|Valery-Nikitin]]_
 - [[Встреча SpbDotNet №105 (23 января 2025 г.)|SpbDotNet-105]]: _[[Елена Щелкунова|Elena-Shchelkunova]]_, _[[Юрий Малич|Yuri-Malich]]_
 - [[Встреча SpbDotNet №104 (5 декабря 2024 г.)|SpbDotNet-104]]: _[[Антон Черняев|Anton-Chernyaev]]_, _[[Георгий Круглов|Georgy-Kruglov]]_
 - [[Встреча SpbDotNet №103 (14 ноября 2024 г.)|SpbDotNet-103]]: _[[Виктор Греков|Victor-Grekov]]_, _[[Александр Гольдебаев|Alexander-Goldebaev]]_
@@ -117,28 +121,28 @@
 - [[Arcadia|Arcadia]]
 - [[Veeam Software|Veeam]]
 - [[Intermedia|Intermedia]]
-- [[EPAM|EPAM]]
-- [[Nexign|Nexign]]
 - [[Контур|Kontur]]
+- [[EPAM|EPAM]]
 - [[ATI.SU|AtiSu]]
+- [[Nexign|Nexign]]
+- [[Luxoft|Luxoft]]
 - [[Selectel|Selectel]]
-- [[ИТМО|ITMO]]
-- [[Sprintbox|Sprintbox]]
 - [[DataArt|DataArt]]
 - [[T-Systems|T-Systems]]
-- [[Luxoft|Luxoft]]
-- [[Тинькофф|Tinkoff]]
-- [[IT-Бар «Failover Bar»|FailoverBar]]
-- [[Монополия|Monopoly]]
+- [[Sprintbox|Sprintbox]]
 - [[Altenar|Altenar]]
+- [[ИТМО|ITMO]]
+- [[Тинькофф|Tinkoff]]
 - [[Microsoft Corporation|Microsoft]]
-- [[Ozon Tech|Ozon]]
-- [[SEMrush|SEMrush]]
-- [[EMC|EMC]]
-- [[Gazprom Marketing & Trading Ltd (Gazprom Germania Group)|GazpromMt]]
-- [[Крок|Croc]]
-- [[2ГИС|DoubleGis]]
 - [[Яндекс|Yandex]]
-- [[АО «Альфа-Банк»|AlfaBank]]
+- [[Ozon Tech|Ozon]]
+- [[Монополия|Monopoly]]
+- [[IT-Бар «Failover Bar»|FailoverBar]]
+- [[EMC|EMC]]
+- [[SEMrush|SEMrush]]
 - [[Бар «Union»|UnionBar]]
 - [[Группа компаний ЦРТ|SpeechPro]]
+- [[Крок|Croc]]
+- [[Gazprom Marketing & Trading Ltd (Gazprom Germania Group)|GazpromMt]]
+- [[АО «Альфа-Банк»|AlfaBank]]
+- [[2ГИС|DoubleGis]]

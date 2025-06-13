@@ -26,3 +26,4 @@
 - [[Инструментальная поддержка C#10 в Rider|CSharp10-in-Rider]] (27 января 2022 г.)
 - [[Разработка с использованием искусственного интеллекта|Development-Using-Artificial-Intelligence]] (14 августа 2024 г.)
 - [[Что нового в C# 13?|What-is-New-in-CSharp-13]] (13 февраля 2025 г.)
+- [[Разработка с Использованием ИИ (Refresh Весна 2025)|Development-Using-Artificial-Intelligence-Spring-2025]] (27 марта 2025 г.)
