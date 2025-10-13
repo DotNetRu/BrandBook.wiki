@@ -1,7 +1,8 @@
-﻿Встреч: 110, Докладчиков: 153, Докладов: 255, Друзей: 31, Мест: 34
+﻿Встреч: 111, Докладчиков: 154, Докладов: 256, Друзей: 31, Мест: 34
 
 ## Встречи
 
+- [[Встреча SpbDotNet №111 (16 сентября 2025 г.)|SpbDotNet-111]]: _[[Максим Рогожников|Maxim-Rogozhnikov]]_
 - [[Встреча SpbDotNet №110 (29 мая 2025 г.)|SpbDotNet-110]]: _[[Владимир Куропатка|Vladimir-Kuropatka]]_, _[[Константин Финагин|Konstantin-Finagin]]_
 - [[Встреча SpbDotNet №109 (18 апреля 2025 г.)|SpbDotNet-109]]: _[[Егор Стрелов|Egor-Strelov]]_, _[[Алексей Троепольский|Alexey-Troepolskiy]]_
 - [[Встреча SpbDotNet №108 на ITGM (13 апреля 2025 г.)|SpbDotNet-108]]: _[[Елена Щелкунова|Elena-Shchelkunova]]_, _[[Никита Мошкалов|Nikita-Moshkalov]]_, _[[Виктория Щербинина|Victoria-Shcherbinina]]_
@@ -120,29 +121,29 @@
 - [[IT Global Meetup|ITGM]]
 - [[Arcadia|Arcadia]]
 - [[Veeam Software|Veeam]]
-- [[Intermedia|Intermedia]]
 - [[Контур|Kontur]]
+- [[Intermedia|Intermedia]]
 - [[EPAM|EPAM]]
 - [[ATI.SU|AtiSu]]
 - [[Nexign|Nexign]]
+- [[Sprintbox|Sprintbox]]
+- [[ИТМО|ITMO]]
 - [[Luxoft|Luxoft]]
 - [[Selectel|Selectel]]
-- [[DataArt|DataArt]]
 - [[T-Systems|T-Systems]]
-- [[Sprintbox|Sprintbox]]
+- [[DataArt|DataArt]]
 - [[Altenar|Altenar]]
-- [[ИТМО|ITMO]]
 - [[Тинькофф|Tinkoff]]
 - [[Microsoft Corporation|Microsoft]]
-- [[Яндекс|Yandex]]
-- [[Ozon Tech|Ozon]]
 - [[Монополия|Monopoly]]
+- [[Ozon Tech|Ozon]]
+- [[Яндекс|Yandex]]
 - [[IT-Бар «Failover Bar»|FailoverBar]]
 - [[EMC|EMC]]
+- [[2ГИС|DoubleGis]]
 - [[SEMrush|SEMrush]]
-- [[Бар «Union»|UnionBar]]
 - [[Группа компаний ЦРТ|SpeechPro]]
 - [[Крок|Croc]]
+- [[Бар «Union»|UnionBar]]
 - [[Gazprom Marketing & Trading Ltd (Gazprom Germania Group)|GazpromMt]]
 - [[АО «Альфа-Банк»|AlfaBank]]
-- [[2ГИС|DoubleGis]]

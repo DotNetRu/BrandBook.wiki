@@ -10,3 +10,11 @@
 
 [![Демо](https://opengraph.githubassets.com/5139a1359b4883534e42e10f5a66aec7405d4fccacb58b27a6d3847d25aece2b/KonstantinFinagin/SpbDotNet)](https://github.com/KonstantinFinagin/SpbDotNet)
 
+## Слайды
+
+[![Слайды](https://opengraph.githubassets.com/d0f76562429665aea93048d3823ac6f64c1c71cc315a6df3c789b1fd4b67647c/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/Approval-Tests-Tables-and-Diff.pdf)
+
+## Видео
+
+https://www.youtube.com/watch?v=zFBibcaTIyE
+
