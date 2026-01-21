@@ -3,7 +3,7 @@
 ## Встречи
 
 - [[Встреча SevDotNet №2 (29 августа 2025 г.)|SevDotNet-2]]: _[[Алексей Андреев|Alexey-Andreev]]_, _[[Илья Александров|Ilya-Alexandrov]]_, _[[Виктор Дзицкий|Victor-Dzitskiy]]_
-- [[Встреча SevDotNet №1 (29 мая 2025 г.)|SevDotNet-1]]: _[[Алексей Андреев|Alexey-Andreev]]_, _[[Евгений Масленков|Evgeniy-Maslenkov]]_
+- [[Встреча SevDotNet №1 (29 мая 2025 г.)|SevDotNet-1]]: _[Алексей Андреев](Alexey-Andreev)_, _[Евгений Масленков](/Evgeniy-Maslenkov)_
 
 ## Друзья
 
