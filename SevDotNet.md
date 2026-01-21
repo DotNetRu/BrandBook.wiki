@@ -8,5 +8,5 @@
 
 ## Друзья
 
-[- DotNext](DotNext)
-[- SolarLab](SolarLab)
+[![DotNext](./Friends/DotNext-small.png)](./DotNext)
+[![SolarLab](./Friends/SolarLab-small.png)](./SolarLab)

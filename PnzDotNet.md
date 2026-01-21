@@ -7,5 +7,5 @@
 
 ## Друзья
 
-[- Моё дело](MoeDelo)
-[- Smartway](Smartway)
+[![Моё дело](./Friends/MoeDelo-small.png)](./MoeDelo)
+[![Smartway](./Friends/Smartway-small.png)](./Smartway)

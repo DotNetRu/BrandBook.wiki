@@ -6,4 +6,4 @@
 
 ## Друзья
 
-[- Додо Пиццa](DodoPizza)
+[![Додо Пиццa](./Friends/DodoPizza-small.png)](./DodoPizza)

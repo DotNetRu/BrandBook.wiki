@@ -12,4 +12,4 @@
 
 ## Друзья
 
-[- EPAM](EPAM)
+[![EPAM](./Friends/EPAM-small.png)](./EPAM)

@@ -11,5 +11,5 @@
 
 ## Друзья
 
-[- Райффайзенбанк](RaiffeisenBank)
-[- Luxoft](Luxoft)
+[![Райффайзенбанк](./Friends/RaiffeisenBank-small.png)](./RaiffeisenBank)
+[![Luxoft](./Friends/Luxoft-small.png)](./Luxoft)

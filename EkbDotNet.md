@@ -6,4 +6,4 @@
 
 ## Друзья
 
-[- Контур](Kontur)
+[![Контур](./Friends/Kontur-small.png)](./Kontur)
