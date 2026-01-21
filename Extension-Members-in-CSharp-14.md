@@ -12,5 +12,5 @@
 
 ## Видео
 
-[![Видео](https://i.ytimg.com/vi/rlRhPoeN8tw/sddefault.jpg)](https://www.youtube.com/watch?v=rlRhPoeN8tw)
+[![Видео](https://i.ytimg.com/vi/r1EZ_daK6Yw/sddefault.jpg)](https://www.youtube.com/watch?v=r1EZ_daK6Yw)
 
