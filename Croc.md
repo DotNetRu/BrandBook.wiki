@@ -8,4 +8,4 @@ https://www.croc.ru/
 
 ## Встречи
 
-- [[Встреча SpbDotNet №66 (25 февраля 2021 г.)|SpbDotNet-66]]
+- [Встреча SpbDotNet №66 (25 февраля 2021 г.)](SpbDotNet-66)

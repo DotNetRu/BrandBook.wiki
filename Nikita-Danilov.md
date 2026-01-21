@@ -8,6 +8,6 @@
 
 ## Доклады
 
-- [[Имитация сложности|Simulation-of-Complexity]] (31 марта 2018 г.)
-- [[Круглый стол «Документируй это полностью»|Round-Table-Document-it-Completely]] (27 августа 2020 г.)
-- [[Круглый стол «Технический долг»|Technical-Debt-Round-Table]] (30 января 2021 г.)
+- [Имитация сложности](Simulation-of-Complexity) (31 марта 2018 г.)
+- [Круглый стол «Документируй это полностью»](Round-Table-Document-it-Completely) (27 августа 2020 г.)
+- [Круглый стол «Технический долг»](Technical-Debt-Round-Table) (30 января 2021 г.)

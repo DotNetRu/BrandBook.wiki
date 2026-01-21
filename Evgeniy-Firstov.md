@@ -8,4 +8,4 @@
 
 ## Доклады
 
-- [[PostgreSQL: Under Pressure|PostgreSQL-Under-Pressure]] (28 ноября 2019 г.)
+- [PostgreSQL: Under Pressure](PostgreSQL-Under-Pressure) (28 ноября 2019 г.)

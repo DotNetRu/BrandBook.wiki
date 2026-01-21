@@ -14,4 +14,4 @@
 
 ## Доклады
 
-- [[Знакомство с .NET Compiler Platform|Introduction-to-DotNet-Compiler-Platform]] (17 февраля 2022 г.)
+- [Знакомство с .NET Compiler Platform](Introduction-to-DotNet-Compiler-Platform) (17 февраля 2022 г.)

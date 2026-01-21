@@ -12,4 +12,4 @@ SQL-разработчик, более 10 лет опыта, читает кур
 
 ## Доклады
 
-- [[SQL Server: советы разработчика|Sql-Server-Developer-Tips]] (30 июня 2021 г.)
+- [SQL Server: советы разработчика](Sql-Server-Developer-Tips) (30 июня 2021 г.)

@@ -12,5 +12,5 @@ Jeffrey Richter is an Azure Software Architect and author of several best-sellin
 
 ## Доклады
 
-- [[Efficient Buffer Manipulation using C# 7.2's Span|Efficient-Buffer-Manipulation-Using-Span]] (20 ноября 2018 г.)
-- [[Q&A session|Richter-QnA-Session]] (20 ноября 2018 г.)
+- [Efficient Buffer Manipulation using C# 7.2's Span](Efficient-Buffer-Manipulation-Using-Span) (20 ноября 2018 г.)
+- [Q&A session](Richter-QnA-Session) (20 ноября 2018 г.)

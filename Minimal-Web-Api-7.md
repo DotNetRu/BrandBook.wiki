@@ -4,7 +4,7 @@
 
 ---
 
-Доклад представил [[Андрей Порожняков|Andrey-Porozhnyakov]] в рамках [[Launch of .NET 7|SpbDotNet-86]].
+Доклад представил [Андрей Порожняков](Andrey-Porozhnyakov) в рамках [Launch of .NET 7](SpbDotNet-86).
 
 ## Слайды
 

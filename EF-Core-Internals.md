@@ -4,7 +4,7 @@
 
 ---
 
-Доклад представил [[Андрей Терехов|Andrey-Terekhov]] в рамках [[Встречи SpbDotNet №18|SpbDotNet-18]].
+Доклад представил [Андрей Терехов](Andrey-Terekhov) в рамках [Встречи SpbDotNet №18](SpbDotNet-18).
 
 ## Слайды
 

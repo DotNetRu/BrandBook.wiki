@@ -2,9 +2,9 @@
 
 ## Встречи
 
-- [[Встреча NskDotNet №2 (8 ноября 2018 г.)|NskDotNet-2]]: _[[Сергей Андрюшкевич|Sergey-Andrushkevich]]_, _[[Иван Мигалёв|Ivan-Migalev]]_
-- [[Встреча NskDotNet №1 (16 августа 2018 г.)|NskDotNet-1]]: _[[Дмитрий Семёнов|Dmitry-Semenov]]_, _[[Загир Акназаров|Zagir-Aknazarov]]_
+- [Встреча NskDotNet №2 (8 ноября 2018 г.)](NskDotNet-2): _[Сергей Андрюшкевич](Sergey-Andrushkevich)_, _[Иван Мигалёв](Ivan-Migalev)_
+- [Встреча NskDotNet №1 (16 августа 2018 г.)](NskDotNet-1): _[Дмитрий Семёнов](Dmitry-Semenov)_, _[Загир Акназаров](Zagir-Aknazarov)_
 
 ## Друзья
 
-- [[Институт развития лидеров|Leader-Id]]
+[- Институт развития лидеров](Leader-Id)

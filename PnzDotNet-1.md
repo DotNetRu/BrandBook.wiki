@@ -4,9 +4,9 @@
 
 ## Доклады
 
-- [[Илья Зимин|Ilya-Zimin]] [[«Аккуратно трогаем BitMap индексы»|Touch-BitMap-Indexes]]
-- [[Михаил Щербаков|Mikhail-Shcherbakov]] [[«Уязвимости в процессе десериализации: прошлое, настоящее и будущее»|Vulnerabilities-in-Deserialization]]
+- [Илья Зимин](Ilya-Zimin) «[Аккуратно трогаем BitMap индексы](Touch-BitMap-Indexes)»
+- [Михаил Щербаков](Mikhail-Shcherbakov) «[Уязвимости в процессе десериализации: прошлое, настоящее и будущее](Vulnerabilities-in-Deserialization)»
 
 ## Место
 
-Встреча прошла в гостях у компании [[MoeDelo]] по адресу: [Пенза, ул. Московская 27 (БЦ «Новый Арбат», 2 этаж)](https://yandex.ru/maps/-/CGSn4-jt).
+Встреча прошла в гостях у компании [MoeDelo](MoeDelo) по адресу: [Пенза, ул. Московская 27 (БЦ «Новый Арбат», 2 этаж)](https://yandex.ru/maps/-/CGSn4-jt).

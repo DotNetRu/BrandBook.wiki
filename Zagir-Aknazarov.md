@@ -8,4 +8,4 @@
 
 ## Доклады
 
-- [[Запускаем в K8S микросервисы на .NET Core - наш опыт|Launching-NET-Core-Microservices-in-K8S]] (16 августа 2018 г.)
+- [Запускаем в K8S микросервисы на .NET Core - наш опыт](Launching-NET-Core-Microservices-in-K8S) (16 августа 2018 г.)

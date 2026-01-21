@@ -6,7 +6,7 @@ We explore an example use case of one approach to reading news programmatically 
 
 ---
 
-Доклад представил [[Stewart Ridgway|Stewart-Ridgway]] в рамках [[Встречи SpbDotNet №50|SpbDotNet-50]].
+Доклад представил [Stewart Ridgway](Stewart-Ridgway) в рамках [Встречи SpbDotNet №50](SpbDotNet-50).
 
 ## Слайды
 

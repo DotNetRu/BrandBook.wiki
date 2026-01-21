@@ -2,8 +2,8 @@
 
 ## Встречи
 
-- [[Встреча NnvDotNet №1 (22 мая 2019 г.)|NnvDotNet-1]]: _[[Роман Неволин|Roman-Nevolin]]_, _[[Олег Блохин|Oleg-Blokhin]]_, _[[Матвей Григорьев|Matvey-Grigorev]]_
+- [Встреча NnvDotNet №1 (22 мая 2019 г.)](NnvDotNet-1): _[Роман Неволин](Roman-Nevolin)_, _[Олег Блохин](Oleg-Blokhin)_, _[Матвей Григорьев](Matvey-Grigorev)_
 
 ## Друзья
 
-- [[Додо Пиццa|DodoPizza]]
+[- Додо Пиццa](DodoPizza)

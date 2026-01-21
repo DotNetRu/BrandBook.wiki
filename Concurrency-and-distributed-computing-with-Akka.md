@@ -6,7 +6,7 @@
 
 ---
 
-Доклад представил [[Никита Цуканов|Nikita-Tsukanov]] в рамках [[Встречи MskDotNet №1|MskDotNet-1]].
+Доклад представил [Никита Цуканов](Nikita-Tsukanov) в рамках [Встречи MskDotNet №1](MskDotNet-1).
 
 ## Слайды
 

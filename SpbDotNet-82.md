@@ -4,9 +4,9 @@
 
 ## Доклады
 
-- [[Евгений Пешков|Evgeniy-Peshkov]] [[«.NET: AOT в 2022»|DotNet-AOT-2022]]
-- [[Станислав Сидристый|Stanislav-Sidristy]] [[«Гибридная архитектура: слияние микросервисов в монолит по необходимости»|Hybrid-Architecture-Merging-Microservices-into-Monolith]]
+- [Евгений Пешков](Evgeniy-Peshkov) «[.NET: AOT в 2022](DotNet-AOT-2022)»
+- [Станислав Сидристый](Stanislav-Sidristy) «[Гибридная архитектура: слияние микросервисов в монолит по необходимости](Hybrid-Architecture-Merging-Microservices-into-Monolith)»
 
 ## Место
 
-Встреча прошла в гостях у компании [[FailoverBar]] по адресу: [Санкт-Петербург, 7-я линия Васильевского острова, д. 42](https://yandex.ru/maps/-/CCUNRPvCgD).
+Встреча прошла в гостях у компании [FailoverBar](FailoverBar) по адресу: [Санкт-Петербург, 7-я линия Васильевского острова, д. 42](https://yandex.ru/maps/-/CCUNRPvCgD).

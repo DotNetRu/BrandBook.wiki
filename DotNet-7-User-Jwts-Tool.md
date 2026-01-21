@@ -4,7 +4,7 @@
 
 ---
 
-Доклад представил [[Валерий Никитин|Valery-Nikitin]] в рамках [[Launch of .NET 7|SpbDotNet-86]].
+Доклад представил [Валерий Никитин](Valery-Nikitin) в рамках [Launch of .NET 7](SpbDotNet-86).
 
 ## Слайды
 

@@ -4,7 +4,7 @@
 
 ## Доклады
 
-- [[Евгений Пешков|Evgeniy-Peshkov]] [[«Клиентский HTTP в .NET: От WebRequest до SocketsHttpHandler»|Http-Client-in-NET]]
+- [Евгений Пешков](Evgeniy-Peshkov) «[Клиентский HTTP в .NET: От WebRequest до SocketsHttpHandler](Http-Client-in-NET)»
 
 ## Место
 

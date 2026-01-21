@@ -4,7 +4,7 @@
 
 ---
 
-Доклад представил [[Владислав Шакиров|Vladislav-Shakirov]] в рамках [[Встречи OmsDotNet №1|OmsDotNet-1]].
+Доклад представил [Владислав Шакиров](Vladislav-Shakirov) в рамках [Встречи OmsDotNet №1](OmsDotNet-1).
 
 ## Слайды
 

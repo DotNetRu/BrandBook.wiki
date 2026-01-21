@@ -4,7 +4,7 @@
 
 ---
 
-Доклад представил [[Николай Пьяников|Nikolay-Pianikov]] в рамках [[Встречи SpbDotNet №90|SpbDotNet-90]].
+Доклад представил [Николай Пьяников](Nikolay-Pianikov) в рамках [Встречи SpbDotNet №90](SpbDotNet-90).
 
 ## Демо
 

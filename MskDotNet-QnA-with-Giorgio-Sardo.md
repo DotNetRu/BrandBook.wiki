@@ -4,5 +4,5 @@
 
 ---
 
-Доклад представил [[Giorgio Sardo|Giorgio-Sardo]] в рамках [[MskDotNet QnA with Giorgio Sardo|MskDotNet-21]].
+Доклад представил [Giorgio Sardo](Giorgio-Sardo) в рамках [MskDotNet QnA with Giorgio Sardo](MskDotNet-21).
 

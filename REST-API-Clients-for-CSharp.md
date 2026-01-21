@@ -4,7 +4,7 @@
 
 ---
 
-Доклад представил [[Артём Квашнин|Artem-Kvashnin]] в рамках [[Встречи SpbDotNet №96|SpbDotNet-96]].
+Доклад представил [Артём Квашнин](Artem-Kvashnin) в рамках [Встречи SpbDotNet №96](SpbDotNet-96).
 
 ## Слайды
 

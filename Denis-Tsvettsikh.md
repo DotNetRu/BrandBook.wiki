@@ -8,4 +8,4 @@
 
 ## Доклады
 
-- [[LINQ Expressions: искусство запрашивать данные|LINQ-Expressions-the-Art-of-Querying-Data]] (18 января 2024 г.)
+- [LINQ Expressions: искусство запрашивать данные](LINQ-Expressions-the-Art-of-Querying-Data) (18 января 2024 г.)

@@ -12,6 +12,6 @@
 
 ## Доклады
 
-- [[TDD в суровом энтерпрайзе|TDD-in-a-hard-enterprise]] (25 мая 2017 г.)
-- [[Проведение технических интервью|Technical-interview-tips]] (25 июня 2019 г.)
-- [[Круглый стол о найме разработчиков |Round-table-hiring-developers]] (25 июня 2019 г.)
+- [TDD в суровом энтерпрайзе](TDD-in-a-hard-enterprise) (25 мая 2017 г.)
+- [Проведение технических интервью](Technical-interview-tips) (25 июня 2019 г.)
+- [Круглый стол о найме разработчиков ](Round-table-hiring-developers) (25 июня 2019 г.)

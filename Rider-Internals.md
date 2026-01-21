@@ -4,7 +4,7 @@
 
 ---
 
-Доклад представили [[Андрей Акиньшин|Andrey-Akinshin]] и [[Михаил Филиппов|Mikhail-Filippov]] в рамках [[Встречи SpbDotNet №15|SpbDotNet-15]].
+Доклад представили [Андрей Акиньшин](Andrey-Akinshin) и [Михаил Филиппов](Mikhail-Filippov) в рамках [Встречи SpbDotNet №15](SpbDotNet-15).
 
 ## Слайды
 

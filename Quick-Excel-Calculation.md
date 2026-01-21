@@ -4,7 +4,7 @@
 
 ---
 
-Доклад представил [[Алексей Мулюкин|Alexey-Mulyukin]] в рамках [[Встречи SpbDotNet №63|SpbDotNet-63]].
+Доклад представил [Алексей Мулюкин](Alexey-Mulyukin) в рамках [Встречи SpbDotNet №63](SpbDotNet-63).
 
 ## Слайды
 

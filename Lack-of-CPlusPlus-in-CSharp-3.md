@@ -4,12 +4,12 @@
 
 ---
 
-Доклад представил [[Сергей Балтийский|Sergey-Baltiyskiy]] в рамках [[Встречи SpbDotNet №9|SpbDotNet-9]].
+Доклад представил [Сергей Балтийский](Sergey-Baltiyskiy) в рамках [Встречи SpbDotNet №9](SpbDotNet-9).
 
 ## См. также
 
-- [[Когда в C# не хватает C++ (часть 1 из 3)|Lack-of-CPlusPlus-in-CSharp-1]]
-- [[Когда в C# не хватает C++ (часть 2 из 3)|Lack-of-CPlusPlus-in-CSharp-2]]
+- [Когда в C# не хватает C++ (часть 1 из 3)](Lack-of-CPlusPlus-in-CSharp-1)
+- [Когда в C# не хватает C++ (часть 2 из 3)](Lack-of-CPlusPlus-in-CSharp-2)
 
 ## Слайды
 

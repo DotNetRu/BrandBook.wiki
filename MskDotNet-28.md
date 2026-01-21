@@ -4,9 +4,9 @@
 
 ## Доклады
 
-- [[Виталий Езепчук|Vitaliy-Ezepchuk]] [[«Документируй меня полностью. Markdown и системы документирования»|Documentation-with-Markdown]]
-- [[Кирилл Маурин|Kirill-Maurin]] [[«Масштабирование паттерна Disposable в рамках проекта»|Scaling-the-Disposable-pattern]]
+- [Виталий Езепчук](Vitaliy-Ezepchuk) «[Документируй меня полностью. Markdown и системы документирования](Documentation-with-Markdown)»
+- [Кирилл Маурин](Kirill-Maurin) «[Масштабирование паттерна Disposable в рамках проекта](Scaling-the-Disposable-pattern)»
 
 ## Место
 
-Встреча прошла в гостях у компании [[Odin]] по адресу: [Москва, Ленинградский проспект, 15, с. 18](https://yandex.ru/maps/-/CBU-Q8B7gD).
+Встреча прошла в гостях у компании [Odin](Odin) по адресу: [Москва, Ленинградский проспект, 15, с. 18](https://yandex.ru/maps/-/CBU-Q8B7gD).

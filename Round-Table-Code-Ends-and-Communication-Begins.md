@@ -11,5 +11,5 @@
 
 ---
 
-Доклад представил [[Виктория Щербинина|Victoria-Shcherbinina]] в рамках [[Встречи SpbDotNet №108 на ITGM|SpbDotNet-108]].
+Доклад представил [Виктория Щербинина](Victoria-Shcherbinina) в рамках [Встречи SpbDotNet №108 на ITGM](SpbDotNet-108).
 

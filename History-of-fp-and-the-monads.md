@@ -4,7 +4,7 @@
 
 ---
 
-Доклад представил [[Айрат Худайгулов|Ayrat-Hudaygulov]] в рамках [[Встречи MskDotNet №25|MskDotNet-25]].
+Доклад представил [Айрат Худайгулов](Ayrat-Hudaygulov) в рамках [Встречи MskDotNet №25](MskDotNet-25).
 
 ## Слайды
 

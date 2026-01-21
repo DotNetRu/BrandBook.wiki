@@ -4,5 +4,5 @@
 
 ---
 
-Доклад представил [[Михаил Башуров|Mikhail-Bashurov]] в рамках [[Встречи SpbDotNet №20|SpbDotNet-20]].
+Доклад представил [Михаил Башуров](Mikhail-Bashurov) в рамках [Встречи SpbDotNet №20](SpbDotNet-20).
 

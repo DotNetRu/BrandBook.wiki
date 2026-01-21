@@ -4,7 +4,7 @@
 
 ---
 
-Доклад представил [[Евгений Пешков|Evgeniy-Peshkov]] в рамках [[Встречи SpbDotNet №91|SpbDotNet-91]].
+Доклад представил [Евгений Пешков](Evgeniy-Peshkov) в рамках [Встречи SpbDotNet №91](SpbDotNet-91).
 
 ## Слайды
 

@@ -8,4 +8,4 @@
 
 ## Доклады
 
-- [[Приемы оптимизаций Desktop приложений|Desktop-applications-optimizing-methods]] (14 ноября 2016 г.)
+- [Приемы оптимизаций Desktop приложений](Desktop-applications-optimizing-methods) (14 ноября 2016 г.)

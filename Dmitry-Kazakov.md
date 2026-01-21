@@ -12,4 +12,4 @@ Senior software developer in BCS. Startups & coffee addicted. Убежден, ч
 
 ## Доклады
 
-- [[Оркестрация бесконечных задач, OrchestratR|Orchestration-Infinite-Tasks-Orchestratr]] (27 января 2022 г.)
+- [Оркестрация бесконечных задач, OrchestratR](Orchestration-Infinite-Tasks-Orchestratr) (27 января 2022 г.)

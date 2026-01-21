@@ -8,4 +8,4 @@ https://2gis.ru/
 
 ## Встречи
 
-- [[Встреча SpbDotNet №96 (11 апреля 2024 г.)|SpbDotNet-96]]
+- [Встреча SpbDotNet №96 (11 апреля 2024 г.)](SpbDotNet-96)

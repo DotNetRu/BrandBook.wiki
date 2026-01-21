@@ -4,5 +4,5 @@
 
 ---
 
-Доклад представил [[Дмитрий Нестерук|Dmitri-Nesteruk]] в рамках [[Встречи SpbDotNet №1|SpbDotNet-1]].
+Доклад представил [Дмитрий Нестерук](Dmitri-Nesteruk) в рамках [Встречи SpbDotNet №1](SpbDotNet-1).
 

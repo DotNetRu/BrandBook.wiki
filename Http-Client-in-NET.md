@@ -17,7 +17,7 @@
 
 ---
 
-Доклад представил [[Евгений Пешков|Evgeniy-Peshkov]] в рамках [[Встречи SpbDotNet №76|SpbDotNet-76]].
+Доклад представил [Евгений Пешков](Evgeniy-Peshkov) в рамках [Встречи SpbDotNet №76](SpbDotNet-76).
 
 ## Слайды
 

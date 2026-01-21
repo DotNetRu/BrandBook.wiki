@@ -12,6 +12,6 @@ Full stack web-разработчик на стеке технологий C# + 
 
 ## Доклады
 
-- [[.NET Aspire in Action|DotNet-Aspire-in-Action]] (29 февраля 2024 г.)
-- [[OpenTelemetry для самых маленьких|OpenTelemetry-for-Little-Ones]] (24 июля 2024 г.)
-- [[Aspire in Action|Aspire-in-Action]] (14 ноября 2024 г.)
+- [.NET Aspire in Action](DotNet-Aspire-in-Action) (29 февраля 2024 г.)
+- [OpenTelemetry для самых маленьких](OpenTelemetry-for-Little-Ones) (24 июля 2024 г.)
+- [Aspire in Action](Aspire-in-Action) (14 ноября 2024 г.)

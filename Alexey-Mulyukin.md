@@ -13,4 +13,4 @@
 
 ## Доклады
 
-- [[Быстрый расчёт формул из Excel на C#|Quick-Excel-Calculation]] (17 декабря 2020 г.)
+- [Быстрый расчёт формул из Excel на C#](Quick-Excel-Calculation) (17 декабря 2020 г.)

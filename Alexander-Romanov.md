@@ -8,4 +8,4 @@
 
 ## Доклады
 
-- [[Что полезного в разборе дампов для .NET-разработчиков?|What-is-useful-in-analyzing-dumps-for-NET-developers]] (14 ноября 2016 г.)
+- [Что полезного в разборе дампов для .NET-разработчиков?](What-is-useful-in-analyzing-dumps-for-NET-developers) (14 ноября 2016 г.)

@@ -12,4 +12,4 @@
 
 ## Доклады
 
-- [[Dictionary First – альтернативный подход доступа к данным|Dictionary-First-Data-Access]] (17 марта 2018 г.)
+- [Dictionary First – альтернативный подход доступа к данным](Dictionary-First-Data-Access) (17 марта 2018 г.)

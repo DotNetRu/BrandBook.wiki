@@ -8,4 +8,4 @@
 
 ## Доклады
 
-- [[Оптимизировать или обойти, ускорение MongoDB сериализации|MongoDB-Serialization-Acceleration]] (18 апреля 2025 г.)
+- [Оптимизировать или обойти, ускорение MongoDB сериализации](MongoDB-Serialization-Acceleration) (18 апреля 2025 г.)

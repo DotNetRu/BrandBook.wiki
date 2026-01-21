@@ -8,7 +8,7 @@
 
 ---
 
-Доклад представил [[Елена Щелкунова|Elena-Shchelkunova]] в рамках [[Встречи SpbDotNet №98|SpbDotNet-98]].
+Доклад представил [Елена Щелкунова](Elena-Shchelkunova) в рамках [Встречи SpbDotNet №98](SpbDotNet-98).
 
 ## Слайды
 

@@ -4,7 +4,7 @@
 
 ---
 
-Доклад представил [[Никита Мошкалов|Nikita-Moshkalov]] в рамках [[Встречи SpbDotNet №89|SpbDotNet-89]].
+Доклад представил [Никита Мошкалов](Nikita-Moshkalov) в рамках [Встречи SpbDotNet №89](SpbDotNet-89).
 
 ## Слайды
 

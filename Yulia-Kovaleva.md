@@ -12,4 +12,4 @@
 
 ## Доклады
 
-- [[FsCheck — альтернативный путь для unit-тестов?|Fscheck-alternative-way-for-unit-tests]] (14 ноября 2017 г.)
+- [FsCheck — альтернативный путь для unit-тестов?](Fscheck-alternative-way-for-unit-tests) (14 ноября 2017 г.)

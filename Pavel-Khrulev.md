@@ -12,5 +12,5 @@
 
 ## Доклады
 
-- [[ Сборка, анализ кода, unit-тестирование и публикация приложения .NET Framework с использованием GitLab CI, SonarQube и OpenCover.|Build-and-deploy-NET-Framework-with-GitlabCI-SonarQube]] (22 октября 2020 г.)
-- [[Круглый стол. Поговорим о CI/CD|Round-Table-CI-CD]] (22 октября 2020 г.)
+- [ Сборка, анализ кода, unit-тестирование и публикация приложения .NET Framework с использованием GitLab CI, SonarQube и OpenCover.](Build-and-deploy-NET-Framework-with-GitlabCI-SonarQube) (22 октября 2020 г.)
+- [Круглый стол. Поговорим о CI/CD](Round-Table-CI-CD) (22 октября 2020 г.)

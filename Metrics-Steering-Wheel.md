@@ -10,7 +10,7 @@
 
 ---
 
-Доклад представил [[Никита Мошкалов|Nikita-Moshkalov]] в рамках [[Встречи SpbDotNet №97|SpbDotNet-97]].
+Доклад представил [Никита Мошкалов](Nikita-Moshkalov) в рамках [Встречи SpbDotNet №97](SpbDotNet-97).
 
 ## Слайды
 

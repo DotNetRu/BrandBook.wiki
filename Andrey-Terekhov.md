@@ -8,4 +8,4 @@ Software Engineer в EPAM. В свободное время любит изуч�
 
 ## Доклады
 
-- [[Внутреннее устройство EF Core|EF-Core-Internals]] (2 марта 2017 г.)
+- [Внутреннее устройство EF Core](EF-Core-Internals) (2 марта 2017 г.)

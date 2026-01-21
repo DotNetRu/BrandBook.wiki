@@ -6,7 +6,7 @@ During the session, after analyzing all the pieces that builds up the new author
 
 ---
 
-Доклад представил [[Raffaele Rialdi|Raffaele-Rialdi]] в рамках [[Встречи SpbDotNet №45|SpbDotNet-45]].
+Доклад представил [Raffaele Rialdi](Raffaele-Rialdi) в рамках [Встречи SpbDotNet №45](SpbDotNet-45).
 
 ## Слайды
 

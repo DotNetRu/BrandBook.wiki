@@ -14,4 +14,4 @@
 
 ## Доклады
 
-- [[Теория и практика парсинга формальных языков|Theory-and-practice-of-parsing-formal-languages]] (12 сентября 2017 г.)
+- [Теория и практика парсинга формальных языков](Theory-and-practice-of-parsing-formal-languages) (12 сентября 2017 г.)

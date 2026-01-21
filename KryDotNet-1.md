@@ -4,9 +4,9 @@
 
 ## Доклады
 
-- [[Иван Кожин|Ivan-Kozhin]] [[«Saritasa Tools или ещё один подход к архитектуре приложения»|Saritasa-Tools]]
-- [[Артём Акуляков|Artem-Akulakov]] [[«F# for Data Analysis»|FSharp-for-Data-Analysis]]
+- [Иван Кожин](Ivan-Kozhin) «[Saritasa Tools или ещё один подход к архитектуре приложения](Saritasa-Tools)»
+- [Артём Акуляков](Artem-Akulakov) «[F# for Data Analysis](FSharp-for-Data-Analysis)»
 
 ## Место
 
-Встреча прошла в гостях у компании [[Pilot]] по адресу: [Красноярск, Аэровокзальная, 10](https://yandex.ru/maps/-/CBaLjSvrkB).
+Встреча прошла в гостях у компании [Pilot](Pilot) по адресу: [Красноярск, Аэровокзальная, 10](https://yandex.ru/maps/-/CBaLjSvrkB).

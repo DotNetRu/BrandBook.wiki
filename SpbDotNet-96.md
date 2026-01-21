@@ -4,9 +4,9 @@
 
 ## Доклады
 
-- [[Андрей Рягузов|Andrey-Ryaguzov]] [[«Как мы перешли на Microsoft.Extensions.Configuration и стало хорошо»|Switched-to-Configuration]]
-- [[Артём Квашнин|Artem-Kvashnin]] [[«REST API клиенты для C#»|REST-API-Clients-for-CSharp]]
+- [Андрей Рягузов](Andrey-Ryaguzov) «[Как мы перешли на Microsoft.Extensions.Configuration и стало хорошо](Switched-to-Configuration)»
+- [Артём Квашнин](Artem-Kvashnin) «[REST API клиенты для C#](REST-API-Clients-for-CSharp)»
 
 ## Место
 
-Встреча прошла в гостях у конференции [[DoubleGis]], [[DotNext]] по адресу: [Санкт-Петербург, ул. Льва Толстого, д. 1-3](https://yandex.ru/maps/-/CGSYVKlw).
+Встреча прошла в гостях у конференции [DoubleGis](DoubleGis), [DotNext](DotNext) по адресу: [Санкт-Петербург, ул. Льва Толстого, д. 1-3](https://yandex.ru/maps/-/CGSYVKlw).

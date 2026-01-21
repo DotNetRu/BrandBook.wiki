@@ -4,7 +4,7 @@
 
 ---
 
-Доклад представил [[Андрей Матвеев|Andrey-Matveev]] в рамках [[Встречи MskDotNet №9|MskDotNet-9]].
+Доклад представил [Андрей Матвеев](Andrey-Matveev) в рамках [Встречи MskDotNet №9](MskDotNet-9).
 
 ## Слайды
 

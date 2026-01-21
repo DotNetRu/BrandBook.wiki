@@ -8,4 +8,4 @@
 
 ## Доклады
 
-- [[Razor Pages: New page-based framework in ASP.NET Core|Razor-Pages]] (15 марта 2018 г.)
+- [Razor Pages: New page-based framework in ASP.NET Core](Razor-Pages) (15 марта 2018 г.)

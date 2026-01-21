@@ -13,4 +13,4 @@ Middle специалист по .NET
 
 ## Доклады
 
-- [[Беглый взгляд на ASP.NET с source gen’ами|A-quick-look-at-NET-with-source-gens]] (29 августа 2025 г.)
+- [Беглый взгляд на ASP.NET с source gen’ами](A-quick-look-at-NET-with-source-gens) (29 августа 2025 г.)

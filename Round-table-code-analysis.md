@@ -4,5 +4,5 @@
 
 ---
 
-Доклад представили [[Владимир Кочетков|Vladimir-Kochetkov]], [[Александр Шведов|Alexander-Shvedov]], [[Владимир Кошелев|Vladimir-Koshelev]], [[Валерий Игнатьев|Valery-Ignatyev]] и [[Артём Борзилов|Artem-Borzilov]] в рамках [[Встречи SpbDotNet №10|SpbDotNet-10]].
+Доклад представили [Владимир Кочетков](Vladimir-Kochetkov), [Александр Шведов](Alexander-Shvedov), [Владимир Кошелев](Vladimir-Koshelev), [Валерий Игнатьев](Valery-Ignatyev) и [Артём Борзилов](Artem-Borzilov) в рамках [Встречи SpbDotNet №10](SpbDotNet-10).
 

@@ -4,7 +4,7 @@
 
 ---
 
-Доклад представил [[Никита Маслов|Nikita-Maslov]] в рамках [[Launch of .NET 8|SpbDotNet-95]].
+Доклад представил [Никита Маслов](Nikita-Maslov) в рамках [Launch of .NET 8](SpbDotNet-95).
 
 ## Слайды
 

@@ -6,7 +6,7 @@ Service Fabric - весьма свежее решение, увидевшее с
 
 ---
 
-Доклад представили [[Никита Козлов|Nikita-Kozlov]] и [[Иван Пащенко|Ivan-Pashchenko]] в рамках [[Встречи SpbDotNet №13|SpbDotNet-13]].
+Доклад представили [Никита Козлов](Nikita-Kozlov) и [Иван Пащенко](Ivan-Pashchenko) в рамках [Встречи SpbDotNet №13](SpbDotNet-13).
 
 ## Слайды
 

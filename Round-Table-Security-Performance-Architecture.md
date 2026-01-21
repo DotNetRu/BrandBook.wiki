@@ -4,5 +4,5 @@
 
 ---
 
-Доклад представили [[Михаил Щербаков|Mikhail-Shcherbakov]] и [[Александр Семёнов|Alexander-Semenov]] в рамках [[Встречи KznDotNet №4|KznDotNet-4]].
+Доклад представили [Михаил Щербаков](Mikhail-Shcherbakov) и [Александр Семёнов](Alexander-Semenov) в рамках [Встречи KznDotNet №4](KznDotNet-4).
 

@@ -4,5 +4,5 @@
 
 ---
 
-Доклад представили [[Алексей Мерсон|Alex-Merson]], [[Иван Патудин|Ivan-Patudin]] и [[Николай Молчанов|Nikolay-Molchanov]] в рамках [[Встречи SpbDotNet №48|SpbDotNet-48]].
+Доклад представили [Алексей Мерсон](Alex-Merson), [Иван Патудин](Ivan-Patudin) и [Николай Молчанов](Nikolay-Molchanov) в рамках [Встречи SpbDotNet №48](SpbDotNet-48).
 

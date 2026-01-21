@@ -8,5 +8,5 @@ https://leader-id.ru/
 
 ## Встречи
 
-- [[Встреча NskDotNet №1 (16 августа 2018 г.)|NskDotNet-1]]
-- [[Встреча NskDotNet №2 (8 ноября 2018 г.)|NskDotNet-2]]
+- [Встреча NskDotNet №1 (16 августа 2018 г.)](NskDotNet-1)
+- [Встреча NskDotNet №2 (8 ноября 2018 г.)](NskDotNet-2)

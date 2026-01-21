@@ -14,4 +14,4 @@
 
 ## Доклады
 
-- [[Автогенерация клиента SignalR с использованием Source Generator|SignalR-Client-Using-Source-Generator]] (16 февраля 2023 г.)
+- [Автогенерация клиента SignalR с использованием Source Generator](SignalR-Client-Using-Source-Generator) (16 февраля 2023 г.)

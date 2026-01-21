@@ -8,4 +8,4 @@
 
 ## Доклады
 
-- [[Разработка готовых к production web приложений на ASP.NET Core|Developing-Production-Ready-AspNetCore]] (5 июня 2018 г.)
+- [Разработка готовых к production web приложений на ASP.NET Core](Developing-Production-Ready-AspNetCore) (5 июня 2018 г.)

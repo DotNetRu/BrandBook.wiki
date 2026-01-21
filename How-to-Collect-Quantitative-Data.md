@@ -6,7 +6,7 @@
 
 ---
 
-Доклад представили [[Олег Блохин|Oleg-Blokhin]] и [[Матвей Григорьев|Matvey-Grigorev]] в рамках [[Встречи NnvDotNet №1|NnvDotNet-1]].
+Доклад представили [Олег Блохин](Oleg-Blokhin) и [Матвей Григорьев](Matvey-Grigorev) в рамках [Встречи NnvDotNet №1](NnvDotNet-1).
 
 ## Слайды
 

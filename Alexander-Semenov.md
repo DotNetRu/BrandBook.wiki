@@ -9,5 +9,5 @@
 
 ## Доклады
 
-- [[Аутентификация OAuth/OpenID Connect в Enterprise и среда Open API|OAuth-OpenId-Enterprise]] (5 июня 2018 г.)
-- [[Круглый стол про безопасность, производительность и архитектуру|Round-Table-Security-Performance-Architecture]] (29 августа 2018 г.)
+- [Аутентификация OAuth/OpenID Connect в Enterprise и среда Open API](OAuth-OpenId-Enterprise) (5 июня 2018 г.)
+- [Круглый стол про безопасность, производительность и архитектуру](Round-Table-Security-Performance-Architecture) (29 августа 2018 г.)

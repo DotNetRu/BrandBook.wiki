@@ -14,4 +14,4 @@
 
 ## Доклады
 
-- [[Project Rider|Project-Rider]] (9 февраля 2016 г.)
+- [Project Rider](Project-Rider) (9 февраля 2016 г.)

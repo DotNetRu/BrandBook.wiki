@@ -13,4 +13,4 @@
 
 ## Доклады
 
-- [[Облачные сервисы: что, где и зачем?|Cloud-Services-What-Where-And-What-For]] (27 ноября 2019 г.)
+- [Облачные сервисы: что, где и зачем?](Cloud-Services-What-Where-And-What-For) (27 ноября 2019 г.)

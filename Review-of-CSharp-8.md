@@ -7,7 +7,7 @@
 
 ---
 
-Доклад представил [[Евгений Макаров|Evgeniy-Makarov]] в рамках [[Встречи MskDotNet №33|MskDotNet-33]].
+Доклад представил [Евгений Макаров](Evgeniy-Makarov) в рамках [Встречи MskDotNet №33](MskDotNet-33).
 
 ## Слайды
 

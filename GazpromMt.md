@@ -8,4 +8,4 @@ Gazprom Marketing & Trading Ltd (Gazprom Germania Group) is a wholly owned subsi
 
 ## Встречи
 
-- [[Встреча SpbDotNet №50 (10 сентября 2019 г.)|SpbDotNet-50]]
+- [Встреча SpbDotNet №50 (10 сентября 2019 г.)](SpbDotNet-50)

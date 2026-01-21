@@ -8,4 +8,4 @@
 
 ## Доклады
 
-- [[PaaS с .NET Core и Mesos Marathon|PaaS-NET-Core-and-Mesos-Marathon]] (7 июня 2018 г.)
+- [PaaS с .NET Core и Mesos Marathon](PaaS-NET-Core-and-Mesos-Marathon) (7 июня 2018 г.)

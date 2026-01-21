@@ -8,5 +8,5 @@
 
 ## Доклады
 
-- [[GraphQL: просто, чётко, оптимально.|GraphQL-simply-clearly-optimally]] (28 марта 2019 г.)
-- [[Учётные системы: проблемы и решения|Accounting-system-problems-and-solutions]] (12 сентября 2019 г.)
+- [GraphQL: просто, чётко, оптимально.](GraphQL-simply-clearly-optimally) (28 марта 2019 г.)
+- [Учётные системы: проблемы и решения](Accounting-system-problems-and-solutions) (12 сентября 2019 г.)

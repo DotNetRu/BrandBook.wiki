@@ -4,9 +4,9 @@
 
 ## Доклады
 
-- [[Никита Мошкалов|Nikita-Moshkalov]] [[«Прослеживаемость в ASP.NET Core»|AspNetCore-Telemetry]]
-- [[Никита Маслов|Nikita-Maslov]] [[«Простая архитектура»|Simple-Architecture]]
+- [Никита Мошкалов](Nikita-Moshkalov) «[Прослеживаемость в ASP.NET Core](AspNetCore-Telemetry)»
+- [Никита Маслов](Nikita-Maslov) «[Простая архитектура](Simple-Architecture)»
 
 ## Место
 
-Встреча прошла в гостях у конференции [[AtiSu]], [[DotNext]] по адресу: [Санкт-Петербург, Выборгская набережная, д. 47 (БЦ «Гренадерский»)](https://yandex.ru/maps/-/CCUw5LcZ3A).
+Встреча прошла в гостях у конференции [AtiSu](AtiSu), [DotNext](DotNext) по адресу: [Санкт-Петербург, Выборгская набережная, д. 47 (БЦ «Гренадерский»)](https://yandex.ru/maps/-/CCUw5LcZ3A).

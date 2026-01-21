@@ -5,7 +5,7 @@
 
 ---
 
-Доклад представил [[Владимир Рогожин|Vladimir-Rogozhin]] в рамках [[Встречи SpbDotNet №54|SpbDotNet-54]].
+Доклад представил [Владимир Рогожин](Vladimir-Rogozhin) в рамках [Встречи SpbDotNet №54](SpbDotNet-54).
 
 ## Слайды
 

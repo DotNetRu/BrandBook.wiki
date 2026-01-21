@@ -16,4 +16,4 @@
 
 ## Доклады
 
-- [[WebMarkupMin — HTML-минификатор для платформы .NET|WebMarkupMin-HTML-minifier-for-the-NET-platform]] (15 августа 2018 г.)
+- [WebMarkupMin — HTML-минификатор для платформы .NET](WebMarkupMin-HTML-minifier-for-the-NET-platform) (15 августа 2018 г.)

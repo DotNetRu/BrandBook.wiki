@@ -12,4 +12,4 @@
 
 ## Доклады
 
-- [[Industrial IoT на практике|Industrial-IoT-in-practice]] (21 марта 2017 г.)
+- [Industrial IoT на практике](Industrial-IoT-in-practice) (21 марта 2017 г.)

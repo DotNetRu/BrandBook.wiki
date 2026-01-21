@@ -8,4 +8,4 @@
 
 ## Доклады
 
-- [[Воркшоп Event Storming: создай свою идеальную систему|Master-Class-Event-Storming-Ideal-System]] (16 сентября 2025 г.)
+- [Воркшоп Event Storming: создай свою идеальную систему](Master-Class-Event-Storming-Ideal-System) (16 сентября 2025 г.)

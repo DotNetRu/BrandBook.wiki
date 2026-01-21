@@ -4,9 +4,9 @@
 
 ## Доклады
 
-- [[Егор Богатов|Egor-Bogatov]] [[«HoloLens для неигровых приложений»|HoloLens-for-non-gaming-applications]]
-- [[Adam Sitnik|Adam-Sitnik]] [[«State of the .NET Performance»|State-of-the-NET-Performance]]
+- [Егор Богатов](Egor-Bogatov) «[HoloLens для неигровых приложений](HoloLens-for-non-gaming-applications)»
+- [Adam Sitnik](Adam-Sitnik) «[State of the .NET Performance](State-of-the-NET-Performance)»
 
 ## Место
 
-Встреча прошла в гостях у компании [[CUSTIS]] по адресу: [Москва, ул.Лесная, 43 (6 этаж)](https://yandex.ru/maps/-/CBQFNFU41A).
+Встреча прошла в гостях у компании [CUSTIS](CUSTIS) по адресу: [Москва, ул.Лесная, 43 (6 этаж)](https://yandex.ru/maps/-/CBQFNFU41A).

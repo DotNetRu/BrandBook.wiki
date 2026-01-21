@@ -4,7 +4,7 @@
 
 ---
 
-Доклад представил [[Константин Васильев|Konstantin-Vasiliev]] в рамках [[Встречи KryDotNet №2|KryDotNet-2]].
+Доклад представил [Константин Васильев](Konstantin-Vasiliev) в рамках [Встречи KryDotNet №2](KryDotNet-2).
 
 ## Слайды
 

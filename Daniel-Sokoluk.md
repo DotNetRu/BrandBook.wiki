@@ -8,4 +8,4 @@ Backend разработчик. Сейчас работает в Rambler&Co на
 
 ## Доклады
 
-- [[ReactJS.NET — опыт рендеринга на сервере |ReactJSDotNET-experience-of-server-rendering]] (12 октября 2017 г.)
+- [ReactJS.NET — опыт рендеринга на сервере ](ReactJSDotNET-experience-of-server-rendering) (12 октября 2017 г.)

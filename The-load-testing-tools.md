@@ -4,7 +4,7 @@
 
 ---
 
-Доклад представил [[Вячеслав Смирнов|Vyacheslav-Smirnov]] в рамках [[Встречи MskDotNet №11|MskDotNet-11]].
+Доклад представил [Вячеслав Смирнов](Vyacheslav-Smirnov) в рамках [Встречи MskDotNet №11](MskDotNet-11).
 
 ## Слайды
 

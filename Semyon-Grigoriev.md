@@ -13,4 +13,4 @@
 
 ## Доклады
 
-- [[Теория формальных языков — это не только написание парсеров|Theory-of-Formal-Languages-is-Not-only-about-Writing-Parsers]] (17 марта 2018 г.)
+- [Теория формальных языков — это не только написание парсеров](Theory-of-Formal-Languages-is-Not-only-about-Writing-Parsers) (17 марта 2018 г.)

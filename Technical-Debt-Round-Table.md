@@ -9,7 +9,7 @@
 
 ---
 
-Доклад представили [[Валентин Кононов|Valentin-Kononov]], [[Павел Агуров|Pavel-Agurov]], [[Артём Акуляков|Artem-Akulakov]], [[Сергей Буянов|Sergey-Buyanov]] и [[Никита Данилов|Nikita-Danilov]] в рамках [[Встречи SarDotNet №7|SarDotNet-7]].
+Доклад представили [Валентин Кононов](Valentin-Kononov), [Павел Агуров](Pavel-Agurov), [Артём Акуляков](Artem-Akulakov), [Сергей Буянов](Sergey-Buyanov) и [Никита Данилов](Nikita-Danilov) в рамках [Встречи SarDotNet №7](SarDotNet-7).
 
 ## Видео
 

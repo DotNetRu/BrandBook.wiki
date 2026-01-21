@@ -4,7 +4,7 @@
 
 ---
 
-Доклад представил [[Александр Гольдебаев|Alexander-Goldebaev]] в рамках [[Встречи SpbDotNet №99|SpbDotNet-99]].
+Доклад представил [Александр Гольдебаев](Alexander-Goldebaev) в рамках [Встречи SpbDotNet №99](SpbDotNet-99).
 
 ## Слайды
 

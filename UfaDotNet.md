@@ -2,7 +2,7 @@
 
 ## Встречи
 
-- [[Встреча UfaDotNet №1 (11 июня 2019 г.)|UfaDotNet-1]]: _[[Александр Павлов|Alexander-Pavlov]]_, _[[Рустам Сафин|Rustam-Safin]]_
+- [Встреча UfaDotNet №1 (11 июня 2019 г.)](UfaDotNet-1): _[Александр Павлов](Alexander-Pavlov)_, _[Рустам Сафин](Rustam-Safin)_
 
 ## Друзья
 

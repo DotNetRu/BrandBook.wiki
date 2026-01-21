@@ -12,4 +12,4 @@
 
 ## Доклады
 
-- [[Кроссплатформенные инструменты серверной разработки .NET|Cross-platform-server-development-tools-DotNet]] (20 июня 2017 г.)
+- [Кроссплатформенные инструменты серверной разработки .NET](Cross-platform-server-development-tools-DotNet) (20 июня 2017 г.)

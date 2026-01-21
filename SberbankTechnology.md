@@ -8,5 +8,5 @@ http://sber-tech.com/
 
 ## Встречи
 
-- [[Встреча MskDotNet №6 (25 января 2017 г.)|MskDotNet-6]]
-- [[Встреча MskDotNet №24 (24 июля 2018 г.)|MskDotNet-24]]
+- [Встреча MskDotNet №6 (25 января 2017 г.)](MskDotNet-6)
+- [Встреча MskDotNet №24 (24 июля 2018 г.)](MskDotNet-24)

@@ -13,4 +13,4 @@
 
 ## Доклады
 
-- [[Диагностика производительности .NET приложений в Production|Diagnostics-of-NET-Application-Performance-in-Production]] (25 октября 2018 г.)
+- [Диагностика производительности .NET приложений в Production](Diagnostics-of-NET-Application-Performance-in-Production) (25 октября 2018 г.)

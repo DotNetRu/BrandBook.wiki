@@ -4,7 +4,7 @@
 
 ---
 
-Доклад представил [[Георгий Плотников|George-Plotnikov]] в рамках [[Встречи SpbDotNet №47|SpbDotNet-47]].
+Доклад представил [Георгий Плотников](George-Plotnikov) в рамках [Встречи SpbDotNet №47](SpbDotNet-47).
 
 ## Демо
 

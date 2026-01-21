@@ -6,7 +6,7 @@
 
 ---
 
-Доклад представил [[Алексей Кирпичников|Alex-Kirpichnikov]] в рамках [[Встречи SpbDotNet №30|SpbDotNet-30]].
+Доклад представил [Алексей Кирпичников](Alex-Kirpichnikov) в рамках [Встречи SpbDotNet №30](SpbDotNet-30).
 
 ## Демо
 

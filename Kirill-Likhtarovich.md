@@ -12,6 +12,6 @@
 
 ## Доклады
 
-- [[Версионирование и кодогенерация в REST API|Versioning-and-Code-Generation-in-REST-API]] (18 ноября 2020 г.)
-- [[Web API: версионирование и дизайн|Round-Table-Web-API]] (18 ноября 2020 г.)
-- [[.NET 5 Assembly trimming|NET5-Assembly-Trimming]] (28 января 2021 г.)
+- [Версионирование и кодогенерация в REST API](Versioning-and-Code-Generation-in-REST-API) (18 ноября 2020 г.)
+- [Web API: версионирование и дизайн](Round-Table-Web-API) (18 ноября 2020 г.)
+- [.NET 5 Assembly trimming](NET5-Assembly-Trimming) (28 января 2021 г.)

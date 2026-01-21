@@ -8,5 +8,5 @@ Solutions Architect из компании DataArt. Занимается разр
 
 ## Доклады
 
-- [[Подходы к проектированию RESTFul API|Design-of-RESTFul-API]] (22 декабря 2015 г.)
-- [[Как сделать Single Sign-On в веб-приложении в 10 строк кода|Web-Single-Sign-On-in-10-lines]] (9 сентября 2016 г.)
+- [Подходы к проектированию RESTFul API](Design-of-RESTFul-API) (22 декабря 2015 г.)
+- [Как сделать Single Sign-On в веб-приложении в 10 строк кода](Web-Single-Sign-On-in-10-lines) (9 сентября 2016 г.)

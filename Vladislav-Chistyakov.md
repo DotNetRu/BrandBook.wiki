@@ -13,4 +13,4 @@
 
 ## Доклады
 
-- [[Nitra - современные методы реализации языков|Nitra-modern-methods-of-implementing-languages]] (24 июля 2018 г.)
+- [Nitra - современные методы реализации языков](Nitra-modern-methods-of-implementing-languages) (24 июля 2018 г.)

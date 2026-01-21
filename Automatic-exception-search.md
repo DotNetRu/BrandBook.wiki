@@ -4,7 +4,7 @@
 
 ---
 
-Доклад представил [[Владимир Кошелев|Vladimir-Koshelev]] в рамках [[Встречи MskDotNet №7|MskDotNet-7]].
+Доклад представил [Владимир Кошелев](Vladimir-Koshelev) в рамках [Встречи MskDotNet №7](MskDotNet-7).
 
 ## Слайды
 

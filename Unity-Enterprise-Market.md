@@ -4,7 +4,7 @@
 
 ---
 
-Доклад представил [[Дмитрий Человьян|Dmitry-Chelovyan]] в рамках [[Встречи SpbDotNet №70|SpbDotNet-70]].
+Доклад представил [Дмитрий Человьян](Dmitry-Chelovyan) в рамках [Встречи SpbDotNet №70](SpbDotNet-70).
 
 ## Слайды
 

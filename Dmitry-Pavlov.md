@@ -14,4 +14,4 @@
 
 ## Доклады
 
-- [[Visual Studio Extensibility: основные возможности|Visual-Studio-Extensibility-Key-Features]] (18 апреля 2019 г.)
+- [Visual Studio Extensibility: основные возможности](Visual-Studio-Extensibility-Key-Features) (18 апреля 2019 г.)

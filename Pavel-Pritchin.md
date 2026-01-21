@@ -8,5 +8,5 @@
 
 ## Доклады
 
-- [[Конфигурации в .NET|Configuration-in-DotNet]] (20 апреля 2017 г.)
-- [[Мониторинг для разработчиков|Monitoring-for-developers]] (11 декабря 2018 г.)
+- [Конфигурации в .NET](Configuration-in-DotNet) (20 апреля 2017 г.)
+- [Мониторинг для разработчиков](Monitoring-for-developers) (11 декабря 2018 г.)

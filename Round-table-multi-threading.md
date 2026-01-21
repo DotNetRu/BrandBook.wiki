@@ -4,5 +4,5 @@
 
 ---
 
-Доклад представили [[Дмитрий Иванов|Dmitry-Ivanov]] и [[Дмитрий Наумов|Dmitry-Naumov]] в рамках [[Встречи SpbDotNet №3|SpbDotNet-3]].
+Доклад представили [Дмитрий Иванов](Dmitry-Ivanov) и [Дмитрий Наумов](Dmitry-Naumov) в рамках [Встречи SpbDotNet №3](SpbDotNet-3).
 

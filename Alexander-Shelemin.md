@@ -8,5 +8,5 @@
 
 ## Доклады
 
-- [[SQL Server Performance 101|SQL-Server-Performance-101]] (3 декабря 2016 г.)
-- [[Concurrency в базах данных|Concurrency-in-DB]] (9 декабря 2021 г.)
+- [SQL Server Performance 101](SQL-Server-Performance-101) (3 декабря 2016 г.)
+- [Concurrency в базах данных](Concurrency-in-DB) (9 декабря 2021 г.)

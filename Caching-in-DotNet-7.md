@@ -4,7 +4,7 @@
 
 ---
 
-Доклад представил [[Сергей Кузьмин|Sergey-Kuzmin]] в рамках [[Launch of .NET 7|SpbDotNet-86]].
+Доклад представил [Сергей Кузьмин](Sergey-Kuzmin) в рамках [Launch of .NET 7](SpbDotNet-86).
 
 ## Слайды
 

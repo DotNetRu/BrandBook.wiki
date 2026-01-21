@@ -4,9 +4,9 @@
 
 ## Доклады
 
-- [[Роман Просин|Roman-Prosin]] [[«Аутентификация и авторизация на платформе .NET и Keycloak»|Authentication-Keycloak]]
-- [[Андрей Парамонов|Andrey-Paramonov]] [[«MediatR не нужен»|Dont-need-MediatR]]
+- [Роман Просин](Roman-Prosin) «[Аутентификация и авторизация на платформе .NET и Keycloak](Authentication-Keycloak)»
+- [Андрей Парамонов](Andrey-Paramonov) «[MediatR не нужен](Dont-need-MediatR)»
 
 ## Место
 
-Встреча прошла в гостях у компании [[Ozon]] по адресу: [Пресненская наб.,10, Башня «На набережной» Москва-Сити](https://yandex.ru/maps/-/CBRsiDBkHB).
+Встреча прошла в гостях у компании [Ozon](Ozon) по адресу: [Пресненская наб.,10, Башня «На набережной» Москва-Сити](https://yandex.ru/maps/-/CBRsiDBkHB).

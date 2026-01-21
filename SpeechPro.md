@@ -8,4 +8,4 @@ https://www.speechpro.ru/
 
 ## Встречи
 
-- [[Встреча SpbDotNet №58 (12 марта 2020 г.)|SpbDotNet-58]]
+- [Встреча SpbDotNet №58 (12 марта 2020 г.)](SpbDotNet-58)

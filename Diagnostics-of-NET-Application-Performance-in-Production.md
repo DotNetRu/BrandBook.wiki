@@ -4,7 +4,7 @@
 
 ---
 
-Доклад представил [[Дмитрий Левченко|Dmitry-Levchenko]] в рамках [[Встречи SpbDotNet №36|SpbDotNet-36]].
+Доклад представил [Дмитрий Левченко](Dmitry-Levchenko) в рамках [Встречи SpbDotNet №36](SpbDotNet-36).
 
 ## Слайды
 

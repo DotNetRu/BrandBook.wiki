@@ -8,4 +8,4 @@ https://www.moedelo.org/
 
 ## Встречи
 
-- [[Встреча PnzDotNet №1 (28 августа 2019 г.)|PnzDotNet-1]]
+- [Встреча PnzDotNet №1 (28 августа 2019 г.)](PnzDotNet-1)

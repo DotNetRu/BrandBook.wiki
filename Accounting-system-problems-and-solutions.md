@@ -4,7 +4,7 @@
 
 ---
 
-Доклад представил [[Максим Ширяев|Maxim-Shiryaev]] в рамках [[Встречи MskDotNet №39|MskDotNet-39]].
+Доклад представил [Максим Ширяев](Maxim-Shiryaev) в рамках [Встречи MskDotNet №39](MskDotNet-39).
 
 ## Слайды
 

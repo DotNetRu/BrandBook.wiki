@@ -8,4 +8,4 @@
 
 ## Доклады
 
-- [[Поговорим о Performance. Круглый стол.|Round-table-Talk-about-Performance]] (18 сентября 2018 г.)
+- [Поговорим о Performance. Круглый стол.](Round-table-Talk-about-Performance) (18 сентября 2018 г.)

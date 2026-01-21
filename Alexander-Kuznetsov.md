@@ -12,4 +12,4 @@
 
 ## Доклады
 
-- [[Введение в SignalR|Introduction-to-SignalR]] (3 ноября 2018 г.)
+- [Введение в SignalR](Introduction-to-SignalR) (3 ноября 2018 г.)

@@ -4,9 +4,9 @@
 
 ## Доклады
 
-- [[Сергей Щегрикович|Sergey-Shchegrikovich]] [[«CoreCLR: Brave new world»|Brave-CoreCLR]]
-- [[Sasha Goldshtein|Sasha-Goldshtein]] [[«.NET Garbage Collection Performance Tips»|GC-Tips]]
+- [Сергей Щегрикович](Sergey-Shchegrikovich) «[CoreCLR: Brave new world](Brave-CoreCLR)»
+- [Sasha Goldshtein](Sasha-Goldshtein) «[.NET Garbage Collection Performance Tips](GC-Tips)»
 
 ## Место
 
-Встреча прошла в гостях у конференции [[DotNext]] по адресу: [Санкт-Петербург, площадь Победы, 1](https://yandex.ru/maps/-/CLUmFZ56).
+Встреча прошла в гостях у конференции [DotNext](DotNext) по адресу: [Санкт-Петербург, площадь Победы, 1](https://yandex.ru/maps/-/CLUmFZ56).

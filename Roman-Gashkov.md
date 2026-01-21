@@ -12,4 +12,4 @@
 
 ## Доклады
 
-- [[.NET6: LINQ improvements|NET6-LINQ-Improvements]] (27 января 2022 г.)
+- [.NET6: LINQ improvements](NET6-LINQ-Improvements) (27 января 2022 г.)

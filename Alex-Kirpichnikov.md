@@ -13,4 +13,4 @@
 
 ## Доклады
 
-- [[Восток — правильная телеметрия для микросервисов на .NET|Vostok-Telemetry-for-Microservices-on-NET]] (20 апреля 2018 г.)
+- [Восток — правильная телеметрия для микросервисов на .NET](Vostok-Telemetry-for-Microservices-on-NET) (20 апреля 2018 г.)

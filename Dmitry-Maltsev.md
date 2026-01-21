@@ -12,4 +12,4 @@
 
 ## Доклады
 
-- [[T4 Templates|T4-Templates]] (29 сентября 2022 г.)
+- [T4 Templates](T4-Templates) (29 сентября 2022 г.)

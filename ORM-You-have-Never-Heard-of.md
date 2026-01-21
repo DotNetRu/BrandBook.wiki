@@ -4,5 +4,5 @@
 
 ---
 
-Доклад представил [[Александр Иванов|Alexander-A-Ivanov]] в рамках [[Встречи KrdDotNet №1|KrdDotNet-1]].
+Доклад представил [Александр Иванов](Alexander-A-Ivanov) в рамках [Встречи KrdDotNet №1](KrdDotNet-1).
 

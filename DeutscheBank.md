@@ -8,5 +8,5 @@ Deutsche Bank — крупнейший по числу сотрудников и
 
 ## Встречи
 
-- [[Встреча MskDotNet №10 (25 мая 2017 г.)|MskDotNet-10]]
-- [[Встреча MskDotNet №25 (15 августа 2018 г.)|MskDotNet-25]]
+- [Встреча MskDotNet №10 (25 мая 2017 г.)](MskDotNet-10)
+- [Встреча MskDotNet №25 (15 августа 2018 г.)](MskDotNet-25)

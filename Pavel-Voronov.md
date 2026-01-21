@@ -14,5 +14,5 @@
 
 ## Доклады
 
-- [[DevOps повсюду – От MSI к Docker for Windows|DevOps-Everywhere-from-MSI-to-Docker-for-Windows]] (24 января 2019 г.)
-- [[Осознанная разработка продукта на базе DataOps или от DevOps к DataOps|DevOps-to-DataOps]] (13 мая 2021 г.)
+- [DevOps повсюду – От MSI к Docker for Windows](DevOps-Everywhere-from-MSI-to-Docker-for-Windows) (24 января 2019 г.)
+- [Осознанная разработка продукта на базе DataOps или от DevOps к DataOps](DevOps-to-DataOps) (13 мая 2021 г.)

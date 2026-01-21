@@ -8,7 +8,7 @@
 
 ---
 
-Доклад представил [[Тулеген Кобдиков|Tulegen-Kobdikov]] в рамках [[Встречи SpbDotNet №28|SpbDotNet-28]].
+Доклад представил [Тулеген Кобдиков](Tulegen-Kobdikov) в рамках [Встречи SpbDotNet №28](SpbDotNet-28).
 
 ## Слайды
 

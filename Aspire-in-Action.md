@@ -6,7 +6,7 @@
 
 ---
 
-Доклад представил [[Александр Гольдебаев|Alexander-Goldebaev]] в рамках [[Встречи SpbDotNet №103|SpbDotNet-103]].
+Доклад представил [Александр Гольдебаев](Alexander-Goldebaev) в рамках [Встречи SpbDotNet №103](SpbDotNet-103).
 
 ## Слайды
 

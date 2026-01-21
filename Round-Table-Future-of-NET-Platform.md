@@ -4,5 +4,5 @@
 
 ---
 
-Доклад представили [[Анатолий Кулаков|Anatoly-Kulakov]], [[Станислав Сидристый|Stanislav-Sidristy]], [[Александр Кугушев|Alexander-Kugushev]], [[Валерий Петров|Valery-Petrov]], [[Павел Федотовский|Pavel-Fedotovsky]] и [[Егор Гришечко|Egor-Grishechko]] в рамках [[Встречи SpbDotNet №34|SpbDotNet-34]].
+Доклад представили [Анатолий Кулаков](Anatoly-Kulakov), [Станислав Сидристый](Stanislav-Sidristy), [Александр Кугушев](Alexander-Kugushev), [Валерий Петров](Valery-Petrov), [Павел Федотовский](Pavel-Fedotovsky) и [Егор Гришечко](Egor-Grishechko) в рамках [Встречи SpbDotNet №34](SpbDotNet-34).
 

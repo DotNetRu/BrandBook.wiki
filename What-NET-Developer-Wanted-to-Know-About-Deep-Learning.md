@@ -6,7 +6,7 @@
 
 ---
 
-Доклад представил [[Дмитрий Сошников|Dmitry-Soshnikov]] в рамках [[Встречи MskDotNet №44|MskDotNet-44]].
+Доклад представил [Дмитрий Сошников](Dmitry-Soshnikov) в рамках [Встречи MskDotNet №44](MskDotNet-44).
 
 ## Видео
 

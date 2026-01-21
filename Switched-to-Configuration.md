@@ -4,7 +4,7 @@
 
 ---
 
-Доклад представил [[Андрей Рягузов|Andrey-Ryaguzov]] в рамках [[Встречи SpbDotNet №96|SpbDotNet-96]].
+Доклад представил [Андрей Рягузов](Andrey-Ryaguzov) в рамках [Встречи SpbDotNet №96](SpbDotNet-96).
 
 ## Слайды
 

@@ -4,7 +4,7 @@
 
 ---
 
-Доклад представили [[Роман Неволин|Roman-Nevolin]] и [[Дмитрий Нестерук|Dmitri-Nesteruk]] в рамках [[Встречи SpbDotNet №14|SpbDotNet-14]].
+Доклад представили [Роман Неволин](Roman-Nevolin) и [Дмитрий Нестерук](Dmitri-Nesteruk) в рамках [Встречи SpbDotNet №14](SpbDotNet-14).
 
 ## Видео
 

@@ -4,7 +4,7 @@
 
 ---
 
-Доклад представил [[Павел Притчин|Pavel-Pritchin]] в рамках [[Встречи MskDotNet №9|MskDotNet-9]].
+Доклад представил [Павел Притчин](Pavel-Pritchin) в рамках [Встречи MskDotNet №9](MskDotNet-9).
 
 ## Слайды
 

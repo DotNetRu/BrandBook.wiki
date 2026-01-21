@@ -8,7 +8,7 @@
 
 ---
 
-Доклад представил [[Загир Акназаров|Zagir-Aknazarov]] в рамках [[Встречи NskDotNet №1|NskDotNet-1]].
+Доклад представил [Загир Акназаров](Zagir-Aknazarov) в рамках [Встречи NskDotNet №1](NskDotNet-1).
 
 ## Слайды
 

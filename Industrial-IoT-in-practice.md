@@ -4,7 +4,7 @@
 
 ---
 
-Доклад представил [[Пётр Тимошевский|Peter-Timoshevsky]] в рамках [[Встречи MskDotNet №8|MskDotNet-8]].
+Доклад представил [Пётр Тимошевский](Peter-Timoshevsky) в рамках [Встречи MskDotNet №8](MskDotNet-8).
 
 ## Слайды
 

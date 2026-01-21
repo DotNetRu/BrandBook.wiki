@@ -4,7 +4,7 @@
 
 ---
 
-Доклад представил [[Александр Мурзаев|Alexander-Murzaev]] в рамках [[Встречи PnzDotNet №2|PnzDotNet-2]].
+Доклад представил [Александр Мурзаев](Alexander-Murzaev) в рамках [Встречи PnzDotNet №2](PnzDotNet-2).
 
 ## Слайды
 

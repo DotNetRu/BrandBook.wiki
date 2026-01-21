@@ -14,4 +14,4 @@ Adam is a software engineer focused on performance and reliability. He has spent
 
 ## Доклады
 
-- [[State of the .NET Performance|State-of-the-NET-Performance]] (7 декабря 2016 г.)
+- [State of the .NET Performance](State-of-the-NET-Performance) (7 декабря 2016 г.)

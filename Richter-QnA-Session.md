@@ -4,7 +4,7 @@ Q&A session with Jeffrey Richter
 
 ---
 
-Доклад представил [[Jeffrey Richter|Jeffrey-Richter]] в рамках [[Встречи SpbDotNet №37|SpbDotNet-37]].
+Доклад представил [Jeffrey Richter](Jeffrey-Richter) в рамках [Встречи SpbDotNet №37](SpbDotNet-37).
 
 ## Видео
 

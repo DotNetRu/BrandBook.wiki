@@ -14,7 +14,7 @@
 
 ## Доклады
 
-- [[Версионирование API|API-Versioning]] (24 мая 2018 г.)
-- [[Практики CI/CD и их место в современной IT культуре|CI-CD-Practices-in-Modern-IT-Culture]] (6 декабря 2018 г.)
-- [[Разворачиваем ASP.NET Core приложение в Kubernetes|Deploy-ASP-NET-Core-Application-to-Kubernetes]] (27 июня 2019 г.)
-- [[Message based подход в распределённых системах|Message-Based-Approach-in-Distributed-Systems]] (12 августа 2021 г.)
+- [Версионирование API](API-Versioning) (24 мая 2018 г.)
+- [Практики CI/CD и их место в современной IT культуре](CI-CD-Practices-in-Modern-IT-Culture) (6 декабря 2018 г.)
+- [Разворачиваем ASP.NET Core приложение в Kubernetes](Deploy-ASP-NET-Core-Application-to-Kubernetes) (27 июня 2019 г.)
+- [Message based подход в распределённых системах](Message-Based-Approach-in-Distributed-Systems) (12 августа 2021 г.)

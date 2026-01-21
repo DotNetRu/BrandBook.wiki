@@ -4,9 +4,9 @@
 
 ## Доклады
 
-- [[Елена Щелкунова|Elena-Shchelkunova]] [[«Сложность алгоритмов»|Algorithm-Complexity]]
-- [[Роман Булдыгин|Roman-Bulygin]] [[«Дроны и .NET»|Drones-and-DotNet]]
+- [Елена Щелкунова](Elena-Shchelkunova) «[Сложность алгоритмов](Algorithm-Complexity)»
+- [Роман Булдыгин](Roman-Bulygin) «[Дроны и .NET](Drones-and-DotNet)»
 
 ## Место
 
-Встреча прошла в гостях у конференции [[Ozon]], [[DotNext]] по адресу: [Санкт-Петербург, Херсонская ул., 12-14, офис Ozon, 6 этаж](https://yandex.ru/maps/-/CDbmAQmp).
+Встреча прошла в гостях у конференции [Ozon](Ozon), [DotNext](DotNext) по адресу: [Санкт-Петербург, Херсонская ул., 12-14, офис Ozon, 6 этаж](https://yandex.ru/maps/-/CDbmAQmp).

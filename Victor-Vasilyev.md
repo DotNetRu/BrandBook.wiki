@@ -8,4 +8,4 @@
 
 ## Доклады
 
-- [[Подходы и практики применяемые при построении высоконагруженных распределенных систем|Approaches-and-practices-in-highly-loaded-distributed-systems]] (19 декабря 2017 г.)
+- [Подходы и практики применяемые при построении высоконагруженных распределенных систем](Approaches-and-practices-in-highly-loaded-distributed-systems) (19 декабря 2017 г.)

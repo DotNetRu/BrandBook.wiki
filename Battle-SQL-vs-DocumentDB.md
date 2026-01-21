@@ -5,7 +5,7 @@
 
 ---
 
-Доклад представили [[Николай Молчанов|Nikolay-Molchanov]] и [[Дмитрий Елисеев|Dmitry-Eliseev]] в рамках [[Встречи SpbDotNet №51|SpbDotNet-51]].
+Доклад представили [Николай Молчанов](Nikolay-Molchanov) и [Дмитрий Елисеев](Dmitry-Eliseev) в рамках [Встречи SpbDotNet №51](SpbDotNet-51).
 
 ## Демо
 

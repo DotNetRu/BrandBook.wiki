@@ -13,4 +13,4 @@
 
 ## Доклады
 
-- [[Как Unity захватывает Enterprise рынок сегодня?|Unity-Enterprise-Market]] (27 мая 2021 г.)
+- [Как Unity захватывает Enterprise рынок сегодня?](Unity-Enterprise-Market) (27 мая 2021 г.)

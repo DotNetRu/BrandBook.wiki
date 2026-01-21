@@ -13,4 +13,4 @@
 
 ## Доклады
 
-- [[Знакомство с Docker|Introduction-to-Docker]] (25 сентября 2018 г.)
+- [Знакомство с Docker](Introduction-to-Docker) (25 сентября 2018 г.)

@@ -4,7 +4,7 @@
 
 ---
 
-Доклад представил [[Константин Густов|Konstantin-Gustov]] в рамках [[Встречи MskDotNet №26|MskDotNet-26]].
+Доклад представил [Константин Густов](Konstantin-Gustov) в рамках [Встречи MskDotNet №26](MskDotNet-26).
 
 ## Слайды
 

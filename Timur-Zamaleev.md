@@ -8,4 +8,4 @@
 
 ## Доклады
 
-- [[Инструментарий ASP.NET Core|ASP-NET-Core-Tools]] (17 мая 2018 г.)
+- [Инструментарий ASP.NET Core](ASP-NET-Core-Tools) (17 мая 2018 г.)

@@ -4,7 +4,7 @@
 
 ---
 
-Доклад представил [[Слава Бобик|Vyacheslav-Bobik]] в рамках [[Встречи SpbDotNet №26|SpbDotNet-26]].
+Доклад представил [Слава Бобик](Vyacheslav-Bobik) в рамках [Встречи SpbDotNet №26](SpbDotNet-26).
 
 ## Слайды
 

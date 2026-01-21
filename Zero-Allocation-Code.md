@@ -6,7 +6,7 @@
 
 ---
 
-Доклад представил [[Станислав Сидристый|Stanislav-Sidristy]] в рамках [[Встречи SpbDotNet №65|SpbDotNet-65]].
+Доклад представил [Станислав Сидристый](Stanislav-Sidristy) в рамках [Встречи SpbDotNet №65](SpbDotNet-65).
 
 ## Слайды
 

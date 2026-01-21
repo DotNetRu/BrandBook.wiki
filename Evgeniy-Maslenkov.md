@@ -8,4 +8,4 @@
 
 ## Доклады
 
-- [[Vibe coding live|Vibe-Coding]] (29 мая 2025 г.)
+- [Vibe coding live](Vibe-Coding) (29 мая 2025 г.)

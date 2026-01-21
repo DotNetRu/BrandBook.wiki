@@ -13,7 +13,7 @@
 
 ## Доклады
 
-- [[Сервер для многопользовательской игры на .NET Core под Linux|Multiplayer-game-server-NET-Core-Linux]] (28 февраля 2018 г.)
-- [[Магия Dapper + Oracle|Magic-of-Dapper-plus-Oracle]] (3 ноября 2018 г.)
-- [[Практика принятия и применения Coding сonventions в разработке|Coding-conventions-practice]] (25 июня 2019 г.)
-- [[Круглый стол о найме разработчиков |Round-table-hiring-developers]] (25 июня 2019 г.)
+- [Сервер для многопользовательской игры на .NET Core под Linux](Multiplayer-game-server-NET-Core-Linux) (28 февраля 2018 г.)
+- [Магия Dapper + Oracle](Magic-of-Dapper-plus-Oracle) (3 ноября 2018 г.)
+- [Практика принятия и применения Coding сonventions в разработке](Coding-conventions-practice) (25 июня 2019 г.)
+- [Круглый стол о найме разработчиков ](Round-table-hiring-developers) (25 июня 2019 г.)

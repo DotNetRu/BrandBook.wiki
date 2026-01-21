@@ -8,4 +8,4 @@ http://unionbar.ru/
 
 ## Встречи
 
-- [[Встреча SpbDotNet №57 (30 января 2020 г.)|SpbDotNet-57]]
+- [Встреча SpbDotNet №57 (30 января 2020 г.)](SpbDotNet-57)

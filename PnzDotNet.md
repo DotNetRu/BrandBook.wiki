@@ -2,10 +2,10 @@
 
 ## Встречи
 
-- [[Встреча PnzDotNet №2 (5 декабря 2019 г.)|PnzDotNet-2]]: _[[Александр Мурзаев|Alexander-Murzaev]]_
-- [[Встреча PnzDotNet №1 (28 августа 2019 г.)|PnzDotNet-1]]: _[[Илья Зимин|Ilya-Zimin]]_, _[[Михаил Щербаков|Mikhail-Shcherbakov]]_
+- [Встреча PnzDotNet №2 (5 декабря 2019 г.)](PnzDotNet-2): _[Александр Мурзаев](Alexander-Murzaev)_
+- [Встреча PnzDotNet №1 (28 августа 2019 г.)](PnzDotNet-1): _[Илья Зимин](Ilya-Zimin)_, _[Михаил Щербаков](Mikhail-Shcherbakov)_
 
 ## Друзья
 
-- [[Моё дело|MoeDelo]]
-- [[Smartway|Smartway]]
+[- Моё дело](MoeDelo)
+[- Smartway](Smartway)

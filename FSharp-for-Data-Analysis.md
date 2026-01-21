@@ -4,7 +4,7 @@
 
 ---
 
-Доклад представил [[Артём Акуляков|Artem-Akulakov]] в рамках [[Встречи KryDotNet №1|KryDotNet-1]].
+Доклад представил [Артём Акуляков](Artem-Akulakov) в рамках [Встречи KryDotNet №1](KryDotNet-1).
 
 ## Демо
 

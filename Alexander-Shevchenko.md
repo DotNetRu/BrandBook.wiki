@@ -8,4 +8,4 @@ Senior Software Engineer. Большую часть своей карьеры п
 
 ## Доклады
 
-- [[C# 8: Indices and Ranges|CSharp-8-Indices-and-Ranges]] (18 апреля 2019 г.)
+- [C# 8: Indices and Ranges](CSharp-8-Indices-and-Ranges) (18 апреля 2019 г.)

@@ -4,7 +4,7 @@
 
 ---
 
-Доклад представил [[Александр Егорченков|Alexander-Egorchenkov]] в рамках [[Launch of .NET 7|SpbDotNet-86]].
+Доклад представил [Александр Егорченков](Alexander-Egorchenkov) в рамках [Launch of .NET 7](SpbDotNet-86).
 
 ## Слайды
 

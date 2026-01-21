@@ -4,7 +4,7 @@
 
 ---
 
-Доклад представил [[Антон Черняев|Anton-Chernyaev]] в рамках [[Встречи SpbDotNet №104|SpbDotNet-104]].
+Доклад представил [Антон Черняев](Anton-Chernyaev) в рамках [Встречи SpbDotNet №104](SpbDotNet-104).
 
 ## Слайды
 

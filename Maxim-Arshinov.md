@@ -12,5 +12,5 @@
 
 ## Доклады
 
-- [[Деревья выражений в enterprise-разработке|Expression-Trees-in-Enterprise-Development]] (17 мая 2018 г.)
-- [[Круглый стол. Польза и вред прототипирования|Round-Table-Pros-and-Cons-Prototyping]] (19 ноября 2020 г.)
+- [Деревья выражений в enterprise-разработке](Expression-Trees-in-Enterprise-Development) (17 мая 2018 г.)
+- [Круглый стол. Польза и вред прототипирования](Round-Table-Pros-and-Cons-Prototyping) (19 ноября 2020 г.)

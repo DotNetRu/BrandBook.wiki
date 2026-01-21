@@ -4,7 +4,7 @@
 
 ---
 
-Доклад представил [[Александр Саитов|Alexander-Saitov]] в рамках [[Встречи SarDotNet №1|SarDotNet-1]].
+Доклад представил [Александр Саитов](Alexander-Saitov) в рамках [Встречи SarDotNet №1](SarDotNet-1).
 
 ## Слайды
 

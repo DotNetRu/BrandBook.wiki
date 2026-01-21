@@ -4,7 +4,7 @@
 
 ---
 
-Доклад представил [[Михаил Селиверстов|Mikhail-Seliverstov]] в рамках [[Встречи SpbDotNet №63|SpbDotNet-63]].
+Доклад представил [Михаил Селиверстов](Mikhail-Seliverstov) в рамках [Встречи SpbDotNet №63](SpbDotNet-63).
 
 ## Слайды
 

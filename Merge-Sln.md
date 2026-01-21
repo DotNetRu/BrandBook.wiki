@@ -6,7 +6,7 @@
 
 ---
 
-Доклад представил [[Дмитрий Бабушкин|Dmitry-Babushkin]] в рамках [[Встречи SpbDotNet №61|SpbDotNet-61]].
+Доклад представил [Дмитрий Бабушкин](Dmitry-Babushkin) в рамках [Встречи SpbDotNet №61](SpbDotNet-61).
 
 ## Слайды
 

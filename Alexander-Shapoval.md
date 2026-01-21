@@ -13,4 +13,4 @@
 
 ## Доклады
 
-- [[Контейнеры Windows в Microsoft Azure и on-premise|Windows-Containers]] (3 декабря 2016 г.)
+- [Контейнеры Windows в Microsoft Azure и on-premise](Windows-Containers) (3 декабря 2016 г.)

@@ -8,4 +8,4 @@
 
 ## Доклады
 
-- [[.NET Интерактивно — Polyglot Notebooks|DotNet-Interactive-Polyglot-Notebooks]] (16 февраля 2023 г.)
+- [.NET Интерактивно — Polyglot Notebooks](DotNet-Interactive-Polyglot-Notebooks) (16 февраля 2023 г.)

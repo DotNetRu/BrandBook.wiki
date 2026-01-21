@@ -4,7 +4,7 @@
 
 ---
 
-Доклад представил [[Николай Гущарин|Nikolay-Gushcharin]] в рамках [[Launch of .NET 7|SpbDotNet-86]].
+Доклад представил [Николай Гущарин](Nikolay-Gushcharin) в рамках [Launch of .NET 7](SpbDotNet-86).
 
 ## Слайды
 

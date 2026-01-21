@@ -12,4 +12,4 @@ Sasha Goldshtein is a Software Engineer at Google Research. He works on practica
 
 ## Доклады
 
-- [[.NET Garbage Collection Performance Tips|GC-Tips]] (2 июня 2016 г.)
+- [.NET Garbage Collection Performance Tips](GC-Tips) (2 июня 2016 г.)

@@ -4,8 +4,8 @@
 
 ## Доклады
 
-- [[Константин Васильев|Konstantin-Vasiliev]] [[«Fody против рутины»|Fody-vs-Routine]]
+- [Константин Васильев](Konstantin-Vasiliev) «[Fody против рутины](Fody-vs-Routine)»
 
 ## Место
 
-Встреча прошла в гостях у компании [[Pilot]] по адресу: [Красноярск, Аэровокзальная, 10](https://yandex.ru/maps/-/CBaLjSvrkB).
+Встреча прошла в гостях у компании [Pilot](Pilot) по адресу: [Красноярск, Аэровокзальная, 10](https://yandex.ru/maps/-/CBaLjSvrkB).

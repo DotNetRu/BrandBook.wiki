@@ -4,7 +4,7 @@
 
 ---
 
-Доклад представил [[Никита Цуканов|Nikita-Tsukanov]] в рамках [[Встречи MskDotNet №26|MskDotNet-26]].
+Доклад представил [Никита Цуканов](Nikita-Tsukanov) в рамках [Встречи MskDotNet №26](MskDotNet-26).
 
 ## Слайды
 

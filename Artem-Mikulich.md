@@ -14,4 +14,4 @@
 
 ## Доклады
 
-- [[Как интегрироваться с (не-)надёжным third-party API при помощи Polly|Integrate-Unreliable-API-using-Polly]] (23 июля 2020 г.)
+- [Как интегрироваться с (не-)надёжным third-party API при помощи Polly](Integrate-Unreliable-API-using-Polly) (23 июля 2020 г.)

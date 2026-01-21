@@ -6,5 +6,5 @@
 
 ---
 
-Доклад представил [[Максим Рогожников|Maxim-Rogozhnikov]] в рамках [[Встречи SpbDotNet №111|SpbDotNet-111]].
+Доклад представил [Максим Рогожников](Maxim-Rogozhnikov) в рамках [Встречи SpbDotNet №111](SpbDotNet-111).
 

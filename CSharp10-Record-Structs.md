@@ -4,7 +4,7 @@
 
 ---
 
-Доклад представил [[Илья Шипунов|Ilya-Shipunov]] в рамках [[Launch of .NET 6|SpbDotNet-80]].
+Доклад представил [Илья Шипунов](Ilya-Shipunov) в рамках [Launch of .NET 6](SpbDotNet-80).
 
 ## Слайды
 

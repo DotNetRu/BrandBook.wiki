@@ -12,5 +12,5 @@
 
 ## Доклады
 
-- [[Простая архитектура|Simple-Architecture]] (8 июня 2023 г.)
-- [[С# 12: Primary constructors|Primary-Constructors-in-CSharp-12]] (29 февраля 2024 г.)
+- [Простая архитектура](Simple-Architecture) (8 июня 2023 г.)
+- [С# 12: Primary constructors](Primary-Constructors-in-CSharp-12) (29 февраля 2024 г.)

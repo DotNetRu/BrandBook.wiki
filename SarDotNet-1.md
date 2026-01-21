@@ -4,10 +4,10 @@
 
 ## Доклады
 
-- [[Сергей Лёвкин|Sergey-Levkin]] [[«Технологии Microsoft для актуальных трендов»|Microsoft-Technologies-Current-Trends]]
-- [[Александр Саитов|Alexander-Saitov]] [[«Основы профилирования и оптимизации приложений в .NET»|Basics-of-Profiling-and-Optimizing]]
-- [[Дмитрий Верескун|Dmitry-Vereskun]] [[«Синтаксический сахар C#»|CSharp-Syntactic-Sugar]]
+- [Сергей Лёвкин](Sergey-Levkin) «[Технологии Microsoft для актуальных трендов](Microsoft-Technologies-Current-Trends)»
+- [Александр Саитов](Alexander-Saitov) «[Основы профилирования и оптимизации приложений в .NET](Basics-of-Profiling-and-Optimizing)»
+- [Дмитрий Верескун](Dmitry-Vereskun) «[Синтаксический сахар C#](CSharp-Syntactic-Sugar)»
 
 ## Место
 
-Встреча прошла в гостях у компании [[EPAM]] по адресу: [Саратов, проспект Кирова, д. 11, КЦ «Пионер» (малый зал)](https://yandex.ru/maps/-/CBU2FMevPA).
+Встреча прошла в гостях у компании [EPAM](EPAM) по адресу: [Саратов, проспект Кирова, д. 11, КЦ «Пионер» (малый зал)](https://yandex.ru/maps/-/CBU2FMevPA).

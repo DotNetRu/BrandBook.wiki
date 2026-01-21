@@ -4,7 +4,7 @@
 
 ---
 
-Доклад представил [[Александр Шевченко|Alexander-Shevchenko]] в рамках [[Встречи SpbDotNet №44|SpbDotNet-44]].
+Доклад представил [Александр Шевченко](Alexander-Shevchenko) в рамках [Встречи SpbDotNet №44](SpbDotNet-44).
 
 ## Слайды
 

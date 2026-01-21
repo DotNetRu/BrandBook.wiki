@@ -4,7 +4,7 @@
 
 ---
 
-Доклад представил [[Татьяна Ёлкина|Tatyana-Yolkina]] в рамках [[Встречи MskDotNet №17|MskDotNet-17]].
+Доклад представил [Татьяна Ёлкина](Tatyana-Yolkina) в рамках [Встречи MskDotNet №17](MskDotNet-17).
 
 ## Слайды
 

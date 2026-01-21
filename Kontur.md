@@ -8,10 +8,10 @@ https://tech.kontur.ru
 
 ## Встречи
 
-- [[Встреча SpbDotNet №30 (20 апреля 2018 г.)|SpbDotNet-30]]
-- [[Встреча EkbDotNet №1 (28 ноября 2019 г.)|EkbDotNet-1]]
-- [[Встреча SpbDotNet №67 (8 апреля 2021 г.)|SpbDotNet-67]]
-- [[Встреча SpbDotNet №68 (14 апреля 2021 г.)|SpbDotNet-68]]
-- [[Launch of .NET 6 (27 января 2022 г.)|SpbDotNet-80]]
-- [[Встреча SpbDotNet №109 (18 апреля 2025 г.)|SpbDotNet-109]]
-- [[Встреча SpbDotNet №111 (16 сентября 2025 г.)|SpbDotNet-111]]
+- [Встреча SpbDotNet №30 (20 апреля 2018 г.)](SpbDotNet-30)
+- [Встреча EkbDotNet №1 (28 ноября 2019 г.)](EkbDotNet-1)
+- [Встреча SpbDotNet №67 (8 апреля 2021 г.)](SpbDotNet-67)
+- [Встреча SpbDotNet №68 (14 апреля 2021 г.)](SpbDotNet-68)
+- [Launch of .NET 6 (27 января 2022 г.)](SpbDotNet-80)
+- [Встреча SpbDotNet №109 (18 апреля 2025 г.)](SpbDotNet-109)
+- [Встреча SpbDotNet №111 (16 сентября 2025 г.)](SpbDotNet-111)

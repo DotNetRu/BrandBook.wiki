@@ -2,7 +2,7 @@
 
 ## Встречи
 
-- [[Встреча KrdDotNet №1 (3 октября 2019 г.)|KrdDotNet-1]]: _[[Александр Иванов|Alexander-A-Ivanov]]_, _[[Дмитрий Елисеев|Dmitry-Eliseev]]_
+- [Встреча KrdDotNet №1 (3 октября 2019 г.)](KrdDotNet-1): _[Александр Иванов](Alexander-A-Ivanov)_, _[Дмитрий Елисеев](Dmitry-Eliseev)_
 
 ## Друзья
 

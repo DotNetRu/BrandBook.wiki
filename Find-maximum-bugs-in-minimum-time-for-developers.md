@@ -4,7 +4,7 @@
 
 ---
 
-Доклад представил [[Николай Москаленко|Nikolay-Moskalenko]] в рамках [[Октябрьский OmsFullStack Meetup|OmsDotNet-5]].
+Доклад представил [Николай Москаленко](Nikolay-Moskalenko) в рамках [Октябрьский OmsFullStack Meetup](OmsDotNet-5).
 
 ## Слайды
 

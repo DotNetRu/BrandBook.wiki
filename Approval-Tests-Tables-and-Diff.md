@@ -4,7 +4,7 @@
 
 ---
 
-Доклад представил [[Константин Финагин|Konstantin-Finagin]] в рамках [[Встречи SpbDotNet №110|SpbDotNet-110]].
+Доклад представил [Константин Финагин](Konstantin-Finagin) в рамках [Встречи SpbDotNet №110](SpbDotNet-110).
 
 ## Демо
 

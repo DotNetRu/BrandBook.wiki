@@ -12,4 +12,4 @@ Team lead, Senior .NET/Azure Developer
 
 ## Доклады
 
-- [[Entity Framework 7 interceptors: что такое и с чем едят?|EF-7-Interceptors]] (16 февраля 2023 г.)
+- [Entity Framework 7 interceptors: что такое и с чем едят?](EF-7-Interceptors) (16 февраля 2023 г.)

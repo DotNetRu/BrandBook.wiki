@@ -4,7 +4,7 @@
 
 ---
 
-Доклад представил [[Виталий Езепчук|Vitaliy-Ezepchuk]] в рамках [[Встречи MskDotNet №28|MskDotNet-28]].
+Доклад представил [Виталий Езепчук](Vitaliy-Ezepchuk) в рамках [Встречи MskDotNet №28](MskDotNet-28).
 
 ## Слайды
 

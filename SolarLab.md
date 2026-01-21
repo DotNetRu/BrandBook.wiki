@@ -8,5 +8,6 @@ https://solarlab.ru
 
 ## Встречи
 
-- [[Встреча SevDotNet №1 (29 мая 2025 г.)|SevDotNet-1]]
-- [[Встреча SevDotNet №2 (29 августа 2025 г.)|SevDotNet-2]]
+- [Встреча SevDotNet №1 (29 мая 2025 г.)](SevDotNet-1)
+- [Встреча SevDotNet №2 (29 августа 2025 г.)](SevDotNet-2)
+- [Встреча SevDotNet №3 (21 ноября 2025 г.)](SevDotNet-3)

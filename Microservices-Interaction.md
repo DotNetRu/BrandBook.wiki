@@ -4,7 +4,7 @@
 
 ---
 
-Доклад представил [[Алексей Андреев|Alexey-Andreev]] в рамках [[Встречи SevDotNet №2|SevDotNet-2]].
+Доклад представил [Алексей Андреев](Alexey-Andreev) в рамках [Встречи SevDotNet №2](SevDotNet-2).
 
 ## Слайды
 

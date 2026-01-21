@@ -12,4 +12,4 @@
 
 ## Доклады
 
-- [[Performance improvements of .NET 5 GC|Performance-Improvements-of-NET5-GC]] (28 января 2021 г.)
+- [Performance improvements of .NET 5 GC](Performance-Improvements-of-NET5-GC) (28 января 2021 г.)

@@ -4,7 +4,7 @@
 
 ---
 
-Доклад представили [[Елизавета Голенок|Elizabeth-Holenok]] и [[Кирилл Маурин|Kirill-Maurin]] в рамках [[Встречи MskDotNet №50|MskDotNet-50]].
+Доклад представили [Елизавета Голенок](Elizabeth-Holenok) и [Кирилл Маурин](Kirill-Maurin) в рамках [Встречи MskDotNet №50](MskDotNet-50).
 
 ## Видео
 

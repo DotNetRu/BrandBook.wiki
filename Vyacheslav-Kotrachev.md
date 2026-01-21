@@ -12,4 +12,4 @@
 
 ## Доклады
 
-- [[Data Science в Life Sciences|Data-Science-in-Life-Sciences]] (6 декабря 2018 г.)
+- [Data Science в Life Sciences](Data-Science-in-Life-Sciences) (6 декабря 2018 г.)

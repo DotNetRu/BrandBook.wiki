@@ -4,7 +4,7 @@ Pattern Matching и с чем его едят. Пройдёмся по исто�
 
 ---
 
-Доклад представил [[Кирилл Полетаев|Kirill-Poletaev]] в рамках [[Встречи SpbDotNet №44|SpbDotNet-44]].
+Доклад представил [Кирилл Полетаев](Kirill-Poletaev) в рамках [Встречи SpbDotNet №44](SpbDotNet-44).
 
 ## Слайды
 

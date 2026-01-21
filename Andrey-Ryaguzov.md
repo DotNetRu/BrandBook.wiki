@@ -8,4 +8,4 @@
 
 ## Доклады
 
-- [[Как мы перешли на Microsoft.Extensions.Configuration и стало хорошо|Switched-to-Configuration]] (11 апреля 2024 г.)
+- [Как мы перешли на Microsoft.Extensions.Configuration и стало хорошо](Switched-to-Configuration) (11 апреля 2024 г.)

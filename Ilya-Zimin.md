@@ -8,4 +8,4 @@ C# разработчик. Интересы: Software development и всё чт
 
 ## Доклады
 
-- [[Аккуратно трогаем BitMap индексы|Touch-BitMap-Indexes]] (28 августа 2019 г.)
+- [Аккуратно трогаем BitMap индексы](Touch-BitMap-Indexes) (28 августа 2019 г.)

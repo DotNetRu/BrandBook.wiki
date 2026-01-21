@@ -4,7 +4,7 @@
 
 ---
 
-Доклад представил [[Вячеслав Михайлов|Vyacheslav-Mikhaylov]] в рамках [[Встречи SpbDotNet №8|SpbDotNet-8]].
+Доклад представил [Вячеслав Михайлов](Vyacheslav-Mikhaylov) в рамках [Встречи SpbDotNet №8](SpbDotNet-8).
 
 ## Слайды
 

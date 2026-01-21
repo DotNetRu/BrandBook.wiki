@@ -4,7 +4,7 @@
 
 ---
 
-Доклад представил [[Александр Лобашев|Alexander-Lobachev]] в рамках [[Октябрьский OmsFullStack Meetup|OmsDotNet-5]].
+Доклад представил [Александр Лобашев](Alexander-Lobachev) в рамках [Октябрьский OmsFullStack Meetup](OmsDotNet-5).
 
 ## Видео
 

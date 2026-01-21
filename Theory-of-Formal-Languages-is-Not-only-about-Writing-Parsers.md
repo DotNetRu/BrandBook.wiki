@@ -4,7 +4,7 @@
 
 ---
 
-Доклад представил [[Семён Григорьев|Semyon-Grigoriev]] в рамках [[Встречи SpbDotNet №28|SpbDotNet-28]].
+Доклад представил [Семён Григорьев](Semyon-Grigoriev) в рамках [Встречи SpbDotNet №28](SpbDotNet-28).
 
 ## Слайды
 

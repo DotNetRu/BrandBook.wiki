@@ -4,7 +4,7 @@
 
 ---
 
-Доклад представили [[Роман Неволин|Roman-Nevolin]], [[Кирилл Ветчинкин|Kirill-Vetchinkin]], [[Яков Повар|Yakov-Povar]], [[Сергей Огородников|Sergey-Ogorodnikov]] и [[Евгений Пешков|Evgeniy-A-Peshkov]] в рамках [[Встречи MskDotNet №45|MskDotNet-45]].
+Доклад представили [Роман Неволин](Roman-Nevolin), [Кирилл Ветчинкин](Kirill-Vetchinkin), [Яков Повар](Yakov-Povar), [Сергей Огородников](Sergey-Ogorodnikov) и [Евгений Пешков](Evgeniy-A-Peshkov) в рамках [Встречи MskDotNet №45](MskDotNet-45).
 
 ## Видео
 

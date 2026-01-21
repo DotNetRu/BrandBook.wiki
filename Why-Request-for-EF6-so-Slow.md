@@ -4,7 +4,7 @@
 
 ---
 
-Доклад представил [[Алексей Капустяненко|Alex-Kapustyanenko]] в рамках [[Встречи SamDotNet №1|SamDotNet-1]].
+Доклад представил [Алексей Капустяненко](Alex-Kapustyanenko) в рамках [Встречи SamDotNet №1](SamDotNet-1).
 
 ## Слайды
 

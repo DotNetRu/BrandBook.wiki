@@ -8,4 +8,4 @@
 
 ## Доклады
 
-- [[Компонентные тесты как способ написания приемочных тестов микросервисов|Component-Tests-as-Acceptance-Tests-for-Microservices]] (27 февраля 2020 г.)
+- [Компонентные тесты как способ написания приемочных тестов микросервисов](Component-Tests-as-Acceptance-Tests-for-Microservices) (27 февраля 2020 г.)

@@ -4,7 +4,7 @@
 
 ---
 
-Доклад представил [[Владимир Зарубин|Vladimir-Zarubin]] в рамках [[Встречи OmsDotNet №3|OmsDotNet-3]].
+Доклад представил [Владимир Зарубин](Vladimir-Zarubin) в рамках [Встречи OmsDotNet №3](OmsDotNet-3).
 
 ## Слайды
 

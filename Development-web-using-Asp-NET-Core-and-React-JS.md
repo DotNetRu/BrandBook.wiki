@@ -6,7 +6,7 @@
 
 ---
 
-Доклад представил [[Дмитрий Тежельников|Dmitry-Tezhelnikov]] в рамках [[Встречи MskDotNet №10|MskDotNet-10]].
+Доклад представил [Дмитрий Тежельников](Dmitry-Tezhelnikov) в рамках [Встречи MskDotNet №10](MskDotNet-10).
 
 ## Слайды
 

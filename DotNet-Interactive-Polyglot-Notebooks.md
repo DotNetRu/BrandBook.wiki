@@ -4,7 +4,7 @@
 
 ---
 
-Доклад представил [[Антон Шевченко|Anton-Shevchenko]] в рамках [[Launch of .NET 7|SpbDotNet-86]].
+Доклад представил [Антон Шевченко](Anton-Shevchenko) в рамках [Launch of .NET 7](SpbDotNet-86).
 
 ## Слайды
 

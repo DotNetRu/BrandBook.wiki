@@ -4,7 +4,7 @@
 
 ---
 
-Доклад представил [[Рустам Шехмаметьев|Rustam-Shekhmametyev]] в рамках [[Встречи SarDotNet №4|SarDotNet-4]].
+Доклад представил [Рустам Шехмаметьев](Rustam-Shekhmametyev) в рамках [Встречи SarDotNet №4](SarDotNet-4).
 
 ## Слайды
 

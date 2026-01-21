@@ -8,4 +8,4 @@
 
 ## Доклады
 
-- [[Тонкости асинхронного программирования в ASP.NET Core. Плохие и хорошие примеры на практике в микросервисах|Finer-points-of-asynchronous-programming-in-ASP-NET-Core]] (31 января 2019 г.)
+- [Тонкости асинхронного программирования в ASP.NET Core. Плохие и хорошие примеры на практике в микросервисах](Finer-points-of-asynchronous-programming-in-ASP-NET-Core) (31 января 2019 г.)

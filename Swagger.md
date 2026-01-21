@@ -9,7 +9,7 @@
 
 ---
 
-Доклад представил [[Павел Федотовский|Pavel-Fedotovsky]] в рамках [[Встречи SpbDotNet №20|SpbDotNet-20]].
+Доклад представил [Павел Федотовский](Pavel-Fedotovsky) в рамках [Встречи SpbDotNet №20](SpbDotNet-20).
 
 ## Слайды
 

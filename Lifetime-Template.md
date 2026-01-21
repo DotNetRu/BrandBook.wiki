@@ -4,7 +4,7 @@
 
 ---
 
-Доклад представил [[Станислав Сидристый|Stanislav-Sidristy]] в рамках [[Встречи SpbDotNet №25|SpbDotNet-25]].
+Доклад представил [Станислав Сидристый](Stanislav-Sidristy) в рамках [Встречи SpbDotNet №25](SpbDotNet-25).
 
 ## Демо
 

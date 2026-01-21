@@ -4,7 +4,7 @@
 
 ---
 
-Доклад представил [[Иван Черкасов|Ivan-Cherkasov]] в рамках [[Встречи SpbDotNet №64|SpbDotNet-64]].
+Доклад представил [Иван Черкасов](Ivan-Cherkasov) в рамках [Встречи SpbDotNet №64](SpbDotNet-64).
 
 ## Слайды
 

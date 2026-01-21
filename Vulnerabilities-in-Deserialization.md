@@ -8,7 +8,7 @@
 
 ---
 
-Доклад представил [[Михаил Щербаков|Mikhail-Shcherbakov]] в рамках [[Встречи PnzDotNet №1|PnzDotNet-1]].
+Доклад представил [Михаил Щербаков](Mikhail-Shcherbakov) в рамках [Встречи PnzDotNet №1](PnzDotNet-1).
 
 ## Слайды
 

@@ -4,7 +4,7 @@
 
 ---
 
-Доклад представил [[Елизавета Голенок|Elizabeth-Holenok]] в рамках [[Встречи MskDotNet №12|MskDotNet-12]].
+Доклад представил [Елизавета Голенок](Elizabeth-Holenok) в рамках [Встречи MskDotNet №12](MskDotNet-12).
 
 ## Слайды
 

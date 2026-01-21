@@ -12,4 +12,4 @@
 
 ## Доклады
 
-- [[Blazor intro|Blazor-Intro]] (28 января 2021 г.)
+- [Blazor intro](Blazor-Intro) (28 января 2021 г.)

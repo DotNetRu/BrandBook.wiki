@@ -4,7 +4,7 @@
 
 ---
 
-Доклад представил [[Артём Горчаков|Artem-Gorchakov]] в рамках [[Встречи MskDotNet №19|MskDotNet-19]].
+Доклад представил [Артём Горчаков](Artem-Gorchakov) в рамках [Встречи MskDotNet №19](MskDotNet-19).
 
 ## Видео
 

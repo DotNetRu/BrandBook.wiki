@@ -4,7 +4,7 @@
 
 ---
 
-Доклад представили [[Станислав Продан|Stanislav-Prodan]], [[Максим Аршинов|Maxim-Arshinov]], [[Кирилл Маурин|Kirill-Maurin]] и [[Михаил Копытин|Mikhail-Kopytin]] в рамках [[Встречи MskDotNet №49|MskDotNet-49]].
+Доклад представили [Станислав Продан](Stanislav-Prodan), [Максим Аршинов](Maxim-Arshinov), [Кирилл Маурин](Kirill-Maurin) и [Михаил Копытин](Mikhail-Kopytin) в рамках [Встречи MskDotNet №49](MskDotNet-49).
 
 ## Видео
 

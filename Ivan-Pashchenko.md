@@ -8,4 +8,4 @@
 
 ## Доклады
 
-- [[WTF is Service Fabric|WTF-is-Service-Fabric]] (23 июля 2016 г.)
+- [WTF is Service Fabric](WTF-is-Service-Fabric) (23 июля 2016 г.)

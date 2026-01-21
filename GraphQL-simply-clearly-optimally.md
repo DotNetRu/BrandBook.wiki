@@ -4,7 +4,7 @@
 
 ---
 
-Доклад представил [[Максим Ширяев|Maxim-Shiryaev]] в рамках [[Встречи MskDotNet №34|MskDotNet-34]].
+Доклад представил [Максим Ширяев](Maxim-Shiryaev) в рамках [Встречи MskDotNet №34](MskDotNet-34).
 
 ## Слайды
 

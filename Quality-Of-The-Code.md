@@ -4,5 +4,5 @@
 
 ---
 
-Доклад представили [[Николай Молчанов|Nikolay-Molchanov]] и [[Андрей Ганин|Andrey-Ganin]] в рамках [[Встречи SpbDotNet №48|SpbDotNet-48]].
+Доклад представили [Николай Молчанов](Nikolay-Molchanov) и [Андрей Ганин](Andrey-Ganin) в рамках [Встречи SpbDotNet №48](SpbDotNet-48).
 

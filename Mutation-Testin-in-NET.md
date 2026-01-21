@@ -8,7 +8,7 @@
 
 ---
 
-Доклад представил [[Николай Молчанов|Nikolay-Molchanov]] в рамках [[Встречи SpbDotNet №42|SpbDotNet-42]].
+Доклад представил [Николай Молчанов](Nikolay-Molchanov) в рамках [Встречи SpbDotNet №42](SpbDotNet-42).
 
 ## Слайды
 

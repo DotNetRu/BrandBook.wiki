@@ -8,4 +8,4 @@ Chief QA Automation и евангелист JDI в компании EPAM. Уча
 
 ## Доклады
 
-- [[Open Source UI Automation Tests on C#|UI-Automation-Tests]] (2 марта 2017 г.)
+- [Open Source UI Automation Tests on C#](UI-Automation-Tests) (2 марта 2017 г.)

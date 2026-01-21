@@ -5,5 +5,5 @@
 
 ---
 
-Доклад представили [[Александр Кугушев|Alexander-Kugushev]] и [[Александр Бармин|Alexander-Barmin]] в рамках [[Встречи SpbDotNet №48|SpbDotNet-48]].
+Доклад представили [Александр Кугушев](Alexander-Kugushev) и [Александр Бармин](Alexander-Barmin) в рамках [Встречи SpbDotNet №48](SpbDotNet-48).
 

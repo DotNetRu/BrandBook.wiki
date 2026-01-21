@@ -4,8 +4,8 @@
 
 ## Доклады
 
-- [[Сергей Баранов|Sergey-Baranov]] [[«Воркшоп Event Storming»|Master-Class-Event-Storming]]
+- [Сергей Баранов](Sergey-Baranov) «[Воркшоп Event Storming](Master-Class-Event-Storming)»
 
 ## Место
 
-Встреча прошла в гостях у компании [[JetBrains]], [[Kontur]] во всемирной сети «Интернет».
+Встреча прошла в гостях у компании [JetBrains](JetBrains), [Kontur](Kontur) во всемирной сети «Интернет».

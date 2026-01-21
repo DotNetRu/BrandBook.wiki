@@ -4,7 +4,7 @@
 
 ---
 
-Доклад представил [[Александр Павлов|Alexander-Pavlov]] в рамках [[Встречи UfaDotNet №1|UfaDotNet-1]].
+Доклад представил [Александр Павлов](Alexander-Pavlov) в рамках [Встречи UfaDotNet №1](UfaDotNet-1).
 
 ## Слайды
 

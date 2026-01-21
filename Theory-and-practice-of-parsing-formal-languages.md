@@ -4,7 +4,7 @@
 
 ---
 
-Доклад представил [[Иван Кочуркин|Ivan-Kochurkin]] в рамках [[Встречи MskDotNet №12|MskDotNet-12]].
+Доклад представил [Иван Кочуркин](Ivan-Kochurkin) в рамках [Встречи MskDotNet №12](MskDotNet-12).
 
 ## Слайды
 

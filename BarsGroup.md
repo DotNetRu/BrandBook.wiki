@@ -8,6 +8,6 @@ https://bars.group/
 
 ## Встречи
 
-- [[Встреча KznDotNet №2 (17 мая 2018 г.)|KznDotNet-2]]
-- [[Встреча KznDotNet №3 (5 июня 2018 г.)|KznDotNet-3]]
-- [[Встреча KznDotNet №4 (29 августа 2018 г.)|KznDotNet-4]]
+- [Встреча KznDotNet №2 (17 мая 2018 г.)](KznDotNet-2)
+- [Встреча KznDotNet №3 (5 июня 2018 г.)](KznDotNet-3)
+- [Встреча KznDotNet №4 (29 августа 2018 г.)](KznDotNet-4)

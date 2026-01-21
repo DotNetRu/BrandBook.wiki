@@ -8,5 +8,5 @@ https://alfabank.ru/
 
 ## Встречи
 
-- [[Встреча MskDotNet №22 (7 июня 2018 г.)|MskDotNet-22]]
-- [[Встреча SpbDotNet №51 (19 сентября 2019 г.)|SpbDotNet-51]]
+- [Встреча MskDotNet №22 (7 июня 2018 г.)](MskDotNet-22)
+- [Встреча SpbDotNet №51 (19 сентября 2019 г.)](SpbDotNet-51)

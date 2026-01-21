@@ -4,5 +4,5 @@
 
 ---
 
-Доклад представили [[Анатолий Кулаков|Anatoly-Kulakov]], [[Алексей Мерсон|Alex-Merson]], [[Александр Кугушев|Alexander-Kugushev]] и [[Александр Целуйко|Alexander-Tceluiko]] в рамках [[Встречи SpbDotNet №34|SpbDotNet-34]].
+Доклад представили [Анатолий Кулаков](Anatoly-Kulakov), [Алексей Мерсон](Alex-Merson), [Александр Кугушев](Alexander-Kugushev) и [Александр Целуйко](Alexander-Tceluiko) в рамках [Встречи SpbDotNet №34](SpbDotNet-34).
 

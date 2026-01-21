@@ -4,7 +4,7 @@
 
 ---
 
-Доклад представил [[Александр Баранов|Alexander-Baranov]] в рамках [[Встречи SpbDotNet №54|SpbDotNet-54]].
+Доклад представил [Александр Баранов](Alexander-Baranov) в рамках [Встречи SpbDotNet №54](SpbDotNet-54).
 
 ## Слайды
 

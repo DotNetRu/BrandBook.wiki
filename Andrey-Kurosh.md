@@ -13,4 +13,4 @@
 
 ## Доклады
 
-- [[Reflection.Emit: практика использования|Reflection-Emit-the-practice]] (7 июня 2018 г.)
+- [Reflection.Emit: практика использования](Reflection-Emit-the-practice) (7 июня 2018 г.)

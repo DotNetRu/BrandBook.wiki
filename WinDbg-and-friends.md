@@ -4,7 +4,7 @@
 
 ---
 
-Доклад представил [[Михаил Щербаков|Mikhail-Shcherbakov]] в рамках [[Встречи MskDotNet №1|MskDotNet-1]].
+Доклад представил [Михаил Щербаков](Mikhail-Shcherbakov) в рамках [Встречи MskDotNet №1](MskDotNet-1).
 
 ## Слайды
 

@@ -4,7 +4,7 @@
 
 ---
 
-Доклад представил [[Егор Гришечко|Egor-Grishechko]] в рамках [[Встречи SpbDotNet №27|SpbDotNet-27]].
+Доклад представил [Егор Гришечко](Egor-Grishechko) в рамках [Встречи SpbDotNet №27](SpbDotNet-27).
 
 ## Слайды
 

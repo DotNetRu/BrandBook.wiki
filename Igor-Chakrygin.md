@@ -13,4 +13,4 @@
 
 ## Доклады
 
-- [[Использование OpenTracing в .NET|Use-OpenTracing-NET]] (11 декабря 2018 г.)
+- [Использование OpenTracing в .NET](Use-OpenTracing-NET) (11 декабря 2018 г.)

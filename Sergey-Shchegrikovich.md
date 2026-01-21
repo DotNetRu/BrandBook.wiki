@@ -13,4 +13,4 @@
 
 ## Доклады
 
-- [[CoreCLR: Brave new world|Brave-CoreCLR]] (2 июня 2016 г.)
+- [CoreCLR: Brave new world](Brave-CoreCLR) (2 июня 2016 г.)

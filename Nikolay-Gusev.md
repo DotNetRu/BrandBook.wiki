@@ -8,4 +8,4 @@
 
 ## Доклады
 
-- [[Функциональное программирование для C# разработчиков|Functional-programming-for-csharp-developers]] (19 декабря 2017 г.)
+- [Функциональное программирование для C# разработчиков](Functional-programming-for-csharp-developers) (19 декабря 2017 г.)

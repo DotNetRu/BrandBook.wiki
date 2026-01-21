@@ -6,7 +6,7 @@
 
 ---
 
-Доклад представил [[Сергей Андрюшкевич|Sergey-Andrushkevich]] в рамках [[Встречи NskDotNet №2|NskDotNet-2]].
+Доклад представил [Сергей Андрюшкевич](Sergey-Andrushkevich) в рамках [Встречи NskDotNet №2](NskDotNet-2).
 
 ## Слайды
 

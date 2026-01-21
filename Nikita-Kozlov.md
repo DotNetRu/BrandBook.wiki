@@ -8,6 +8,6 @@ Solutions Architect. Любит .NET, в остальное время зани�
 
 ## Доклады
 
-- [[DSL без купюр|DSL-unexpurgated]] (6 июня 2015 г.)
-- [[WTF is Service Fabric|WTF-is-Service-Fabric]] (23 июля 2016 г.)
-- [[Монолит, немного исходников, 2 разработчика: ещё одна история миграции приложения в облако|Monolith-Few-Sources-2-Developers]] (15 августа 2019 г.)
+- [DSL без купюр](DSL-unexpurgated) (6 июня 2015 г.)
+- [WTF is Service Fabric](WTF-is-Service-Fabric) (23 июля 2016 г.)
+- [Монолит, немного исходников, 2 разработчика: ещё одна история миграции приложения в облако](Monolith-Few-Sources-2-Developers) (15 августа 2019 г.)

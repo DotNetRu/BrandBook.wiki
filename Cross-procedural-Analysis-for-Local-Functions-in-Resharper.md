@@ -5,7 +5,7 @@
 
 ---
 
-Доклад представил [[Андрей Дятлов|Andrey-Dyatlov]] в рамках [[Встречи MskDotNet №35|MskDotNet-35]].
+Доклад представил [Андрей Дятлов](Andrey-Dyatlov) в рамках [Встречи MskDotNet №35](MskDotNet-35).
 
 ## Слайды
 

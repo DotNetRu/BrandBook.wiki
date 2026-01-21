@@ -8,5 +8,5 @@ https://monopoly.ru/
 
 ## Встречи
 
-- [[Встреча SpbDotNet №71 (17 июня 2021 г.)|SpbDotNet-71]]
-- [[Встреча SpbDotNet №88 (25 мая 2023 г.)|SpbDotNet-88]]
+- [Встреча SpbDotNet №71 (17 июня 2021 г.)](SpbDotNet-71)
+- [Встреча SpbDotNet №88 (25 мая 2023 г.)](SpbDotNet-88)

@@ -6,7 +6,7 @@
 
 ---
 
-Доклад представил [[Рустам Шехмаметьев|Rustam-Shekhmametyev]] в рамках [[Встречи SarDotNet №6|SarDotNet-6]].
+Доклад представил [Рустам Шехмаметьев](Rustam-Shekhmametyev) в рамках [Встречи SarDotNet №6](SarDotNet-6).
 
 ## Слайды
 

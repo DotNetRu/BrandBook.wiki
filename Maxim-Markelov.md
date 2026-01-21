@@ -13,4 +13,4 @@
 
 ## Доклады
 
-- [[Unit Tests: bugs strikes back|Unit-Tests-Bugs-Strikes-Back]] (24 января 2019 г.)
+- [Unit Tests: bugs strikes back](Unit-Tests-Bugs-Strikes-Back) (24 января 2019 г.)

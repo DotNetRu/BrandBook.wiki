@@ -4,7 +4,7 @@
 
 ---
 
-Доклад представил [[Иван Кулага|Ivan-Kulaga]] в рамках [[Launch of .NET 7|SpbDotNet-86]].
+Доклад представил [Иван Кулага](Ivan-Kulaga) в рамках [Launch of .NET 7](SpbDotNet-86).
 
 ## Слайды
 

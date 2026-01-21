@@ -6,5 +6,5 @@
 
 ---
 
-Доклад представил [[Михаил Щербаков|Mikhail-Shcherbakov]] в рамках [[Встречи KznDotNet №4|KznDotNet-4]].
+Доклад представил [Михаил Щербаков](Mikhail-Shcherbakov) в рамках [Встречи KznDotNet №4](KznDotNet-4).
 

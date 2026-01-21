@@ -14,4 +14,4 @@ C# разработчик в Directum. Разрабатывает платфор
 
 ## Доклады
 
-- [[Фишечки Visual Studio и ReSharper|Visual-Studio-and-ReSharper-Chips]] (11 июня 2019 г.)
+- [Фишечки Visual Studio и ReSharper](Visual-Studio-and-ReSharper-Chips) (11 июня 2019 г.)

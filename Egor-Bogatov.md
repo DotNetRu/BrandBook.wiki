@@ -12,5 +12,5 @@
 
 ## Доклады
 
-- [[HoloLens для неигровых приложений|HoloLens-for-non-gaming-applications]] (7 декабря 2016 г.)
-- [[Как добавить свою оптимизацию в JIT для C#|How-to-Add-Your-Own-Optimization-in-JIT-for-CSharp]] (5 ноября 2019 г.)
+- [HoloLens для неигровых приложений](HoloLens-for-non-gaming-applications) (7 декабря 2016 г.)
+- [Как добавить свою оптимизацию в JIT для C#](How-to-Add-Your-Own-Optimization-in-JIT-for-CSharp) (5 ноября 2019 г.)

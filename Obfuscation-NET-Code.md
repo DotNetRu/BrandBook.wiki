@@ -4,7 +4,7 @@
 
 ---
 
-Доклад представил [[Леонид Андриевский|Leonid-Andrievskiy]] в рамках [[Встречи MskDotNet №48|MskDotNet-48]].
+Доклад представил [Леонид Андриевский](Leonid-Andrievskiy) в рамках [Встречи MskDotNet №48](MskDotNet-48).
 
 ## Слайды
 

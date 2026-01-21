@@ -4,7 +4,7 @@
 
 ## Доклады
 
-- [[Дмитрий Мальцев|Dmitry-Maltsev]] [[«T4 Templates»|T4-Templates]]
+- [Дмитрий Мальцев](Dmitry-Maltsev) «[T4 Templates](T4-Templates)»
 
 ## Место
 

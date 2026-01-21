@@ -14,12 +14,12 @@
 
 ## Доклады
 
-- [[Практика Application Security .NET|Practice-of-AppSec-NET]] (25 июня 2015 г.)
-- [[Новые возможности диагностики и отладки в Visual Studio 2015|Debugging-tools-in-Msvs-2015]] (25 августа 2015 г.)
-- [[Sandboxing in .NET CLR|Sandboxing-in-Net-CLR]] (28 ноября 2015 г.)
-- [[Что может быть проще: делегаты и события|Delegates-and-Events]] (23 июля 2016 г.)
-- [[WinDbg и сотоварищи|WinDbg-and-friends]] (11 августа 2016 г.)
-- [[Разрушители легенд: web-безопасность|Web-security]] (9 февраля 2017 г.)
-- [[Разрушители легенд: web-безопасность|Mythbusters-Web-Security]] (29 августа 2018 г.)
-- [[Круглый стол про безопасность, производительность и архитектуру|Round-Table-Security-Performance-Architecture]] (29 августа 2018 г.)
-- [[Уязвимости в процессе десериализации: прошлое, настоящее и будущее|Vulnerabilities-in-Deserialization]] (28 августа 2019 г.)
+- [Практика Application Security .NET](Practice-of-AppSec-NET) (25 июня 2015 г.)
+- [Новые возможности диагностики и отладки в Visual Studio 2015](Debugging-tools-in-Msvs-2015) (25 августа 2015 г.)
+- [Sandboxing in .NET CLR](Sandboxing-in-Net-CLR) (28 ноября 2015 г.)
+- [Что может быть проще: делегаты и события](Delegates-and-Events) (23 июля 2016 г.)
+- [WinDbg и сотоварищи](WinDbg-and-friends) (11 августа 2016 г.)
+- [Разрушители легенд: web-безопасность](Web-security) (9 февраля 2017 г.)
+- [Разрушители легенд: web-безопасность](Mythbusters-Web-Security) (29 августа 2018 г.)
+- [Круглый стол про безопасность, производительность и архитектуру](Round-Table-Security-Performance-Architecture) (29 августа 2018 г.)
+- [Уязвимости в процессе десериализации: прошлое, настоящее и будущее](Vulnerabilities-in-Deserialization) (28 августа 2019 г.)

@@ -4,5 +4,5 @@
 
 ---
 
-Доклад представил [[Андрей Акиньшин|Andrey-Akinshin]] в рамках [[Встречи SpbDotNet №1|SpbDotNet-1]].
+Доклад представил [Андрей Акиньшин](Andrey-Akinshin) в рамках [Встречи SpbDotNet №1](SpbDotNet-1).
 

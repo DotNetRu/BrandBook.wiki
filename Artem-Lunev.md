@@ -13,4 +13,4 @@
 
 ## Доклады
 
-- [[Разработка игр на движке Unity|Game-Development-using-Unity-Engine]] (15 мая 2020 г.)
+- [Разработка игр на движке Unity](Game-Development-using-Unity-Engine) (15 мая 2020 г.)

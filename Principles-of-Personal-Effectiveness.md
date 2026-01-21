@@ -4,7 +4,7 @@
 
 ---
 
-Доклад представил [[Елена Щелкунова|Elena-Shchelkunova]] в рамках [[Встречи SpbDotNet №108 на ITGM|SpbDotNet-108]].
+Доклад представил [Елена Щелкунова](Elena-Shchelkunova) в рамках [Встречи SpbDotNet №108 на ITGM](SpbDotNet-108).
 
 ## Слайды
 

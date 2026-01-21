@@ -8,4 +8,4 @@
 
 ## Доклады
 
-- [[Как создать и автоматизировать OpenSource проект|How-to-create-and-automate-an-OpenSource-project]] (24 июля 2018 г.)
+- [Как создать и автоматизировать OpenSource проект](How-to-create-and-automate-an-OpenSource-project) (24 июля 2018 г.)

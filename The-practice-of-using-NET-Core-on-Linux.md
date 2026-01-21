@@ -4,7 +4,7 @@
 
 ---
 
-Доклад представил [[Кирилл Ветчинкин|Kirill-Vetchinkin]] в рамках [[Встречи MskDotNet №14|MskDotNet-14]].
+Доклад представил [Кирилл Ветчинкин](Kirill-Vetchinkin) в рамках [Встречи MskDotNet №14](MskDotNet-14).
 
 ## Слайды
 

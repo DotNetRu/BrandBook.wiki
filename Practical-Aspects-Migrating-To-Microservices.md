@@ -4,7 +4,7 @@
 
 ---
 
-Доклад представил [[Андрей Шиллинг|Andrey-Schilling]] в рамках [[Встречи KznDotNet №3|KznDotNet-3]].
+Доклад представил [Андрей Шиллинг](Andrey-Schilling) в рамках [Встречи KznDotNet №3](KznDotNet-3).
 
 ## Слайды
 

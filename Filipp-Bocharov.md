@@ -8,4 +8,4 @@
 
 ## Доклады
 
-- [[Наблюдаемость .NET приложений|Observability-NET-Applications]] (10 октября 2019 г.)
+- [Наблюдаемость .NET приложений](Observability-NET-Applications) (10 октября 2019 г.)

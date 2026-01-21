@@ -4,7 +4,7 @@
 
 ---
 
-Доклад представил [[Александр Чертов|Alexander-Chertov]] в рамках [[MskDotNet Субботник 2019|MskDotNet-42]].
+Доклад представил [Александр Чертов](Alexander-Chertov) в рамках [MskDotNet Субботник 2019](MskDotNet-42).
 
 ## Слайды
 

@@ -4,7 +4,7 @@
 
 ## Доклады
 
-- [[Роман Неволин|Roman-Nevolin]] [[«Рефакторим сложный проект в прямом эфире»|Refactor-Complex-Project-Live]]
+- [Роман Неволин](Roman-Nevolin) «[Рефакторим сложный проект в прямом эфире](Refactor-Complex-Project-Live)»
 
 ## Место
 

@@ -4,7 +4,7 @@
 
 ---
 
-Доклад представил [[Алексей Петряшев|Alexey-Petryashev]] в рамках [[Встречи MskDotNet №24|MskDotNet-24]].
+Доклад представил [Алексей Петряшев](Alexey-Petryashev) в рамках [Встречи MskDotNet №24](MskDotNet-24).
 
 ## Видео
 

@@ -8,4 +8,4 @@
 
 ## Доклады
 
-- [[Unity для игрофикации и корпоративной разработки|Unity-for-Gamification-and-Enterprise]] (23 марта 2019 г.)
+- [Unity для игрофикации и корпоративной разработки](Unity-for-Gamification-and-Enterprise) (23 марта 2019 г.)

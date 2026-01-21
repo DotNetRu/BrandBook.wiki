@@ -4,7 +4,7 @@
 
 ---
 
-Доклад представил [[Роман Щербаков|Roman-Shcherbakov]] в рамках [[Встречи SpbDotNet №64|SpbDotNet-64]].
+Доклад представил [Роман Щербаков](Roman-Shcherbakov) в рамках [Встречи SpbDotNet №64](SpbDotNet-64).
 
 ## Слайды
 

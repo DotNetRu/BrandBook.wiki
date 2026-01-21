@@ -8,7 +8,7 @@
 
 ---
 
-Доклад представили [[Юрий Орлов|Yuri-Orlov]] и [[Андрей Зайцев|Andrey-Zaytsev]] в рамках [[Встречи MskDotNet №36|MskDotNet-36]].
+Доклад представили [Юрий Орлов](Yuri-Orlov) и [Андрей Зайцев](Andrey-Zaytsev) в рамках [Встречи MskDotNet №36](MskDotNet-36).
 
 ## Видео
 

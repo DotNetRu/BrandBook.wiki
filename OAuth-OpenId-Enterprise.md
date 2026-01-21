@@ -4,7 +4,7 @@
 
 ---
 
-Доклад представил [[Александр Семёнов|Alexander-Semenov]] в рамках [[Встречи KznDotNet №3|KznDotNet-3]].
+Доклад представил [Александр Семёнов](Alexander-Semenov) в рамках [Встречи KznDotNet №3](KznDotNet-3).
 
 ## Слайды
 

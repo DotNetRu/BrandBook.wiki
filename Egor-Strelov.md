@@ -13,4 +13,4 @@
 
 ## Доклады
 
-- [[Distributed Tracing для поиска проблем в Entity Framework Core|Distributed-Tracing-For-EF]] (18 апреля 2025 г.)
+- [Distributed Tracing для поиска проблем в Entity Framework Core](Distributed-Tracing-For-EF) (18 апреля 2025 г.)

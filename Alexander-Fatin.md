@@ -8,4 +8,4 @@
 
 ## Доклады
 
-- [[Круглый стол: Правда и вымысел IT подкастов|Round-Table-The-Truth-And-Fiction-Of-IT-Podcasts]] (27 июля 2019 г.)
+- [Круглый стол: Правда и вымысел IT подкастов](Round-Table-The-Truth-And-Fiction-Of-IT-Podcasts) (27 июля 2019 г.)

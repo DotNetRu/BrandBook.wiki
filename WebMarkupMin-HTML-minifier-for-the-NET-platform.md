@@ -4,7 +4,7 @@
 
 ---
 
-Доклад представил [[Андрей Тарицын|Andrey-Taritsyn]] в рамках [[Встречи MskDotNet №25|MskDotNet-25]].
+Доклад представил [Андрей Тарицын](Andrey-Taritsyn) в рамках [Встречи MskDotNet №25](MskDotNet-25).
 
 ## Слайды
 

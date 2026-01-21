@@ -6,7 +6,7 @@ Please have your own computer no matter if Linux, Mac or Windows with Azure CLI 
 
 ---
 
-Доклад представил [[Jan Pospisil|Jan-Pospisil]] в рамках [[Встречи SpbDotNet №32|SpbDotNet-32]].
+Доклад представил [Jan Pospisil](Jan-Pospisil) в рамках [Встречи SpbDotNet №32](SpbDotNet-32).
 
 ## Демо
 

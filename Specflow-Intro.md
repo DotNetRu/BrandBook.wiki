@@ -4,7 +4,7 @@
 
 ---
 
-Доклад представил [[Дмитрий Верескун|Dmitry-Vereskun]] в рамках [[Встречи SarDotNet №3|SarDotNet-3]].
+Доклад представил [Дмитрий Верескун](Dmitry-Vereskun) в рамках [Встречи SarDotNet №3](SarDotNet-3).
 
 ## Слайды
 

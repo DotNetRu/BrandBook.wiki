@@ -8,4 +8,4 @@
 
 ## Доклады
 
-- [[Очевидная история о том, как повысить качество кода юнит-тестами|Story-About-How-To-Improve-Code-Quality-Using-Unit-Tests]] (13 февраля 2020 г.)
+- [Очевидная история о том, как повысить качество кода юнит-тестами](Story-About-How-To-Improve-Code-Quality-Using-Unit-Tests) (13 февраля 2020 г.)

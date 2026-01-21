@@ -8,4 +8,4 @@
 
 ## Доклады
 
-- [[F# и предсказуемый код|FSharp-and-Predictable-Code]] (16 августа 2018 г.)
+- [F# и предсказуемый код](FSharp-and-Predictable-Code) (16 августа 2018 г.)

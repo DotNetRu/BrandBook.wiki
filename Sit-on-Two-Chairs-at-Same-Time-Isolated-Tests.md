@@ -8,7 +8,7 @@
 
 ---
 
-Доклад представил [[Александр Кугушев|Alexander-Kugushev]] в рамках [[Встречи SpbDotNet №43|SpbDotNet-43]].
+Доклад представил [Александр Кугушев](Alexander-Kugushev) в рамках [Встречи SpbDotNet №43](SpbDotNet-43).
 
 ## Слайды
 

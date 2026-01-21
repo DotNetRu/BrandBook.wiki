@@ -4,7 +4,7 @@
 
 ---
 
-Доклад представил [[Евгений Масленков|Evgeniy-Maslenkov]] в рамках [[Встречи SevDotNet №1|SevDotNet-1]].
+Доклад представил [Евгений Масленков](Evgeniy-Maslenkov) в рамках [Встречи SevDotNet №1](SevDotNet-1).
 
 ## Слайды
 

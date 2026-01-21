@@ -2,8 +2,8 @@
 
 ## Встречи
 
-- [[Встреча EkbDotNet №1 (28 ноября 2019 г.)|EkbDotNet-1]]: _[[Сергей Марьин|Sergey-Marin]]_, _[[Евгений Фирстов|Evgeniy-Firstov]]_
+- [Встреча EkbDotNet №1 (28 ноября 2019 г.)](EkbDotNet-1): _[Сергей Марьин](Sergey-Marin)_, _[Евгений Фирстов](Evgeniy-Firstov)_
 
 ## Друзья
 
-- [[Контур|Kontur]]
+[- Контур](Kontur)

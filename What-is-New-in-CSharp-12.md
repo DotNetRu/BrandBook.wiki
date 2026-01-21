@@ -4,7 +4,7 @@
 
 ---
 
-Доклад представил [[Евгений Федотов|Evgeniy-Fedotov]] в рамках [[Launch of .NET 8|SpbDotNet-95]].
+Доклад представил [Евгений Федотов](Evgeniy-Fedotov) в рамках [Launch of .NET 8](SpbDotNet-95).
 
 ## Слайды
 

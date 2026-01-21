@@ -12,5 +12,5 @@
 
 ## Доклады
 
-- [[Вопросы nullabilily в платформе .NET, применение функционального подхода в разработке с использованием типов Unit, Tagged Union, Optional, Result, разделение исключительных ситуаций и ожидаемых результатов при обработке ошибок.|Functional-Way-for-Solving-Nullability-Problem]] (11 июня 2020 г.)
-- [[Dependency pipeline|Dependency-pipeline]] (19 ноября 2020 г.)
+- [Вопросы nullabilily в платформе .NET, применение функционального подхода в разработке с использованием типов Unit, Tagged Union, Optional, Result, разделение исключительных ситуаций и ожидаемых результатов при обработке ошибок.](Functional-Way-for-Solving-Nullability-Problem) (11 июня 2020 г.)
+- [Dependency pipeline](Dependency-pipeline) (19 ноября 2020 г.)

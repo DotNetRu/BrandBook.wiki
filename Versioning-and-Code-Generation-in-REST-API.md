@@ -4,7 +4,7 @@
 
 ---
 
-Доклад представил [[Кирилл Лихтарович|Kirill-Likhtarovich]] в рамках [[Встречи SpbDotNet №62|SpbDotNet-62]].
+Доклад представил [Кирилл Лихтарович](Kirill-Likhtarovich) в рамках [Встречи SpbDotNet №62](SpbDotNet-62).
 
 ## Слайды
 

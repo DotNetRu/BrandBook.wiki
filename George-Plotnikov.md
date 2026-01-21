@@ -14,4 +14,4 @@
 
 ## Доклады
 
-- [[Just In Time hooking|Just-In-Time-Hooking]] (18 июля 2019 г.)
+- [Just In Time hooking](Just-In-Time-Hooking) (18 июля 2019 г.)

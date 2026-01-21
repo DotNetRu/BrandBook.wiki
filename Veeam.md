@@ -8,11 +8,11 @@ Veeam Software — частная компания, специализирующ
 
 ## Встречи
 
-- [[Встреча SpbDotNet №41 (28 февраля 2019 г.)|SpbDotNet-41]]
-- [[Встреча SpbDotNet №54 (27 ноября 2019 г.)|SpbDotNet-54]]
-- [[Встреча SpbDotNet №61 (27 августа 2020 г.)|SpbDotNet-61]]
-- [[Встреча SpbDotNet №62 (18 ноября 2020 г.)|SpbDotNet-62]]
-- [[Встреча SpbDotNet №64 (28 января 2021 г.)|SpbDotNet-64]]
-- [[Встреча SpbDotNet №72 (30 июня 2021 г.)|SpbDotNet-72]]
-- [[Встреча SpbDotNet №78 (9 декабря 2021 г.)|SpbDotNet-78]]
-- [[Встреча SpbDotNet №81 (17 февраля 2022 г.)|SpbDotNet-81]]
+- [Встреча SpbDotNet №41 (28 февраля 2019 г.)](SpbDotNet-41)
+- [Встреча SpbDotNet №54 (27 ноября 2019 г.)](SpbDotNet-54)
+- [Встреча SpbDotNet №61 (27 августа 2020 г.)](SpbDotNet-61)
+- [Встреча SpbDotNet №62 (18 ноября 2020 г.)](SpbDotNet-62)
+- [Встреча SpbDotNet №64 (28 января 2021 г.)](SpbDotNet-64)
+- [Встреча SpbDotNet №72 (30 июня 2021 г.)](SpbDotNet-72)
+- [Встреча SpbDotNet №78 (9 декабря 2021 г.)](SpbDotNet-78)
+- [Встреча SpbDotNet №81 (17 февраля 2022 г.)](SpbDotNet-81)

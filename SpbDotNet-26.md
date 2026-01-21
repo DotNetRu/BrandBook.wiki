@@ -4,9 +4,9 @@
 
 ## Доклады
 
-- [[Слава Бобик|Vyacheslav-Bobik]] [[«NancyFx для самых маленьких»|Nancy-for-Little-Ones]]
-- [[Павел Федотовский|Pavel-Fedotovsky]] [[«Как мы разрабатывали приложение для DotNetRu на Xamarin.Forms»|How-we-created-DotNetRu-App]]
+- [Слава Бобик](Vyacheslav-Bobik) «[NancyFx для самых маленьких](Nancy-for-Little-Ones)»
+- [Павел Федотовский](Pavel-Fedotovsky) «[Как мы разрабатывали приложение для DotNetRu на Xamarin.Forms](How-we-created-DotNetRu-App)»
 
 ## Место
 
-Встреча прошла в гостях у компании [[Intermedia]] по адресу: [Санкт-Петербург, площадь Александра Невского, дом 2 (10 этаж)](https://yandex.ru/maps/-/CBQ5USaV8B).
+Встреча прошла в гостях у компании [Intermedia](Intermedia) по адресу: [Санкт-Петербург, площадь Александра Невского, дом 2 (10 этаж)](https://yandex.ru/maps/-/CBQ5USaV8B).

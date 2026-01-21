@@ -4,7 +4,7 @@
 
 ---
 
-Доклад представил [[Мария Щекочихина|Mariya-Schekochikhina]] в рамках [[Встречи MskDotNet №35|MskDotNet-35]].
+Доклад представил [Мария Щекочихина](Mariya-Schekochikhina) в рамках [Встречи MskDotNet №35](MskDotNet-35).
 
 ## Слайды
 

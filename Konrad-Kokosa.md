@@ -13,4 +13,4 @@ Author of the Pro .NET Memory Management book. Programming for over a dozen year
 
 ## Доклады
 
-- [[Ref struct, ref readonly struct, ref returning, ref everything!|Ref-Everything]] (14 мая 2019 г.)
+- [Ref struct, ref readonly struct, ref returning, ref everything!](Ref-Everything) (14 мая 2019 г.)

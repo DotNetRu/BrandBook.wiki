@@ -12,4 +12,4 @@
 
 ## Доклады
 
-- [[Как студенты и филолог писали технически сложный проект: акторная модель, методы обнаружения разладки и natural language processing|As-students-maked-a-technically-challenging-project]] (30 мая 2019 г.)
+- [Как студенты и филолог писали технически сложный проект: акторная модель, методы обнаружения разладки и natural language processing](As-students-maked-a-technically-challenging-project) (30 мая 2019 г.)

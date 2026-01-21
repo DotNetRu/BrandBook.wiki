@@ -4,5 +4,5 @@
 
 ---
 
-Доклад представили [[Александр Фатин|Alexander-Fatin]], [[Александр Кугушев|Alexander-Kugushev]], [[Максим Шошин|Maxim-Shoshin]] и [[Анатолий Кулаков|Anatoly-Kulakov]] в рамках [[Встречи SpbDotNet №48|SpbDotNet-48]].
+Доклад представили [Александр Фатин](Alexander-Fatin), [Александр Кугушев](Alexander-Kugushev), [Максим Шошин](Maxim-Shoshin) и [Анатолий Кулаков](Anatoly-Kulakov) в рамках [Встречи SpbDotNet №48](SpbDotNet-48).
 

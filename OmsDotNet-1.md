@@ -4,9 +4,9 @@
 
 ## Доклады
 
-- [[Владислав Шакиров|Vladislav-Shakirov]] [[«Паттерн «Спецификация»»|Specification-Pattern]]
-- [[Сергей Огородников|Sergey-Ogorodnikov]] [[«Roslyn code analyzers»|Roslyn-Code-Analyzers]]
+- [Владислав Шакиров](Vladislav-Shakirov) «[Паттерн «Спецификация»](Specification-Pattern)»
+- [Сергей Огородников](Sergey-Ogorodnikov) «[Roslyn code analyzers](Roslyn-Code-Analyzers)»
 
 ## Место
 
-Встреча прошла в гостях у компании [[RaiffeisenBank]] по адресу: [Омск, Волочаевская ул. 9](https://yandex.ru/maps/-/CBR3vCV4SA).
+Встреча прошла в гостях у компании [RaiffeisenBank](RaiffeisenBank) по адресу: [Омск, Волочаевская ул. 9](https://yandex.ru/maps/-/CBR3vCV4SA).

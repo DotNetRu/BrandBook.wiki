@@ -16,4 +16,4 @@
 
 ## Доклады
 
-- [[dotnet monitor и все, все, все|DotNet-Monitor-and-All]] (27 января 2022 г.)
+- [dotnet monitor и все, все, все](DotNet-Monitor-and-All) (27 января 2022 г.)

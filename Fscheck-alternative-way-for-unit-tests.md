@@ -6,7 +6,7 @@
 
 ---
 
-Доклад представил [[Юлия Ковалёва|Yulia-Kovaleva]] в рамках [[Встречи MskDotNet №14|MskDotNet-14]].
+Доклад представил [Юлия Ковалёва](Yulia-Kovaleva) в рамках [Встречи MskDotNet №14](MskDotNet-14).
 
 ## Слайды
 

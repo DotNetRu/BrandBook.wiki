@@ -9,7 +9,7 @@ Xamarin и Unity (Unity3D) это не только ценный TECH, но и 3
 
 ---
 
-Доклад представил [[Алексей Матвеев|Alexey-Matveev]] в рамках [[Встречи SarDotNet №5|SarDotNet-5]].
+Доклад представил [Алексей Матвеев](Alexey-Matveev) в рамках [Встречи SarDotNet №5](SarDotNet-5).
 
 ## Слайды
 

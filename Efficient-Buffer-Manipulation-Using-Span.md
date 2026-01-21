@@ -4,7 +4,7 @@ C# is a great language for developer productivity. However, a lot of this produc
 
 ---
 
-Доклад представил [[Jeffrey Richter|Jeffrey-Richter]] в рамках [[Встречи SpbDotNet №37|SpbDotNet-37]].
+Доклад представил [Jeffrey Richter](Jeffrey-Richter) в рамках [Встречи SpbDotNet №37](SpbDotNet-37).
 
 ## Слайды
 

@@ -12,5 +12,5 @@
 
 ## Доклады
 
-- [[Паттерн «Спецификация»|Specification-Pattern]] (7 февраля 2019 г.)
-- [[Stateless: управляем состоянием объектов|Stateless-manage-state-of-objects]] (17 октября 2019 г.)
+- [Паттерн «Спецификация»](Specification-Pattern) (7 февраля 2019 г.)
+- [Stateless: управляем состоянием объектов](Stateless-manage-state-of-objects) (17 октября 2019 г.)

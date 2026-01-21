@@ -8,4 +8,4 @@
 
 ## Доклады
 
-- [[Почему же мой запрос на Entity Framework 6 так тормозит? Часть 9000|Why-Request-for-EF6-so-Slow]] (28 августа 2019 г.)
+- [Почему же мой запрос на Entity Framework 6 так тормозит? Часть 9000](Why-Request-for-EF6-so-Slow) (28 августа 2019 г.)

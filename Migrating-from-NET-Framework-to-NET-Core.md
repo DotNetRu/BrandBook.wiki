@@ -8,7 +8,7 @@ In this session, after analyzing the migration roadmap labyrinth, we will deep d
 
 ---
 
-Доклад представил [[Raffaele Rialdi|Raffaele-Rialdi]] в рамках [[Встречи MskDotNet №29|MskDotNet-29]].
+Доклад представил [Raffaele Rialdi](Raffaele-Rialdi) в рамках [Встречи MskDotNet №29](MskDotNet-29).
 
 ## Слайды
 

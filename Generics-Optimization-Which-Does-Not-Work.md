@@ -4,7 +4,7 @@
 
 ---
 
-Доклад представил [[Андрей Михайлов|Andrey-Mikhailov]] в рамках [[Встречи MskDotNet №44|MskDotNet-44]].
+Доклад представил [Андрей Михайлов](Andrey-Mikhailov) в рамках [Встречи MskDotNet №44](MskDotNet-44).
 
 ## Слайды
 

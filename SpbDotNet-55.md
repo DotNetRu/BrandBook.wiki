@@ -4,9 +4,9 @@
 
 ## Доклады
 
-- [[Евгений Пешков|Evgeniy-Peshkov]] [[«.NET: Лечение зависимостей»|Dependency-Treatment]]
-- [[Андрей Дятлов|Andrey-Dyatlov]] [[«Nullable reference types — advanced guide»|Nullable-Reference-Types-Advanced-Guide]]
+- [Евгений Пешков](Evgeniy-Peshkov) «[.NET: Лечение зависимостей](Dependency-Treatment)»
+- [Андрей Дятлов](Andrey-Dyatlov) «[Nullable reference types — advanced guide](Nullable-Reference-Types-Advanced-Guide)»
 
 ## Место
 
-Встреча прошла в гостях у компании [[JetBrains]] по адресу: [Санкт-Петербург, Приморский проспект, 70](https://yandex.ru/maps/-/CGdnAIkg).
+Встреча прошла в гостях у компании [JetBrains](JetBrains) по адресу: [Санкт-Петербург, Приморский проспект, 70](https://yandex.ru/maps/-/CGdnAIkg).

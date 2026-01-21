@@ -4,5 +4,5 @@
 
 ---
 
-Доклад представил [[Дмитрий Елисеев|Dmitry-Eliseev]] в рамках [[Встречи KrdDotNet №1|KrdDotNet-1]].
+Доклад представил [Дмитрий Елисеев](Dmitry-Eliseev) в рамках [Встречи KrdDotNet №1](KrdDotNet-1).
 

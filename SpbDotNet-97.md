@@ -4,9 +4,9 @@
 
 ## Доклады
 
-- [[Никита Мошкалов|Nikita-Moshkalov]] [[«Метрики: где у кодовой базы руль и куда его поворачивать»|Metrics-Steering-Wheel]]
-- [[Анатолий Кулаков|Anatoly-Kulakov]], [[Никита Мошкалов|Nikita-Moshkalov]], [[Мария Константиниди|Mariya-Constantinidi]], [[Виталий Левченко|Vitaly-Levchenko]] [[«Круглый стол «Задача классификации разработчиков»»|Round-Table-Developer-Classifications]]
+- [Никита Мошкалов](Nikita-Moshkalov) «[Метрики: где у кодовой базы руль и куда его поворачивать](Metrics-Steering-Wheel)»
+- [Анатолий Кулаков](Anatoly-Kulakov), [Никита Мошкалов](Nikita-Moshkalov), [Мария Константиниди](Mariya-Constantinidi), [Виталий Левченко](Vitaly-Levchenko) «[Круглый стол «Задача классификации разработчиков»](Round-Table-Developer-Classifications)»
 
 ## Место
 
-Встреча прошла в гостях у [[ITGM]] по адресу: [Санкт-Петербург, Московский проспект, 97](https://yandex.ru/maps/-/CDFKQO~h).
+Встреча прошла в гостях у [ITGM](ITGM) по адресу: [Санкт-Петербург, Московский проспект, 97](https://yandex.ru/maps/-/CDFKQO~h).

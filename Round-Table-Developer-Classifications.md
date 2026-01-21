@@ -13,5 +13,5 @@
 
 ---
 
-Доклад представили [[Анатолий Кулаков|Anatoly-Kulakov]], [[Никита Мошкалов|Nikita-Moshkalov]], [[Мария Константиниди|Mariya-Constantinidi]] и [[Виталий Левченко|Vitaly-Levchenko]] в рамках [[Встречи SpbDotNet №97|SpbDotNet-97]].
+Доклад представили [Анатолий Кулаков](Anatoly-Kulakov), [Никита Мошкалов](Nikita-Moshkalov), [Мария Константиниди](Mariya-Constantinidi) и [Виталий Левченко](Vitaly-Levchenko) в рамках [Встречи SpbDotNet №97](SpbDotNet-97).
 

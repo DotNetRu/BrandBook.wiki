@@ -4,7 +4,7 @@
 
 ---
 
-Доклад представил [[Артём Журавлёв|Artem-Zhuravlev]] в рамках [[Встречи SpbDotNet №13|SpbDotNet-13]].
+Доклад представил [Артём Журавлёв](Artem-Zhuravlev) в рамках [Встречи SpbDotNet №13](SpbDotNet-13).
 
 ## Слайды
 

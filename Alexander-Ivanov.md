@@ -8,4 +8,4 @@
 
 ## Доклады
 
-- [[Простой и кросс-платформенный Web-сервер на базе .Net Framework|Simple-cross-platform-Web-server]] (28 ноября 2015 г.)
+- [Простой и кросс-платформенный Web-сервер на базе .Net Framework](Simple-cross-platform-Web-server) (28 ноября 2015 г.)

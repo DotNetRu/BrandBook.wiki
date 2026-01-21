@@ -4,8 +4,8 @@
 
 ## Доклады
 
-- [[Андрей Дятлов|Andrey-Dyatlov]] [[«Source Generators в действии»|Source-Generators-in-Action]]
+- [Андрей Дятлов](Andrey-Dyatlov) «[Source Generators в действии](Source-Generators-in-Action)»
 
 ## Место
 
-Встреча прошла в гостях у конференции [[Croc]], [[DotNext]] во всемирной сети «Интернет».
+Встреча прошла в гостях у конференции [Croc](Croc), [DotNext](DotNext) во всемирной сети «Интернет».

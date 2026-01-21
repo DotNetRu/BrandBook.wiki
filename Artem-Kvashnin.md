@@ -12,4 +12,4 @@ Senior Software Developer. Пишет на C# со школы, работал н
 
 ## Доклады
 
-- [[REST API клиенты для C#|REST-API-Clients-for-CSharp]] (11 апреля 2024 г.)
+- [REST API клиенты для C#](REST-API-Clients-for-CSharp) (11 апреля 2024 г.)

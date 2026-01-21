@@ -8,7 +8,7 @@
 
 ---
 
-Доклад представили [[Анатолий Кулаков|Anatoly-Kulakov]], [[Александр Кугушев|Alexander-Kugushev]], [[Артём Акуляков|Artem-Akulakov]], [[Алексей Мерсон|Alex-Merson]] и [[Никита Данилов|Nikita-Danilov]] в рамках [[Встречи SpbDotNet №61|SpbDotNet-61]].
+Доклад представили [Анатолий Кулаков](Anatoly-Kulakov), [Александр Кугушев](Alexander-Kugushev), [Артём Акуляков](Artem-Akulakov), [Алексей Мерсон](Alex-Merson) и [Никита Данилов](Nikita-Danilov) в рамках [Встречи SpbDotNet №61](SpbDotNet-61).
 
 ## Видео
 

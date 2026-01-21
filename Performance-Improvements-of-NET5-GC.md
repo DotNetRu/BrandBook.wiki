@@ -4,7 +4,7 @@
 
 ---
 
-Доклад представил [[Женя Рыжикова|Evgeniya-Ryzhikova]] в рамках [[Встречи SpbDotNet №64|SpbDotNet-64]].
+Доклад представил [Женя Рыжикова](Evgeniya-Ryzhikova) в рамках [Встречи SpbDotNet №64](SpbDotNet-64).
 
 ## Слайды
 

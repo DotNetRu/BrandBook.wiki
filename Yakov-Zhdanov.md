@@ -8,4 +8,4 @@
 
 ## Доклады
 
-- [[Знакомство с In-Memory Data Grid|Data-grid]] (20 мая 2016 г.)
+- [Знакомство с In-Memory Data Grid](Data-grid) (20 мая 2016 г.)

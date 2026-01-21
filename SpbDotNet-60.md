@@ -4,9 +4,9 @@
 
 ## Доклады
 
-- [[Артём Микулич|Artem-Mikulich]] [[«Как интегрироваться с (не-)надёжным third-party API при помощи Polly»|Integrate-Unreliable-API-using-Polly]]
-- [[Иван Патудин|Ivan-Patudin]] [[«gRPC и его реализация в .NET Core»|GRPC-and-Implementation-in-NET-Core]]
+- [Артём Микулич](Artem-Mikulich) «[Как интегрироваться с (не-)надёжным third-party API при помощи Polly](Integrate-Unreliable-API-using-Polly)»
+- [Иван Патудин](Ivan-Patudin) «[gRPC и его реализация в .NET Core](GRPC-and-Implementation-in-NET-Core)»
 
 ## Место
 
-Встреча прошла в гостях у компании [[EPAM]] во всемирной сети «Интернет».
+Встреча прошла в гостях у компании [EPAM](EPAM) во всемирной сети «Интернет».

@@ -4,8 +4,8 @@
 
 ## Доклады
 
-- [[Александр Павлов|Alexander-Pavlov]] [[«GC — жесть, о которой мы не заботимся»|GC-Tin-which-We-do-Not-Care]]
-- [[Рустам Сафин|Rustam-Safin]] [[«Фишечки Visual Studio и ReSharper»|Visual-Studio-and-ReSharper-Chips]]
+- [Александр Павлов](Alexander-Pavlov) «[GC — жесть, о которой мы не заботимся](GC-Tin-which-We-do-Not-Care)»
+- [Рустам Сафин](Rustam-Safin) «[Фишечки Visual Studio и ReSharper](Visual-Studio-and-ReSharper-Chips)»
 
 ## Место
 

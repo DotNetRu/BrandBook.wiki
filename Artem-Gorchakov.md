@@ -8,4 +8,4 @@
 
 ## Доклады
 
-- [[Reactive MVVM in .NET: 2018 edition|Reactive-MVVM-in-NET-2018-edition]] (12 апреля 2018 г.)
+- [Reactive MVVM in .NET: 2018 edition](Reactive-MVVM-in-NET-2018-edition) (12 апреля 2018 г.)

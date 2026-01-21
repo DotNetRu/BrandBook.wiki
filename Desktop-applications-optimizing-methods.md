@@ -6,7 +6,7 @@
 
 ---
 
-Доклад представил [[Сергей Сенцов|Sergey-Sentsov]] в рамках [[Встречи MskDotNet №4|MskDotNet-4]].
+Доклад представил [Сергей Сенцов](Sergey-Sentsov) в рамках [Встречи MskDotNet №4](MskDotNet-4).
 
 ## Слайды
 

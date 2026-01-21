@@ -4,9 +4,9 @@
 
 ## Доклады
 
-- [[Raffaele Rialdi|Raffaele-Rialdi]] [[«Deep dive into the ASP.NET Core authorization framework»|Deep-Dive-into-ASP-Core-Authorization]]
-- [[Konrad Kokosa|Konrad-Kokosa]] [[«Ref struct, ref readonly struct, ref returning, ref everything!»|Ref-Everything]]
+- [Raffaele Rialdi](Raffaele-Rialdi) «[Deep dive into the ASP.NET Core authorization framework](Deep-Dive-into-ASP-Core-Authorization)»
+- [Konrad Kokosa](Konrad-Kokosa) «[Ref struct, ref readonly struct, ref returning, ref everything!](Ref-Everything)»
 
 ## Место
 
-Встреча прошла в гостях у конференции [[Selectel]], [[DotNext]] по адресу: [Санкт-Петербург, Цветочная, 19](https://maps.yandex.ru/-/C6q5nXJx).
+Встреча прошла в гостях у конференции [Selectel](Selectel), [DotNext](DotNext) по адресу: [Санкт-Петербург, Цветочная, 19](https://maps.yandex.ru/-/C6q5nXJx).

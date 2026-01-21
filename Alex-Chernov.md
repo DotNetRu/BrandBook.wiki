@@ -14,4 +14,4 @@
 
 ## Доклады
 
-- [[Ansible для управления конфигурацией Windows|Ansible-for-Windows-Configuration-Management]] (28 февраля 2019 г.)
+- [Ansible для управления конфигурацией Windows](Ansible-for-Windows-Configuration-Management) (28 февраля 2019 г.)

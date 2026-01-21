@@ -13,4 +13,4 @@
 
 ## Доклады
 
-- [[Зачем мы пишем на F# в продакшене|Why-do-We-Write-in-FSharp-in-Production]] (12 марта 2020 г.)
+- [Зачем мы пишем на F# в продакшене](Why-do-We-Write-in-FSharp-in-Production) (12 марта 2020 г.)

@@ -6,7 +6,7 @@
 
 ---
 
-Доклад представил [[Кирилл Луценко|Kirill-Lutsenko]] в рамках [[Встречи SpbDotNet №35|SpbDotNet-35]].
+Доклад представил [Кирилл Луценко](Kirill-Lutsenko) в рамках [Встречи SpbDotNet №35](SpbDotNet-35).
 
 ## Демо
 

@@ -13,4 +13,4 @@
 
 ## Доклады
 
-- [[«Вещи» в «Интернете вещей»|Things-of-the-Internet-of-Things]] (21 марта 2017 г.)
+- [«Вещи» в «Интернете вещей»](Things-of-the-Internet-of-Things) (21 марта 2017 г.)

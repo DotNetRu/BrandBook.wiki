@@ -13,4 +13,4 @@
 
 ## Доклады
 
-- [[Xamarin vs Unity — Собираем грабли мобильной разработки под Android|Xamarin-vs-Unity-rakes-of-mobile-development-for-Android]] (23 марта 2019 г.)
+- [Xamarin vs Unity — Собираем грабли мобильной разработки под Android](Xamarin-vs-Unity-rakes-of-mobile-development-for-Android) (23 марта 2019 г.)

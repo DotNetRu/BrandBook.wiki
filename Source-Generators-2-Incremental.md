@@ -6,7 +6,7 @@
 
 ---
 
-Доклад представил [[Андрей Дятлов|Andrey-Dyatlov]] в рамках [[Встречи SpbDotNet №79|SpbDotNet-79]].
+Доклад представил [Андрей Дятлов](Andrey-Dyatlov) в рамках [Встречи SpbDotNet №79](SpbDotNet-79).
 
 ## Слайды
 

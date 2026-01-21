@@ -4,7 +4,7 @@
 
 ---
 
-Доклад представил [[Владимир Куропатка|Vladimir-Kuropatka]] в рамках [[Встречи SpbDotNet №110|SpbDotNet-110]].
+Доклад представил [Владимир Куропатка](Vladimir-Kuropatka) в рамках [Встречи SpbDotNet №110](SpbDotNet-110).
 
 ## Слайды
 

@@ -12,4 +12,4 @@
 
 ## Доклады
 
-- [[UUID — большая история маленькой структуры|UUID-Big-History-of-Small-Structure]] (23 января 2020 г.)
+- [UUID — большая история маленькой структуры](UUID-Big-History-of-Small-Structure) (23 января 2020 г.)

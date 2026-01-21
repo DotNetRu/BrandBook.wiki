@@ -4,9 +4,9 @@
 
 ## Доклады
 
-- [[Станислав Сидристый|Stanislav-Sidristy]] [[«Плагины к сервисам: безопасное расширение функциональности»|Plugins-for-Services]]
-- [[Евгений Пешков|Evgeniy-Peshkov]] [[«Асинхронность: не только async/await»|Asynchrony-Not-Just-Async-Await]]
+- [Станислав Сидристый](Stanislav-Sidristy) «[Плагины к сервисам: безопасное расширение функциональности](Plugins-for-Services)»
+- [Евгений Пешков](Evgeniy-Peshkov) «[Асинхронность: не только async/await](Asynchrony-Not-Just-Async-Await)»
 
 ## Место
 
-Встреча прошла в гостях у конференции [[ITMO]], [[DotNext]] по адресу: [Санкт-Петербург, Кронверкский пр., д.49, Университет «ИТМО», 4 этаж, аудитория 1404](https://yandex.ru/maps/-/CDccfSyC).
+Встреча прошла в гостях у конференции [ITMO](ITMO), [DotNext](DotNext) по адресу: [Санкт-Петербург, Кронверкский пр., д.49, Университет «ИТМО», 4 этаж, аудитория 1404](https://yandex.ru/maps/-/CDccfSyC).

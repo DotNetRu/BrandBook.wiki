@@ -4,7 +4,7 @@
 
 ---
 
-Доклад представил [[Евгений Тюменцев|Evgeniy-Tymencev]] в рамках [[Встречи OmsDotNet №3|OmsDotNet-3]].
+Доклад представил [Евгений Тюменцев](Evgeniy-Tymencev) в рамках [Встречи OmsDotNet №3](OmsDotNet-3).
 
 ## Слайды
 

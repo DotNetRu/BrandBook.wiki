@@ -4,7 +4,7 @@
 
 ---
 
-Доклад представил [[Филипп Бочаров|Filipp-Bocharov]] в рамках [[Встречи MskDotNet №40|MskDotNet-40]].
+Доклад представил [Филипп Бочаров](Filipp-Bocharov) в рамках [Встречи MskDotNet №40](MskDotNet-40).
 
 ## Слайды
 

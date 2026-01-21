@@ -8,8 +8,8 @@ Ozon.ru - крупный российский интернет-магазин, �
 
 ## Встречи
 
-- [[Встреча MskDotNet №30 (11 декабря 2018 г.)|MskDotNet-30]]
-- [[Встреча MskDotNet №38 (15 августа 2019 г.)|MskDotNet-38]]
-- [[Launch of .NET 7 (16 февраля 2023 г.)|SpbDotNet-86]]
-- [[Встреча MskDotNet №52 (10 апреля 2023 г.)|MskDotNet-52]]
-- [[Встреча SpbDotNet №98 (16 мая 2024 г.)|SpbDotNet-98]]
+- [Встреча MskDotNet №30 (11 декабря 2018 г.)](MskDotNet-30)
+- [Встреча MskDotNet №38 (15 августа 2019 г.)](MskDotNet-38)
+- [Launch of .NET 7 (16 февраля 2023 г.)](SpbDotNet-86)
+- [Встреча MskDotNet №52 (10 апреля 2023 г.)](MskDotNet-52)
+- [Встреча SpbDotNet №98 (16 мая 2024 г.)](SpbDotNet-98)

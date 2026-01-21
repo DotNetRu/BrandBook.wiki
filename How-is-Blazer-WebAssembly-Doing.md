@@ -4,7 +4,7 @@
 
 ---
 
-Доклад представил [[Роман Неволин|Roman-Nevolin]] в рамках [[Launch of .NET 6|SpbDotNet-80]].
+Доклад представил [Роман Неволин](Roman-Nevolin) в рамках [Launch of .NET 6](SpbDotNet-80).
 
 ## Слайды
 

@@ -6,7 +6,7 @@
 
 ---
 
-Доклад представил [[Артём Микулич|Artem-Mikulich]] в рамках [[Встречи SpbDotNet №60|SpbDotNet-60]].
+Доклад представил [Артём Микулич](Artem-Mikulich) в рамках [Встречи SpbDotNet №60](SpbDotNet-60).
 
 ## Демо
 

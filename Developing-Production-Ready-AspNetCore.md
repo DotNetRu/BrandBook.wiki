@@ -4,7 +4,7 @@ ASP.NET Core с каждой новой версией становится уд
 
 ---
 
-Доклад представил [[Дмитрий Поломошнов|Dmitry-Polomoshnov]] в рамках [[Встречи KznDotNet №3|KznDotNet-3]].
+Доклад представил [Дмитрий Поломошнов](Dmitry-Polomoshnov) в рамках [Встречи KznDotNet №3](KznDotNet-3).
 
 ## Слайды
 

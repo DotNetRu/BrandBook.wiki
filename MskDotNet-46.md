@@ -4,9 +4,9 @@
 
 ## Доклады
 
-- [[Марк Шевченко|Mark-Schevchenko]] [[«Микросервисы на С#»|Microservices-on-Csharp]]
-- [[Константин Густов|Konstantin-Gustov]] [[«Как вырастить open source в банке»|How-to-Grow-Open-Source-in-Bank]]
+- [Марк Шевченко](Mark-Schevchenko) «[Микросервисы на С#](Microservices-on-Csharp)»
+- [Константин Густов](Konstantin-Gustov) «[Как вырастить open source в банке](How-to-Grow-Open-Source-in-Bank)»
 
 ## Место
 
-Встреча прошла в гостях у конференции [[DotNext]] во всемирной сети «Интернет».
+Встреча прошла в гостях у конференции [DotNext](DotNext) во всемирной сети «Интернет».

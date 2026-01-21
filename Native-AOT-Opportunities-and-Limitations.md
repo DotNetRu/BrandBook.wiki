@@ -8,7 +8,7 @@
 
 ---
 
-Доклад представил [[Андрей Порожняков|Andrey-Porozhnyakov]] в рамках [[Встречи SpbDotNet №102|SpbDotNet-102]].
+Доклад представил [Андрей Порожняков](Andrey-Porozhnyakov) в рамках [Встречи SpbDotNet №102](SpbDotNet-102).
 
 ## Слайды
 

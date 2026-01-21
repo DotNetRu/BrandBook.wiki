@@ -4,7 +4,7 @@
 
 ---
 
-Доклад представил [[Всеволод Иванов|Vsevolod-Ivanov]] в рамках [[Встречи SpbDotNet №4|SpbDotNet-4]].
+Доклад представил [Всеволод Иванов](Vsevolod-Ivanov) в рамках [Встречи SpbDotNet №4](SpbDotNet-4).
 
 ## Слайды
 

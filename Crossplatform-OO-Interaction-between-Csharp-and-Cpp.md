@@ -10,7 +10,7 @@
 
 ---
 
-Доклад представил [[Никита Цуканов|Nikita-Tsukanov]] в рамках [[Встречи MskDotNet №38|MskDotNet-38]].
+Доклад представил [Никита Цуканов](Nikita-Tsukanov) в рамках [Встречи MskDotNet №38](MskDotNet-38).
 
 ## Слайды
 

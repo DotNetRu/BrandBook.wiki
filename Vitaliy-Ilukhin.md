@@ -10,5 +10,5 @@
 
 ## Доклады
 
-- [[TDD. Обзорный курс для новичков и профи|TDD-Overview-Course-for-Beginners-and-Professionals]] (14 декабря 2019 г.)
-- [[Круглый стол "Поговорим о TDD"|Round-Table-TDD]] (14 декабря 2019 г.)
+- [TDD. Обзорный курс для новичков и профи](TDD-Overview-Course-for-Beginners-and-Professionals) (14 декабря 2019 г.)
+- [Круглый стол "Поговорим о TDD"](Round-Table-TDD) (14 декабря 2019 г.)

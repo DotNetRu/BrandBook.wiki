@@ -8,4 +8,4 @@
 
 ## Доклады
 
-- [[SSO на базе OpenId Connect в корпоративной системе|SSO-and-OpenId-in-Corporate-System]] (14 марта 2019 г.)
+- [SSO на базе OpenId Connect в корпоративной системе](SSO-and-OpenId-in-Corporate-System) (14 марта 2019 г.)

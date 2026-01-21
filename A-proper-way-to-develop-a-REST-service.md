@@ -4,7 +4,7 @@
 
 ---
 
-Доклад представил [[Сергей Огородников|Sergey-Ogorodnikov]] в рамках [[Встречи OmsDotNet №2|OmsDotNet-2]].
+Доклад представил [Сергей Огородников](Sergey-Ogorodnikov) в рамках [Встречи OmsDotNet №2](OmsDotNet-2).
 
 ## Слайды
 

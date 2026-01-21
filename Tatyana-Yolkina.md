@@ -12,4 +12,4 @@
 
 ## Доклады
 
-- [[ElasticSearch для .NET|ElasticSearch-for-NET]] (18 января 2018 г.)
+- [ElasticSearch для .NET](ElasticSearch-for-NET) (18 января 2018 г.)

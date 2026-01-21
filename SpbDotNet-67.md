@@ -4,8 +4,8 @@
 
 ## Доклады
 
-- [[Сергей Баранов|Sergey-Baranov]] [[«Event Storming: избавляемся от предположений в коде»|Event-Storming]]
+- [Сергей Баранов](Sergey-Baranov) «[Event Storming: избавляемся от предположений в коде](Event-Storming)»
 
 ## Место
 
-Встреча прошла в гостях у компании [[JetBrains]], [[Kontur]] во всемирной сети «Интернет».
+Встреча прошла в гостях у компании [JetBrains](JetBrains), [Kontur](Kontur) во всемирной сети «Интернет».

@@ -4,7 +4,7 @@
 
 ---
 
-Доклад представил [[Павел Кульбида|Pavel-Kulbida]] в рамках [[Октябрьский OmsFullStack Meetup|OmsDotNet-5]].
+Доклад представил [Павел Кульбида](Pavel-Kulbida) в рамках [Октябрьский OmsFullStack Meetup](OmsDotNet-5).
 
 ## Слайды
 

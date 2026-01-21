@@ -4,7 +4,7 @@
 
 ---
 
-Доклад представили [[Виталий Илюхин|Vitaliy-Ilukhin]] и [[Евгений Макаров|Evgeniy-Makarov]] в рамках [[MskDotNet Субботник 2019|MskDotNet-42]].
+Доклад представили [Виталий Илюхин](Vitaliy-Ilukhin) и [Евгений Макаров](Evgeniy-Makarov) в рамках [MskDotNet Субботник 2019](MskDotNet-42).
 
 ## Слайды
 

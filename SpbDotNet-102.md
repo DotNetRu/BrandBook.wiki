@@ -4,9 +4,9 @@
 
 ## Доклады
 
-- [[Дмитрий Егоров|Dmitry-Egorov]] [[«Использование АОП в .NET»|Using-AOP-in-DotNet]]
-- [[Андрей Порожняков|Andrey-Porozhnyakov]] [[«Native AOT. Возможности и ограничения»|Native-AOT-Opportunities-and-Limitations]]
+- [Дмитрий Егоров](Dmitry-Egorov) «[Использование АОП в .NET](Using-AOP-in-DotNet)»
+- [Андрей Порожняков](Andrey-Porozhnyakov) «[Native AOT. Возможности и ограничения](Native-AOT-Opportunities-and-Limitations)»
 
 ## Место
 
-Встреча прошла в гостях у конференции [[AtiSu]], [[DotNext]] по адресу: [Санкт-Петербург, Выборгская набережная, д. 47 (БЦ «Гренадерский»)](https://yandex.ru/maps/-/CCUw5LcZ3A).
+Встреча прошла в гостях у конференции [AtiSu](AtiSu), [DotNext](DotNext) по адресу: [Санкт-Петербург, Выборгская набережная, д. 47 (БЦ «Гренадерский»)](https://yandex.ru/maps/-/CCUw5LcZ3A).

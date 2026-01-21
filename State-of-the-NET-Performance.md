@@ -9,7 +9,7 @@ And how all of these things help build zero-copy streams aka Channels/Pipelines 
 
 ---
 
-Доклад представил [[Adam Sitnik|Adam-Sitnik]] в рамках [[Встречи MskDotNet №5|MskDotNet-5]].
+Доклад представил [Adam Sitnik](Adam-Sitnik) в рамках [Встречи MskDotNet №5](MskDotNet-5).
 
 ## Слайды
 

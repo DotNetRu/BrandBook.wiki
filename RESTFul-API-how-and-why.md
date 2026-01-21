@@ -4,7 +4,7 @@
 
 ---
 
-Доклад представил [[Юлия Цисык|Yulia-Tsisyk]] в рамках [[Встречи MskDotNet №2|MskDotNet-2]].
+Доклад представил [Юлия Цисык](Yulia-Tsisyk) в рамках [Встречи MskDotNet №2](MskDotNet-2).
 
 ## Слайды
 

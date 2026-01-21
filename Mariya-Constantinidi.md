@@ -8,4 +8,4 @@
 
 ## Доклады
 
-- [[Круглый стол «Задача классификации разработчиков»|Round-Table-Developer-Classifications]] (4 мая 2024 г.)
+- [Круглый стол «Задача классификации разработчиков»](Round-Table-Developer-Classifications) (4 мая 2024 г.)

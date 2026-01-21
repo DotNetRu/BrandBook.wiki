@@ -4,7 +4,7 @@
 
 ---
 
-Доклад представил [[Вячеслав Михайлов|Vyacheslav-Mikhaylov]] в рамках [[Встречи MskDotNet №2|MskDotNet-2]].
+Доклад представил [Вячеслав Михайлов](Vyacheslav-Mikhaylov) в рамках [Встречи MskDotNet №2](MskDotNet-2).
 
 ## Слайды
 

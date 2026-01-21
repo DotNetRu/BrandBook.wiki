@@ -12,5 +12,5 @@
 
 ## Доклады
 
-- [[Sharing общих сборок между процессами и доменами в IIS|Sharing-Common-Assemblies]] (28 февраля 2018 г.)
-- [[Миграция приложения с MS SQL Server на PostgreSQL|Migrating-from-MSSQL-to-PostgreSQL]] (17 июня 2021 г.)
+- [Sharing общих сборок между процессами и доменами в IIS](Sharing-Common-Assemblies) (28 февраля 2018 г.)
+- [Миграция приложения с MS SQL Server на PostgreSQL](Migrating-from-MSSQL-to-PostgreSQL) (17 июня 2021 г.)

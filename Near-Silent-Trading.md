@@ -6,7 +6,7 @@ The presentation will start with a Trading 101 before diving into how a collabor
 
 ---
 
-Доклад представил [[Chris Ryder|Chris-Ryder]] в рамках [[Встречи SpbDotNet №50|SpbDotNet-50]].
+Доклад представил [Chris Ryder](Chris-Ryder) в рамках [Встречи SpbDotNet №50](SpbDotNet-50).
 
 ## Слайды
 

@@ -4,7 +4,7 @@
 
 ---
 
-Доклад представили [[Леонид Андриевский|Leonid-Andrievskiy]], [[Павел Хрулёв|Pavel-Khrulev]], [[Александр Чертов|Alexander-Chertov]] и [[Алексей Чурбанов|Alexey-Churbanov]] в рамках [[Встречи MskDotNet №48|MskDotNet-48]].
+Доклад представили [Леонид Андриевский](Leonid-Andrievskiy), [Павел Хрулёв](Pavel-Khrulev), [Александр Чертов](Alexander-Chertov) и [Алексей Чурбанов](Alexey-Churbanov) в рамках [Встречи MskDotNet №48](MskDotNet-48).
 
 ## Видео
 

@@ -4,5 +4,5 @@
 
 ---
 
-Доклад представил [[Серафим Прозоров|Serafim-Prozorov]] в рамках [[Встречи MskDotNet №19|MskDotNet-19]].
+Доклад представил [Серафим Прозоров](Serafim-Prozorov) в рамках [Встречи MskDotNet №19](MskDotNet-19).
 

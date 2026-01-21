@@ -22,5 +22,5 @@
 
 ## Доклады
 
-- [[Event Storming: избавляемся от предположений в коде|Event-Storming]] (8 апреля 2021 г.)
-- [[Воркшоп Event Storming|Master-Class-Event-Storming]] (14 апреля 2021 г.)
+- [Event Storming: избавляемся от предположений в коде](Event-Storming) (8 апреля 2021 г.)
+- [Воркшоп Event Storming](Master-Class-Event-Storming) (14 апреля 2021 г.)

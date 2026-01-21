@@ -4,7 +4,7 @@
 
 ---
 
-Доклад представил [[Илья Черторыльский|Ilya-Chertorylsky]] в рамках [[Встречи MskDotNet №34|MskDotNet-34]].
+Доклад представил [Илья Черторыльский](Ilya-Chertorylsky) в рамках [Встречи MskDotNet №34](MskDotNet-34).
 
 ## Видео
 

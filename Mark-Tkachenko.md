@@ -13,4 +13,4 @@ Backend разработчик в AtlasDelivery. В свободное от ра
 
 ## Доклады
 
-- [[Virtual actors: что, как и зачем.|Virtual-Actors-What-How-Why]] (14 декабря 2019 г.)
+- [Virtual actors: что, как и зачем.](Virtual-Actors-What-How-Why) (14 декабря 2019 г.)

@@ -4,7 +4,7 @@
 
 ---
 
-Доклад представил [[Виктор Васильев|Victor-Vasilyev]] в рамках [[Встречи MskDotNet №16|MskDotNet-16]].
+Доклад представил [Виктор Васильев](Victor-Vasilyev) в рамках [Встречи MskDotNet №16](MskDotNet-16).
 
 ## Видео
 

@@ -13,4 +13,4 @@
 
 ## Доклады
 
-- [[Поддержка C# 8 Async Streams в ReSharper 2019.1|CSharp-8-Async-Streams-in-ReSharper-2019]] (18 апреля 2019 г.)
+- [Поддержка C# 8 Async Streams в ReSharper 2019.1](CSharp-8-Async-Streams-in-ReSharper-2019) (18 апреля 2019 г.)

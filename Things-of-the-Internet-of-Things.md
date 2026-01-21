@@ -4,7 +4,7 @@
 
 ---
 
-Доклад представил [[Александр Сурков|Alexander-Surkov]] в рамках [[Встречи MskDotNet №8|MskDotNet-8]].
+Доклад представил [Александр Сурков](Alexander-Surkov) в рамках [Встречи MskDotNet №8](MskDotNet-8).
 
 ## Слайды
 

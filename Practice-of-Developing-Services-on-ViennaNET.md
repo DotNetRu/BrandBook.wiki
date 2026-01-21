@@ -4,7 +4,7 @@
 
 ---
 
-Доклад представил [[Сергей Огородников|Sergey-Ogorodnikov]] в рамках [[Встречи MskDotNet №47|MskDotNet-47]].
+Доклад представил [Сергей Огородников](Sergey-Ogorodnikov) в рамках [Встречи MskDotNet №47](MskDotNet-47).
 
 ## Слайды
 

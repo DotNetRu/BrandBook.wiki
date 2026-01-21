@@ -8,4 +8,4 @@
 
 ## Доклады
 
-- [[Технологии Microsoft для актуальных трендов|Microsoft-Technologies-Current-Trends]] (30 сентября 2017 г.)
+- [Технологии Microsoft для актуальных трендов](Microsoft-Technologies-Current-Trends) (30 сентября 2017 г.)

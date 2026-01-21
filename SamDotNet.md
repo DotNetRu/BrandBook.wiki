@@ -2,8 +2,8 @@
 
 ## Встречи
 
-- [[Встреча SamDotNet №1 (28 августа 2019 г.)|SamDotNet-1]]: _[[Алексей Капустяненко|Alex-Kapustyanenko]]_, _[[Алексей Чиркин|Alex-Chirkin]]_
+- [Встреча SamDotNet №1 (28 августа 2019 г.)](SamDotNet-1): _[Алексей Капустяненко](Alex-Kapustyanenko)_, _[Алексей Чиркин](Alex-Chirkin)_
 
 ## Друзья
 
-- [[EPAM|EPAM]]
+[- EPAM](EPAM)

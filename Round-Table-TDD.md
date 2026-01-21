@@ -4,5 +4,5 @@
 
 ---
 
-Доклад представили [[Евгений Макаров|Evgeniy-Makarov]], [[Никита Цуканов|Nikita-Tsukanov]], [[Кирилл Маурин|Kirill-Maurin]] и [[Виталий Илюхин|Vitaliy-Ilukhin]] в рамках [[MskDotNet Субботник 2019|MskDotNet-42]].
+Доклад представили [Евгений Макаров](Evgeniy-Makarov), [Никита Цуканов](Nikita-Tsukanov), [Кирилл Маурин](Kirill-Maurin) и [Виталий Илюхин](Vitaliy-Ilukhin) в рамках [MskDotNet Субботник 2019](MskDotNet-42).
 

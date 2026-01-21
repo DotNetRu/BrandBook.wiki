@@ -4,7 +4,7 @@
 
 ---
 
-Доклад представил [[Андрей Парамонов|Andrey-Paramonov]] в рамках [[Встречи MskDotNet №52|MskDotNet-52]].
+Доклад представил [Андрей Парамонов](Andrey-Paramonov) в рамках [Встречи MskDotNet №52](MskDotNet-52).
 
 ## Слайды
 

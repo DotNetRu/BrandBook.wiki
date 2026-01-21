@@ -4,9 +4,9 @@
 
 ## Доклады
 
-- [[Евгений Пешков|Evgeniy-Peshkov]] [[«ConcurrencyToolkit»|ConcurrencyToolkit]]
-- [[Георгий Круглов|Georgy-Kruglov]] [[«Blazor: Frontend For Backend»|Blazor-Frontend-for-Backend]]
+- [Евгений Пешков](Evgeniy-Peshkov) «[ConcurrencyToolkit](ConcurrencyToolkit)»
+- [Георгий Круглов](Georgy-Kruglov) «[Blazor: Frontend For Backend](Blazor-Frontend-for-Backend)»
 
 ## Место
 
-Встреча прошла в гостях у компании [[AtiSu]] по адресу: [Санкт-Петербург, Выборгская набережная, д. 47 (БЦ «Гренадерский»)](https://yandex.ru/maps/-/CCUw5LcZ3A).
+Встреча прошла в гостях у компании [AtiSu](AtiSu) по адресу: [Санкт-Петербург, Выборгская набережная, д. 47 (БЦ «Гренадерский»)](https://yandex.ru/maps/-/CCUw5LcZ3A).

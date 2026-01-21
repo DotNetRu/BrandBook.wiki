@@ -8,5 +8,5 @@
 
 ## Доклады
 
-- [[Автоматизация, ожидания и реальность|Automation-Expectations-and-Reality]] (25 октября 2018 г.)
-- [[Качество кода|Quality-Of-The-Code]] (27 июля 2019 г.)
+- [Автоматизация, ожидания и реальность](Automation-Expectations-and-Reality) (25 октября 2018 г.)
+- [Качество кода](Quality-Of-The-Code) (27 июля 2019 г.)

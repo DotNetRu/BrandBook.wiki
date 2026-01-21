@@ -4,7 +4,7 @@
 
 ---
 
-Доклад представил [[Евгений Фирстов|Evgeniy-Firstov]] в рамках [[Встречи EkbDotNet №1|EkbDotNet-1]].
+Доклад представил [Евгений Фирстов](Evgeniy-Firstov) в рамках [Встречи EkbDotNet №1](EkbDotNet-1).
 
 ## Слайды
 

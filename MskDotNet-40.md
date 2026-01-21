@@ -4,9 +4,9 @@
 
 ## Доклады
 
-- [[Филипп Бочаров|Filipp-Bocharov]] [[«Наблюдаемость .NET приложений»|Observability-NET-Applications]]
-- [[Илья Ефимов|Ilya-Efimov]] [[«Обзор Xamarin Forms»|Overview-Xamarin-Forms]]
+- [Филипп Бочаров](Filipp-Bocharov) «[Наблюдаемость .NET приложений](Observability-NET-Applications)»
+- [Илья Ефимов](Ilya-Efimov) «[Обзор Xamarin Forms](Overview-Xamarin-Forms)»
 
 ## Место
 
-Встреча прошла в гостях у компании [[MTS]] по адресу: [Проспект Андропова, 18, корпус 1](https://yandex.ru/maps/-/CGhGVPL7).
+Встреча прошла в гостях у компании [MTS](MTS) по адресу: [Проспект Андропова, 18, корпус 1](https://yandex.ru/maps/-/CGhGVPL7).

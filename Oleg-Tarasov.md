@@ -14,4 +14,4 @@
 
 ## Доклады
 
-- [[Помочь всем человекам: зачем мы написали свой движок чат-бота|Help-all-humans-why-we-created-our-own-chatbot-engine]] (31 января 2019 г.)
+- [Помочь всем человекам: зачем мы написали свой движок чат-бота](Help-all-humans-why-we-created-our-own-chatbot-engine) (31 января 2019 г.)

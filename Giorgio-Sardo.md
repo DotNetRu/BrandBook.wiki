@@ -12,4 +12,4 @@ Senior Director, Partner App Experiences
 
 ## Доклады
 
-- [[MskDotNet QnA with Giorgio Sardo|MskDotNet-QnA-with-Giorgio-Sardo]] (4 июня 2018 г.)
+- [MskDotNet QnA with Giorgio Sardo](MskDotNet-QnA-with-Giorgio-Sardo) (4 июня 2018 г.)

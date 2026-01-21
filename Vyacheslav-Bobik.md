@@ -12,4 +12,4 @@
 
 ## Доклады
 
-- [[NancyFx для самых маленьких|Nancy-for-Little-Ones]] (31 января 2018 г.)
+- [NancyFx для самых маленьких](Nancy-for-Little-Ones) (31 января 2018 г.)

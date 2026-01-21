@@ -4,7 +4,7 @@
 
 ---
 
-Доклад представил [[Дмитрий Вознесенский|Dmitry-Voznesensky]] в рамках [[Встречи MskDotNet №22|MskDotNet-22]].
+Доклад представил [Дмитрий Вознесенский](Dmitry-Voznesensky) в рамках [Встречи MskDotNet №22](MskDotNet-22).
 
 ## Видео
 

@@ -12,4 +12,4 @@ Chief Architect (Dodo Brands). Работает в Dodo Pizza 6 лет. Долг
 
 ## Доклады
 
-- [[ Зачем мы пишем сотни гигабайтов логов в сутки и как в них что-то найти|Why-We-Write-Hundreds-of-Logs-and-How-To-Search-in-Them]] (5 августа 2021 г.)
+- [ Зачем мы пишем сотни гигабайтов логов в сутки и как в них что-то найти](Why-We-Write-Hundreds-of-Logs-and-How-To-Search-in-Them) (5 августа 2021 г.)

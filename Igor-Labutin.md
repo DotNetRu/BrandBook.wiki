@@ -13,8 +13,8 @@
 
 ## Доклады
 
-- [[WCF: Удобно или проблемно?|Practice-WCF]] (2 апреля 2016 г.)
-- [[Продвинутое использование NuGet и MSBuild|Advanced-use-of-NuGet-and-MSBuild]] (13 апреля 2017 г.)
-- [[Коллекционируем данные в .NET|Collecting-Data-in-Net]] (19 декабря 2017 г.)
-- [[Web API: версионирование и дизайн|Round-Table-Web-API]] (18 ноября 2020 г.)
-- [[Что нового в .NET 7 и C# 11|What-is-New-in-DotNet-7-and-CSharp-11]] (21 марта 2023 г.)
+- [WCF: Удобно или проблемно?](Practice-WCF) (2 апреля 2016 г.)
+- [Продвинутое использование NuGet и MSBuild](Advanced-use-of-NuGet-and-MSBuild) (13 апреля 2017 г.)
+- [Коллекционируем данные в .NET](Collecting-Data-in-Net) (19 декабря 2017 г.)
+- [Web API: версионирование и дизайн](Round-Table-Web-API) (18 ноября 2020 г.)
+- [Что нового в .NET 7 и C# 11](What-is-New-in-DotNet-7-and-CSharp-11) (21 марта 2023 г.)

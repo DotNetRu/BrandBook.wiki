@@ -4,7 +4,7 @@
 
 ---
 
-Доклад представил [[Александр Кугушев|Alexander-Kugushev]] в рамках [[Встречи SpbDotNet №22|SpbDotNet-22]].
+Доклад представил [Александр Кугушев](Alexander-Kugushev) в рамках [Встречи SpbDotNet №22](SpbDotNet-22).
 
 ## Слайды
 

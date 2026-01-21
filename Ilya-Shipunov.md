@@ -8,5 +8,5 @@
 
 ## Доклады
 
-- [[C# 9 Records|CSharp9-Records]] (28 января 2021 г.)
-- [[C# 10 Record structs|CSharp10-Record-Structs]] (27 января 2022 г.)
+- [C# 9 Records](CSharp9-Records) (28 января 2021 г.)
+- [C# 10 Record structs](CSharp10-Record-Structs) (27 января 2022 г.)

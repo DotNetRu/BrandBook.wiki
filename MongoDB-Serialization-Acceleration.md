@@ -6,7 +6,7 @@
 
 ---
 
-Доклад представил [[Алексей Троепольский|Alexey-Troepolskiy]] в рамках [[Встречи SpbDotNet №109|SpbDotNet-109]].
+Доклад представил [Алексей Троепольский](Alexey-Troepolskiy) в рамках [Встречи SpbDotNet №109](SpbDotNet-109).
 
 ## Слайды
 

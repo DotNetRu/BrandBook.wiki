@@ -10,4 +10,4 @@ Full Stack Software developer, Team Lead.
 
 ## Доклады
 
-- [[Исключения среди Исключений в .NET|Exceptions-Among-Exceptions]] (21 июля 2021 г.)
+- [Исключения среди Исключений в .NET](Exceptions-Among-Exceptions) (21 июля 2021 г.)

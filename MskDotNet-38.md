@@ -4,9 +4,9 @@
 
 ## Доклады
 
-- [[Роман Неволин|Roman-Nevolin]] [[«Почему ваша архитектура функциональная и как с этим жить»|Why-your-architecture-is-functional]]
-- [[Никита Цуканов|Nikita-Tsukanov]] [[«Кросс-платформенное объектно-ориентированное взаимодействие C# и C++»|Crossplatform-OO-Interaction-between-Csharp-and-Cpp]]
+- [Роман Неволин](Roman-Nevolin) «[Почему ваша архитектура функциональная и как с этим жить](Why-your-architecture-is-functional)»
+- [Никита Цуканов](Nikita-Tsukanov) «[Кросс-платформенное объектно-ориентированное взаимодействие C# и C++](Crossplatform-OO-Interaction-between-Csharp-and-Cpp)»
 
 ## Место
 
-Встреча прошла в гостях у компании [[Ozon]] по адресу: [Пресненская наб.,10, Башня «На набережной» Москва-Сити](https://yandex.ru/maps/-/CBRsiDBkHB).
+Встреча прошла в гостях у компании [Ozon](Ozon) по адресу: [Пресненская наб.,10, Башня «На набережной» Москва-Сити](https://yandex.ru/maps/-/CBRsiDBkHB).

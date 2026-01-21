@@ -8,4 +8,4 @@
 
 ## Доклады
 
-- [[На стыке управляемого и неуправляемого миров|At-the-Junction-of-Managed-and-Unmanaged-Worlds]] (8 ноября 2018 г.)
+- [На стыке управляемого и неуправляемого миров](At-the-Junction-of-Managed-and-Unmanaged-Worlds) (8 ноября 2018 г.)

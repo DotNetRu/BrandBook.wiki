@@ -4,7 +4,7 @@
 
 ---
 
-Доклад представили [[Дмитрий Елисеев|Dmitry-Eliseev]] и [[Роман Щербаков|Roman-Shcherbakov]] в рамках [[Встречи SpbDotNet №58|SpbDotNet-58]].
+Доклад представили [Дмитрий Елисеев](Dmitry-Eliseev) и [Роман Щербаков](Roman-Shcherbakov) в рамках [Встречи SpbDotNet №58](SpbDotNet-58).
 
 ## Демо
 

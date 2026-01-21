@@ -8,4 +8,4 @@
 
 ## Доклады
 
-- [[OAuth для .NET|OAuth-for-NET]] (23 июля 2016 г.)
+- [OAuth для .NET](OAuth-for-NET) (23 июля 2016 г.)

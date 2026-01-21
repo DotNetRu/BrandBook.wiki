@@ -4,7 +4,7 @@
 
 ---
 
-Доклад представили [[Сергей Огородников|Sergey-Ogorodnikov]] и [[Алия Латыпова|Alya-Latypova]] в рамках [[Октябрьский OmsFullStack Meetup|OmsDotNet-5]].
+Доклад представили [Сергей Огородников](Sergey-Ogorodnikov) и [Алия Латыпова](Alya-Latypova) в рамках [Октябрьский OmsFullStack Meetup](OmsDotNet-5).
 
 ## Слайды
 

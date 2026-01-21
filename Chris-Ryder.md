@@ -12,4 +12,4 @@ Development Team Lead, Digital Trading
 
 ## Доклады
 
-- [[Near Silent Trading|Near-Silent-Trading]] (10 сентября 2019 г.)
+- [Near Silent Trading](Near-Silent-Trading) (10 сентября 2019 г.)

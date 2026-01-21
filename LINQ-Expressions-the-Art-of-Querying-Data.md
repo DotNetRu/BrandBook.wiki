@@ -8,7 +8,7 @@
 
 ---
 
-Доклад представил [[Денис Цветцих|Denis-Tsvettsikh]] в рамках [[Встречи SpbDotNet №94|SpbDotNet-94]].
+Доклад представил [Денис Цветцих](Denis-Tsvettsikh) в рамках [Встречи SpbDotNet №94](SpbDotNet-94).
 
 ## Слайды
 

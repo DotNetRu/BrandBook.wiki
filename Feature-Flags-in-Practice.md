@@ -4,7 +4,7 @@
 
 ---
 
-Доклад представил [[Михаил Руковишников|Mikhail-Rukavishnikov]] в рамках [[Встречи SpbDotNet №90|SpbDotNet-90]].
+Доклад представил [Михаил Руковишников](Mikhail-Rukavishnikov) в рамках [Встречи SpbDotNet №90](SpbDotNet-90).
 
 ## Демо
 

@@ -17,7 +17,7 @@
 
 ---
 
-Доклад представил [[Станислав Продан|Stanislav-Prodan]] в рамках [[Встречи MskDotNet №49|MskDotNet-49]].
+Доклад представил [Станислав Продан](Stanislav-Prodan) в рамках [Встречи MskDotNet №49](MskDotNet-49).
 
 ## Демо
 

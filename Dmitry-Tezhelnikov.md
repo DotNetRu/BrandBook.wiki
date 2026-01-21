@@ -8,4 +8,4 @@
 
 ## Доклады
 
-- [[Разработка вэб-решений с использованием ASP.NET Core и React.JS|Development-web-using-Asp-NET-Core-and-React-JS]] (25 мая 2017 г.)
+- [Разработка вэб-решений с использованием ASP.NET Core и React.JS](Development-web-using-Asp-NET-Core-and-React-JS) (25 мая 2017 г.)

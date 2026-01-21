@@ -4,7 +4,7 @@
 
 ---
 
-Доклад представили [[Станислав Капулкин|Stanislav-Kapulkin]] и [[Владислав Цендровский|Vladislav-Tsendrovsky]] в рамках [[Встречи SpbDotNet №41|SpbDotNet-41]].
+Доклад представили [Станислав Капулкин](Stanislav-Kapulkin) и [Владислав Цендровский](Vladislav-Tsendrovsky) в рамках [Встречи SpbDotNet №41](SpbDotNet-41).
 
 ## Слайды
 

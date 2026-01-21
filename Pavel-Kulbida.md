@@ -15,4 +15,4 @@
 
 ## Доклады
 
-- [[OmsDotNet Community|OmsDotNet-Community-2019]] (17 октября 2019 г.)
+- [OmsDotNet Community](OmsDotNet-Community-2019) (17 октября 2019 г.)

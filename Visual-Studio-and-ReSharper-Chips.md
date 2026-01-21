@@ -4,5 +4,5 @@
 
 ---
 
-Доклад представил [[Рустам Сафин|Rustam-Safin]] в рамках [[Встречи UfaDotNet №1|UfaDotNet-1]].
+Доклад представил [Рустам Сафин](Rustam-Safin) в рамках [Встречи UfaDotNet №1](UfaDotNet-1).
 

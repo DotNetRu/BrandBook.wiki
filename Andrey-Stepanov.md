@@ -12,4 +12,4 @@
 
 ## Доклады
 
-- [[Круглый стол HR и IT: дружить нельзя воевать|Round-Table-HR-and-IT-Friends-or-Fight]] (23 марта 2019 г.)
+- [Круглый стол HR и IT: дружить нельзя воевать](Round-Table-HR-and-IT-Friends-or-Fight) (23 марта 2019 г.)

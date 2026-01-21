@@ -8,4 +8,4 @@ https://mts.ru/
 
 ## Встречи
 
-- [[Встреча MskDotNet №40 (10 октября 2019 г.)|MskDotNet-40]]
+- [Встреча MskDotNet №40 (10 октября 2019 г.)](MskDotNet-40)

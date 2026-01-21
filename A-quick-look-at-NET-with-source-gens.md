@@ -4,7 +4,7 @@
 
 ---
 
-Доклад представил [[Илья Александров|Ilya-Alexandrov]] в рамках [[Встречи SevDotNet №2|SevDotNet-2]].
+Доклад представил [Илья Александров](Ilya-Alexandrov) в рамках [Встречи SevDotNet №2](SevDotNet-2).
 
 ## Слайды
 

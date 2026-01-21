@@ -12,4 +12,4 @@
 
 ## Доклады
 
-- [[C# 10: Interpolated string handlers|CSharp10-Interpolated-String-Handlers]] (27 января 2022 г.)
+- [C# 10: Interpolated string handlers](CSharp10-Interpolated-String-Handlers) (27 января 2022 г.)

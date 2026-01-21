@@ -14,4 +14,4 @@ Backend разработчик, интересуется всем, что свя
 
 ## Доклады
 
-- [[HttpClient: основные ошибки и способы как их избежать|HttpClient-Basic-Errors-and-How-to-Avoid-Them]] (3 октября 2019 г.)
+- [HttpClient: основные ошибки и способы как их избежать](HttpClient-Basic-Errors-and-How-to-Avoid-Them) (3 октября 2019 г.)

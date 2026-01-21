@@ -4,7 +4,7 @@
 
 ---
 
-Доклад представил [[Марк Шевченко|Mark-Schevchenko]] в рамках [[Встречи MskDotNet №46|MskDotNet-46]].
+Доклад представил [Марк Шевченко](Mark-Schevchenko) в рамках [Встречи MskDotNet №46](MskDotNet-46).
 
 ## Слайды
 

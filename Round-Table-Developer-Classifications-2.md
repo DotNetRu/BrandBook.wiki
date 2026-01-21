@@ -13,5 +13,5 @@
 
 ---
 
-Доклад представил [[Никита Мошкалов|Nikita-Moshkalov]] в рамках [[Встречи SpbDotNet №108 на ITGM|SpbDotNet-108]].
+Доклад представил [Никита Мошкалов](Nikita-Moshkalov) в рамках [Встречи SpbDotNet №108 на ITGM](SpbDotNet-108).
 

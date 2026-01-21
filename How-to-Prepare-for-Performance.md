@@ -4,5 +4,5 @@
 
 ---
 
-Доклад представил [[Серафима Лебедева|Seraphima-Lebedeva]] в рамках [[Встречи SpbDotNet №85|SpbDotNet-85]].
+Доклад представил [Серафима Лебедева](Seraphima-Lebedeva) в рамках [Встречи SpbDotNet №85](SpbDotNet-85).
 

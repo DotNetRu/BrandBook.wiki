@@ -6,7 +6,7 @@
 
 ---
 
-Доклад представил [[Евгений Пешков|Evgeniy-Peshkov]] в рамках [[Встречи SpbDotNet №93|SpbDotNet-93]].
+Доклад представил [Евгений Пешков](Evgeniy-Peshkov) в рамках [Встречи SpbDotNet №93](SpbDotNet-93).
 
 ## Демо
 

@@ -10,4 +10,4 @@ Team lead команды .NET-разработчиков в Altenar. В унив
 
 ## Доклады
 
-- [[Дружим .NET и PostgreSQL Serializable с параллельностью|PostgreSQL-Serializable]] (5 декабря 2024 г.)
+- [Дружим .NET и PostgreSQL Serializable с параллельностью](PostgreSQL-Serializable) (5 декабря 2024 г.)

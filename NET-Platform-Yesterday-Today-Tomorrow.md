@@ -4,5 +4,5 @@
 
 ---
 
-Доклад представил [[Анатолий Кулаков|Anatoly-Kulakov]] в рамках [[Встречи SpbDotNet №34|SpbDotNet-34]].
+Доклад представил [Анатолий Кулаков](Anatoly-Kulakov) в рамках [Встречи SpbDotNet №34](SpbDotNet-34).
 

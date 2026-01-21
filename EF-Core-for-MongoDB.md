@@ -5,7 +5,7 @@
 
 ---
 
-Доклад представил [[Виктор Дзицкий|Victor-Dzitskiy]] в рамках [[Встречи SevDotNet №2|SevDotNet-2]].
+Доклад представил [Виктор Дзицкий](Victor-Dzitskiy) в рамках [Встречи SevDotNet №2](SevDotNet-2).
 
 ## Слайды
 

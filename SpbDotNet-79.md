@@ -4,7 +4,7 @@
 
 ## Доклады
 
-- [[Андрей Дятлов|Andrey-Dyatlov]] [[«Source generators v2.0 — инкрементальные генераторы»|Source-Generators-2-Incremental]]
+- [Андрей Дятлов](Andrey-Dyatlov) «[Source generators v2.0 — инкрементальные генераторы](Source-Generators-2-Incremental)»
 
 ## Место
 

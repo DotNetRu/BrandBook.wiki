@@ -6,7 +6,7 @@
 
 ---
 
-Доклад представил [[Михаил Щербаков|Mikhail-Shcherbakov]] в рамках [[Встречи SpbDotNet №7|SpbDotNet-7]].
+Доклад представил [Михаил Щербаков](Mikhail-Shcherbakov) в рамках [Встречи SpbDotNet №7](SpbDotNet-7).
 
 ## Слайды
 

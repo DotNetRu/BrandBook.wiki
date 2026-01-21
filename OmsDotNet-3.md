@@ -4,9 +4,9 @@
 
 ## Доклады
 
-- [[Владимир Зарубин|Vladimir-Zarubin]] [[«От сервера клиенту или как это работает в другую сторону»|From-server-to-client]]
-- [[Евгений Тюменцев|Evgeniy-Tymencev]] [[«Как студенты и филолог писали технически сложный проект: акторная модель, методы обнаружения разладки и natural language processing»|As-students-maked-a-technically-challenging-project]]
+- [Владимир Зарубин](Vladimir-Zarubin) «[От сервера клиенту или как это работает в другую сторону](From-server-to-client)»
+- [Евгений Тюменцев](Evgeniy-Tymencev) «[Как студенты и филолог писали технически сложный проект: акторная модель, методы обнаружения разладки и natural language processing](As-students-maked-a-technically-challenging-project)»
 
 ## Место
 
-Встреча прошла в гостях у компании [[Luxoft]] по адресу: [Омск, ул. Маркса, 18/28](https://yandex.ru/maps/-/CCCfa27U).
+Встреча прошла в гостях у компании [Luxoft](Luxoft) по адресу: [Омск, ул. Маркса, 18/28](https://yandex.ru/maps/-/CCCfa27U).

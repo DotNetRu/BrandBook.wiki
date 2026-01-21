@@ -4,9 +4,9 @@
 
 ## Доклады
 
-- [[Алексей Андреев|Alexey-Andreev]] [[«Банально про архитектуру и микросервисы»|Architecture-and-Microservices]]
-- [[Евгений Масленков|Evgeniy-Maslenkov]] [[«Vibe coding live»|Vibe-Coding]]
+- [Алексей Андреев](Alexey-Andreev) «[Банально про архитектуру и микросервисы](Architecture-and-Microservices)»
+- [Евгений Масленков](Evgeniy-Maslenkov) «[Vibe coding live](Vibe-Coding)»
 
 ## Место
 
-Встреча прошла в гостях у конференции [[SolarLab]], [[DotNext]] по адресу: [Севастополь, ул. Большая морская, д. 23, ТЦ «Диалог»](https://yandex.ru/maps/-/CHGPeZPi).
+Встреча прошла в гостях у конференции [SolarLab](SolarLab), [DotNext](DotNext) по адресу: [Севастополь, ул. Большая морская, д. 23, ТЦ «Диалог»](https://yandex.ru/maps/-/CHGPeZPi).

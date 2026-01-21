@@ -15,7 +15,7 @@
 
 ---
 
-Доклад представил [[Станислав Флусов|Stanislav-Flusov]] в рамках [[Встречи SpbDotNet №71|SpbDotNet-71]].
+Доклад представил [Станислав Флусов](Stanislav-Flusov) в рамках [Встречи SpbDotNet №71](SpbDotNet-71).
 
 ## Слайды
 

@@ -4,7 +4,7 @@ LINQ предоставляет удобный API для работы с дан
 
 ---
 
-Доклад представил [[Роман Гашков|Roman-Gashkov]] в рамках [[Launch of .NET 6|SpbDotNet-80]].
+Доклад представил [Роман Гашков](Roman-Gashkov) в рамках [Launch of .NET 6](SpbDotNet-80).
 
 ## Слайды
 

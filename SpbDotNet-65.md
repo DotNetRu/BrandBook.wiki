@@ -4,8 +4,8 @@
 
 ## Доклады
 
-- [[Станислав Сидристый|Stanislav-Sidristy]] [[«Делаем zero-allocation код на примере оптимизации крупной библиотеки»|Zero-Allocation-Code]]
+- [Станислав Сидристый](Stanislav-Sidristy) «[Делаем zero-allocation код на примере оптимизации крупной библиотеки](Zero-Allocation-Code)»
 
 ## Место
 
-Встреча прошла в гостях у конференции [[DotNext]], [[JetBrains]] во всемирной сети «Интернет».
+Встреча прошла в гостях у конференции [DotNext](DotNext), [JetBrains](JetBrains) во всемирной сети «Интернет».

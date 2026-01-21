@@ -13,4 +13,4 @@
 
 ## Доклады
 
-- [[Основы создания SaaS-решений на ASP.NET MVC — от идеи до реализации|Fundamentals-of-Building-SaaS-Solution-with-ASP-NET-MVC]] (23 января 2020 г.)
+- [Основы создания SaaS-решений на ASP.NET MVC — от идеи до реализации](Fundamentals-of-Building-SaaS-Solution-with-ASP-NET-MVC) (23 января 2020 г.)

@@ -8,4 +8,4 @@
 
 ## Доклады
 
-- [[MediatR не нужен|Dont-need-MediatR]] (10 апреля 2023 г.)
+- [MediatR не нужен](Dont-need-MediatR) (10 апреля 2023 г.)

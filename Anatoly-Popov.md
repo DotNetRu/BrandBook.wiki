@@ -15,4 +15,4 @@
 
 ## Доклады
 
-- [[Использование Tarantool в .NET-проектах|Using-Tarantool-in-NET-projects]] (28 июня 2018 г.)
+- [Использование Tarantool в .NET-проектах](Using-Tarantool-in-NET-projects) (28 июня 2018 г.)

@@ -12,4 +12,4 @@
 
 ## Доклады
 
-- [[Corporate Cancerology|Corporate-Cancerology]] (30 января 2020 г.)
+- [Corporate Cancerology](Corporate-Cancerology) (30 января 2020 г.)

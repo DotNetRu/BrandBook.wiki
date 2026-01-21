@@ -4,7 +4,7 @@ SignalR – это технология, которая позволяет об�
 
 ---
 
-Доклад представил [[Александр Кузнецов|Alexander-Kuznetsov]] в рамках [[Встречи SarDotNet №4|SarDotNet-4]].
+Доклад представил [Александр Кузнецов](Alexander-Kuznetsov) в рамках [Встречи SarDotNet №4](SarDotNet-4).
 
 ## Демо
 

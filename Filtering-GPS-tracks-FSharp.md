@@ -6,7 +6,7 @@
 
 ---
 
-Доклад представил [[Марк Шевченко|Mark-Schevchenko]] в рамках [[Встречи MskDotNet №39|MskDotNet-39]].
+Доклад представил [Марк Шевченко](Mark-Schevchenko) в рамках [Встречи MskDotNet №39](MskDotNet-39).
 
 ## Демо
 

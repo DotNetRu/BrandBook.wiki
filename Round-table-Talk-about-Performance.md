@@ -4,7 +4,7 @@
 
 ---
 
-Доклад представили [[Анна Рысина|Anna-Rysina]], [[Антон Сысоев|Anton-Sysoev]], [[Кирилл Маурин|Kirill-Maurin]], [[Денис Куликов|Denis-Kulikov]], [[Елизавета Голенок|Elizabeth-Holenok]] и [[Кирилл Литвеев|Kirill-Litveev]] в рамках [[Встречи MskDotNet №27|MskDotNet-27]].
+Доклад представили [Анна Рысина](Anna-Rysina), [Антон Сысоев](Anton-Sysoev), [Кирилл Маурин](Kirill-Maurin), [Денис Куликов](Denis-Kulikov), [Елизавета Голенок](Elizabeth-Holenok) и [Кирилл Литвеев](Kirill-Litveev) в рамках [Встречи MskDotNet №27](MskDotNet-27).
 
 ## Видео
 

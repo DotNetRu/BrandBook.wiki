@@ -4,7 +4,7 @@
 
 ---
 
-Доклад представил [[Даниил Доронкин|Daniel-Doronkin]] в рамках [[Встречи SpbDotNet №38|SpbDotNet-38]].
+Доклад представил [Даниил Доронкин](Daniel-Doronkin) в рамках [Встречи SpbDotNet №38](SpbDotNet-38).
 
 ## Слайды
 

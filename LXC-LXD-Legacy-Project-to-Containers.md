@@ -4,7 +4,7 @@
 
 ---
 
-Доклад представил [[Кирилл Полетаев|Kirill-Poletaev]] в рамках [[Встречи SpbDotNet №28|SpbDotNet-28]].
+Доклад представил [Кирилл Полетаев](Kirill-Poletaev) в рамках [Встречи SpbDotNet №28](SpbDotNet-28).
 
 ## Слайды
 

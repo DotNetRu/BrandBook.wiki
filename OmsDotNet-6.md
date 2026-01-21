@@ -4,9 +4,9 @@
 
 ## Доклады
 
-- [[Роман Просин|Roman-Prosin]] [[«Code Review — искусство развивать»|CodeReview-growth-art]]
-- [[Константин Густов|Konstantin-Gustov]] [[«Валидация в DDD»|DDD-validation]]
+- [Роман Просин](Roman-Prosin) «[Code Review — искусство развивать](CodeReview-growth-art)»
+- [Константин Густов](Konstantin-Gustov) «[Валидация в DDD](DDD-validation)»
 
 ## Место
 
-Встреча прошла в гостях у компании [[RaiffeisenBank]] по адресу: [Омск, Маяковского ул. 74](https://yandex.ru/maps/-/CCRBAX5v).
+Встреча прошла в гостях у компании [RaiffeisenBank](RaiffeisenBank) по адресу: [Омск, Маяковского ул. 74](https://yandex.ru/maps/-/CCRBAX5v).

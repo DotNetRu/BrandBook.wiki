@@ -4,8 +4,8 @@
 
 ## Доклады
 
-- [[Дмитрий Человьян|Dmitry-Chelovyan]] [[«Как Unity захватывает Enterprise рынок сегодня?»|Unity-Enterprise-Market]]
+- [Дмитрий Человьян](Dmitry-Chelovyan) «[Как Unity захватывает Enterprise рынок сегодня?](Unity-Enterprise-Market)»
 
 ## Место
 
-Встреча прошла в гостях у компании [[JetBrains]] во всемирной сети «Интернет».
+Встреча прошла в гостях у компании [JetBrains](JetBrains) во всемирной сети «Интернет».

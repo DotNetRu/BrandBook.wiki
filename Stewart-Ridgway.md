@@ -12,4 +12,4 @@ Development Team Lead, Data & Analytics
 
 ## Доклады
 
-- [[Reading the News programmatically – An Example|Reading-the-News-programmatically-An-Example]] (10 сентября 2019 г.)
+- [Reading the News programmatically – An Example](Reading-the-News-programmatically-An-Example) (10 сентября 2019 г.)

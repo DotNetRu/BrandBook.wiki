@@ -4,11 +4,11 @@
 
 ---
 
-Доклад представил [[Андрей Акиньшин|Andrey-Akinshin]] в рамках [[Встречи MskDotNet №6|MskDotNet-6]].
+Доклад представил [Андрей Акиньшин](Andrey-Akinshin) в рамках [Встречи MskDotNet №6](MskDotNet-6).
 
 ## См. также
 
-- [[Теория и практика .NET-бенчмаркинга (часть 1 из 2)|Theory-and-practice-of-NET-benchmarking-1]]
+- [Теория и практика .NET-бенчмаркинга (часть 1 из 2)](Theory-and-practice-of-NET-benchmarking-1)
 
 ## Слайды
 

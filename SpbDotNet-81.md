@@ -4,8 +4,8 @@
 
 ## Доклады
 
-- [[Антон Ерёмин|Anton-Eremin]] [[«Знакомство с .NET Compiler Platform»|Introduction-to-DotNet-Compiler-Platform]]
+- [Антон Ерёмин](Anton-Eremin) «[Знакомство с .NET Compiler Platform](Introduction-to-DotNet-Compiler-Platform)»
 
 ## Место
 
-Встреча прошла в гостях у компании [[Veeam]] во всемирной сети «Интернет».
+Встреча прошла в гостях у компании [Veeam](Veeam) во всемирной сети «Интернет».

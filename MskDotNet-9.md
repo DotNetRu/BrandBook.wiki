@@ -4,9 +4,9 @@
 
 ## Доклады
 
-- [[Андрей Матвеев|Andrey-Matveev]] [[«Основные принципы микросервисов и их реализации»|Basic-principles-of-micro-services]]
-- [[Павел Притчин|Pavel-Pritchin]] [[«Конфигурации в .NET»|Configuration-in-DotNet]]
+- [Андрей Матвеев](Andrey-Matveev) «[Основные принципы микросервисов и их реализации](Basic-principles-of-micro-services)»
+- [Павел Притчин](Pavel-Pritchin) «[Конфигурации в .NET](Configuration-in-DotNet)»
 
 ## Место
 
-Встреча прошла в гостях у компании [[DodoPizza]] по адресу: [Москва, Ленинская Слобода, 19, строение 7](https://yandex.ru/maps/-/CBUxyJXqlB).
+Встреча прошла в гостях у компании [DodoPizza](DodoPizza) по адресу: [Москва, Ленинская Слобода, 19, строение 7](https://yandex.ru/maps/-/CBUxyJXqlB).

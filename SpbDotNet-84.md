@@ -4,7 +4,7 @@
 
 ## Доклады
 
-- [[Игорь Лопушко|Igor-Lopushko]] [[«Чистая архитектура»|Clean-Architecture]]
+- [Игорь Лопушко](Igor-Lopushko) «[Чистая архитектура](Clean-Architecture)»
 
 ## Место
 

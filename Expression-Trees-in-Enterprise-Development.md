@@ -4,7 +4,7 @@
 
 ---
 
-Доклад представил [[Максим Аршинов|Maxim-Arshinov]] в рамках [[Встречи KznDotNet №2|KznDotNet-2]].
+Доклад представил [Максим Аршинов](Maxim-Arshinov) в рамках [Встречи KznDotNet №2](KznDotNet-2).
 
 ## Слайды
 

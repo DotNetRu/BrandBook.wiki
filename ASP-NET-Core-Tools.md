@@ -4,7 +4,7 @@
 
 ---
 
-Доклад представил [[Тимур Замалеев|Timur-Zamaleev]] в рамках [[Встречи KznDotNet №2|KznDotNet-2]].
+Доклад представил [Тимур Замалеев](Timur-Zamaleev) в рамках [Встречи KznDotNet №2](KznDotNet-2).
 
 ## Слайды
 

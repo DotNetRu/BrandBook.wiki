@@ -4,7 +4,7 @@
 
 ---
 
-Доклад представил [[Александр Гольдебаев|Alexander-Goldebaev]] в рамках [[Launch of .NET 8|SpbDotNet-95]].
+Доклад представил [Александр Гольдебаев](Alexander-Goldebaev) в рамках [Launch of .NET 8](SpbDotNet-95).
 
 ## Слайды
 

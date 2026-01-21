@@ -12,4 +12,4 @@
 
 ## Доклады
 
-- [[Логирование в .NET с помощью Serilog: оптимизация и отказоустойчивость|Logging-using-Serilog-Optimization]] (29 мая 2025 г.)
+- [Логирование в .NET с помощью Serilog: оптимизация и отказоустойчивость](Logging-using-Serilog-Optimization) (29 мая 2025 г.)

@@ -4,7 +4,7 @@ Tips and trics для начинающего интервьюера.
 
 ---
 
-Доклад представил [[Андрей Зайцев|Andrey-Zaytsev]] в рамках [[Встречи MskDotNet №36|MskDotNet-36]].
+Доклад представил [Андрей Зайцев](Andrey-Zaytsev) в рамках [Встречи MskDotNet №36](MskDotNet-36).
 
 ## Слайды
 

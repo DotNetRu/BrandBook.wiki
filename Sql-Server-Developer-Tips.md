@@ -8,7 +8,7 @@
 
 ---
 
-Доклад представил [[Сергей Ткачук|Sergey-Tkachuk]] в рамках [[Встречи SpbDotNet №72|SpbDotNet-72]].
+Доклад представил [Сергей Ткачук](Sergey-Tkachuk) в рамках [Встречи SpbDotNet №72](SpbDotNet-72).
 
 ## Слайды
 

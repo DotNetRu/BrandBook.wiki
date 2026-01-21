@@ -14,5 +14,5 @@
 
 ## Доклады
 
-- [[Фильтрация треков GPS на F#|Filtering-GPS-tracks-FSharp]] (12 сентября 2019 г.)
-- [[Микросервисы на С#|Microservices-on-Csharp]] (29 мая 2020 г.)
+- [Фильтрация треков GPS на F#](Filtering-GPS-tracks-FSharp) (12 сентября 2019 г.)
+- [Микросервисы на С#](Microservices-on-Csharp) (29 мая 2020 г.)

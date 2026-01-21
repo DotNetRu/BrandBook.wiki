@@ -4,7 +4,7 @@
 
 ---
 
-Доклад представил [[Илья Щетинин|Ilya-Shchetinin]] в рамках [[Встречи SarDotNet №2|SarDotNet-2]].
+Доклад представил [Илья Щетинин](Ilya-Shchetinin) в рамках [Встречи SarDotNet №2](SarDotNet-2).
 
 ## Слайды
 

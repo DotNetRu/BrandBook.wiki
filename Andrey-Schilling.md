@@ -8,4 +8,4 @@
 
 ## Доклады
 
-- [[Практические аспекты перехода на микросервисы|Practical-Aspects-Migrating-To-Microservices]] (5 июня 2018 г.)
+- [Практические аспекты перехода на микросервисы](Practical-Aspects-Migrating-To-Microservices) (5 июня 2018 г.)

@@ -4,5 +4,5 @@
 
 ---
 
-Доклад представили [[Кирилл Маурин|Kirill-Maurin]], [[Никита Цуканов|Nikita-Tsukanov]], [[Елизавета Голенок|Elizabeth-Holenok]] и [[Илья Фофанов|Ilya-Fofanov]] в рамках [[Встречи MskDotNet №33|MskDotNet-33]].
+Доклад представили [Кирилл Маурин](Kirill-Maurin), [Никита Цуканов](Nikita-Tsukanov), [Елизавета Голенок](Elizabeth-Holenok) и [Илья Фофанов](Ilya-Fofanov) в рамках [Встречи MskDotNet №33](MskDotNet-33).
 

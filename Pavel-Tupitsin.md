@@ -13,4 +13,4 @@
 
 ## Доклады
 
-- [[Apache Ignite.NET в действии|Ignite-in-action]] (20 мая 2016 г.)
+- [Apache Ignite.NET в действии](Ignite-in-action) (20 мая 2016 г.)

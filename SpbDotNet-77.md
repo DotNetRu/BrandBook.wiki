@@ -4,7 +4,7 @@
 
 ## Доклады
 
-- [[Станислав Сидристый|Stanislav-Sidristy]] [[«ThreadPool для сервиса, адаптирующегося под внешнюю нагрузку»|ThreadPool-Adapts-to-External-Load]]
+- [Станислав Сидристый](Stanislav-Sidristy) «[ThreadPool для сервиса, адаптирующегося под внешнюю нагрузку](ThreadPool-Adapts-to-External-Load)»
 
 ## Место
 

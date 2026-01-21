@@ -8,4 +8,4 @@
 
 ## Доклады
 
-- [[Система автоматического обновления на основе торрент сети|Automatic-update-system-based-on-the-torrent-network]] (18 января 2018 г.)
+- [Система автоматического обновления на основе торрент сети](Automatic-update-system-based-on-the-torrent-network) (18 января 2018 г.)

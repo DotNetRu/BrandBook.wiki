@@ -4,7 +4,7 @@
 
 ---
 
-Доклад представил [[Иван Киричук|Ivan-Kirichuk]] в рамках [[Встречи OmsDotNet №2|OmsDotNet-2]].
+Доклад представил [Иван Киричук](Ivan-Kirichuk) в рамках [Встречи OmsDotNet №2](OmsDotNet-2).
 
 ## Слайды
 

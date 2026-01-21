@@ -4,7 +4,7 @@
 
 ---
 
-Доклад представил [[Александр Катин|Alexander-Katin]] в рамках [[Launch of .NET 7|SpbDotNet-86]].
+Доклад представил [Александр Катин](Alexander-Katin) в рамках [Launch of .NET 7](SpbDotNet-86).
 
 ## Слайды
 

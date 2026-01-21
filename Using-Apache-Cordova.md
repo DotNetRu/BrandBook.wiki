@@ -4,7 +4,7 @@
 
 ---
 
-Доклад представил [[Антон Шабанов|Anton-Shabanov]] в рамках [[Встречи SpbDotNet №7|SpbDotNet-7]].
+Доклад представил [Антон Шабанов](Anton-Shabanov) в рамках [Встречи SpbDotNet №7](SpbDotNet-7).
 
 ## Слайды
 

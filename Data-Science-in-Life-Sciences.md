@@ -10,7 +10,7 @@
 
 ---
 
-Доклад представил [[Вячеслав Котрачев|Vyacheslav-Kotrachev]] в рамках [[Встречи SpbDotNet №38|SpbDotNet-38]].
+Доклад представил [Вячеслав Котрачев](Vyacheslav-Kotrachev) в рамках [Встречи SpbDotNet №38](SpbDotNet-38).
 
 ## Слайды
 

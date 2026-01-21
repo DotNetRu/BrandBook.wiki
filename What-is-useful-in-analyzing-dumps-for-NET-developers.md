@@ -8,7 +8,7 @@
 
 ---
 
-Доклад представил [[Александр Романов|Alexander-Romanov]] в рамках [[Встречи MskDotNet №4|MskDotNet-4]].
+Доклад представил [Александр Романов](Alexander-Romanov) в рамках [Встречи MskDotNet №4](MskDotNet-4).
 
 ## Слайды
 

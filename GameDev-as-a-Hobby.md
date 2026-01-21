@@ -6,7 +6,7 @@
 
 ---
 
-Доклад представил [[Александр Кугушев|Alexander-Kugushev]] в рамках [[Встречи SpbDotNet №59|SpbDotNet-59]].
+Доклад представил [Александр Кугушев](Alexander-Kugushev) в рамках [Встречи SpbDotNet №59](SpbDotNet-59).
 
 ## Слайды
 

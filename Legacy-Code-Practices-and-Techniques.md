@@ -6,7 +6,7 @@
 
 ---
 
-Доклад представил [[Елена Щелкунова|Elena-Shchelkunova]] в рамках [[Встречи SpbDotNet №105|SpbDotNet-105]].
+Доклад представил [Елена Щелкунова](Elena-Shchelkunova) в рамках [Встречи SpbDotNet №105](SpbDotNet-105).
 
 ## Слайды
 

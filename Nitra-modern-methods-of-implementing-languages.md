@@ -4,7 +4,7 @@ Nemerle был интересен тем, что поддерживал неск
 
 ---
 
-Доклад представил [[Владислав Чистяков|Vladislav-Chistyakov]] в рамках [[Встречи MskDotNet №24|MskDotNet-24]].
+Доклад представил [Владислав Чистяков](Vladislav-Chistyakov) в рамках [Встречи MskDotNet №24](MskDotNet-24).
 
 ## Видео
 

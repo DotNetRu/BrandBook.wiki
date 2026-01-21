@@ -4,11 +4,11 @@
 
 ---
 
-Доклад представил [[Алексей Мерсон|Alex-Merson]] в рамках [[Встречи SpbDotNet №33|SpbDotNet-33]].
+Доклад представил [Алексей Мерсон](Alex-Merson) в рамках [Встречи SpbDotNet №33](SpbDotNet-33).
 
 ## См. также
 
-- [[Domain Driven Design: профит малой кровью|Domain-Driven-Design-Profit-of-Little-Blood]]
+- [Domain Driven Design: профит малой кровью](Domain-Driven-Design-Profit-of-Little-Blood)
 
 ## Слайды
 

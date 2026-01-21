@@ -4,7 +4,7 @@
 
 ---
 
-Доклад представил [[Андрей Зайцев|Andrey-Zaytsev]] в рамках [[Встречи MskDotNet №10|MskDotNet-10]].
+Доклад представил [Андрей Зайцев](Andrey-Zaytsev) в рамках [Встречи MskDotNet №10](MskDotNet-10).
 
 ## Слайды
 

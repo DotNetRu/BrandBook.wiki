@@ -4,7 +4,7 @@
 
 ---
 
-Доклад представил [[Анатолий Кулаков|Anatoly-Kulakov]] в рамках [[Встречи SpbDotNet №8|SpbDotNet-8]].
+Доклад представил [Анатолий Кулаков](Anatoly-Kulakov) в рамках [Встречи SpbDotNet №8](SpbDotNet-8).
 
 ## Демо
 

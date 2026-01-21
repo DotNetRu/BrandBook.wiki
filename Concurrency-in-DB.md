@@ -4,7 +4,7 @@
 
 ---
 
-Доклад представил [[Александр Шелёмин|Alexander-Shelemin]] в рамках [[Встречи SpbDotNet №78|SpbDotNet-78]].
+Доклад представил [Александр Шелёмин](Alexander-Shelemin) в рамках [Встречи SpbDotNet №78](SpbDotNet-78).
 
 ## Слайды
 

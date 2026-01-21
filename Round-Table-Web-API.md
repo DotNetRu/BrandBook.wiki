@@ -6,7 +6,7 @@
 
 ---
 
-Доклад представили [[Игорь Лабутин|Igor-Labutin]], [[Кирилл Лихтарович|Kirill-Likhtarovich]], [[Павел Федотовский|Pavel-Fedotovsky]], [[Владимир Рогожин|Vladimir-Rogozhin]] и [[Анатолий Кулаков|Anatoly-Kulakov]] в рамках [[Встречи SpbDotNet №62|SpbDotNet-62]].
+Доклад представили [Игорь Лабутин](Igor-Labutin), [Кирилл Лихтарович](Kirill-Likhtarovich), [Павел Федотовский](Pavel-Fedotovsky), [Владимир Рогожин](Vladimir-Rogozhin) и [Анатолий Кулаков](Anatoly-Kulakov) в рамках [Встречи SpbDotNet №62](SpbDotNet-62).
 
 ## Видео
 

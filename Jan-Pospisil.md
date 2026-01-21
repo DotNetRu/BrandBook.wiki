@@ -13,4 +13,4 @@ Sr. Technology Evangelist at Microsoft, SW and solution Architect, Developer, Io
 
 ## Доклады
 
-- [[Master class: Docker on Azure as fully managed service|Master-Class-Docker-on-Azur-as-Fully-Managed-Service]] (25 мая 2018 г.)
+- [Master class: Docker on Azure as fully managed service](Master-Class-Docker-on-Azur-as-Fully-Managed-Service) (25 мая 2018 г.)

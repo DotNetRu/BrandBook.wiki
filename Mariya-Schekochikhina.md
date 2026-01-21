@@ -8,4 +8,4 @@
 
 ## Доклады
 
-- [[Граница между бизнес-логикой в СУБД и сервером приложений|Boundary-Between-Database-Logic-and-Application-Server]] (19 апреля 2019 г.)
+- [Граница между бизнес-логикой в СУБД и сервером приложений](Boundary-Between-Database-Logic-and-Application-Server) (19 апреля 2019 г.)

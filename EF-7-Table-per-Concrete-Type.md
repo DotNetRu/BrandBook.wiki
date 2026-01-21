@@ -4,7 +4,7 @@
 
 ---
 
-Доклад представил [[Георгий Круглов|Georgy-Kruglov]] в рамках [[Launch of .NET 7|SpbDotNet-86]].
+Доклад представил [Георгий Круглов](Georgy-Kruglov) в рамках [Launch of .NET 7](SpbDotNet-86).
 
 ## Слайды
 

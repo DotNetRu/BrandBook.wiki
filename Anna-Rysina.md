@@ -12,5 +12,5 @@ Web-разработчик. Любит настраивать взаимодей
 
 ## Доклады
 
-- [[Особенности настройки и маршрутизации в NGINX|Features-of-configuration-and-routing-in-NGINX]] (28 февраля 2018 г.)
-- [[Поговорим о Performance. Круглый стол.|Round-table-Talk-about-Performance]] (18 сентября 2018 г.)
+- [Особенности настройки и маршрутизации в NGINX](Features-of-configuration-and-routing-in-NGINX) (28 февраля 2018 г.)
+- [Поговорим о Performance. Круглый стол.](Round-table-Talk-about-Performance) (18 сентября 2018 г.)

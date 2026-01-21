@@ -7,7 +7,7 @@
 
 ---
 
-Доклад представили [[Александр Иванов|Alexander-Ivanov]] и [[Роман Правук|Roman-Pravuk]] в рамках [[Встречи SpbDotNet №7|SpbDotNet-7]].
+Доклад представили [Александр Иванов](Alexander-Ivanov) и [Роман Правук](Roman-Pravuk) в рамках [Встречи SpbDotNet №7](SpbDotNet-7).
 
 ## Слайды
 

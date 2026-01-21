@@ -6,7 +6,7 @@
 
 ---
 
-Доклад представил [[Евгений Пешков|Evgeniy-Peshkov]] в рамках [[Встречи SpbDotNet №55|SpbDotNet-55]].
+Доклад представил [Евгений Пешков](Evgeniy-Peshkov) в рамках [Встречи SpbDotNet №55](SpbDotNet-55).
 
 ## Слайды
 

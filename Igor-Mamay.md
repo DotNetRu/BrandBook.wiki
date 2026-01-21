@@ -13,5 +13,5 @@
 
 ## Доклады
 
-- [[Анализаторы кода и их польза для прикладной разработки|Code-Analyzers-for-Application-Development]] (20 апреля 2018 г.)
-- [[Та самая база для понимания квантовых алгоритмов|Basis-for-Understanding-of-Quantum-Algorithms]] (30 января 2020 г.)
+- [Анализаторы кода и их польза для прикладной разработки](Code-Analyzers-for-Application-Development) (20 апреля 2018 г.)
+- [Та самая база для понимания квантовых алгоритмов](Basis-for-Understanding-of-Quantum-Algorithms) (30 января 2020 г.)

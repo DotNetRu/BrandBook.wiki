@@ -4,7 +4,7 @@
 
 ---
 
-Доклад представил [[Юрий Кербицков|Yuri-Kerbickov]] в рамках [[Встречи KznDotNet №1|KznDotNet-1]].
+Доклад представил [Юрий Кербицков](Yuri-Kerbickov) в рамках [Встречи KznDotNet №1](KznDotNet-1).
 
 ## Слайды
 

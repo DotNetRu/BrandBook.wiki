@@ -13,12 +13,12 @@
 
 ## Доклады
 
-- [[Проектирование и разработка модульных приложений|Design-and-development-of-modular-applications]] (21 февраля 2017 г.)
-- [[Вдумчиво и подробно поговорим о практике, теории и инструментах поддержки модульности в .NET|Practice-theory-and-tools-in-NET-modules]] (22 мая 2018 г.)
-- [[Поговорим о Performance. Круглый стол.|Round-table-Talk-about-Performance]] (18 сентября 2018 г.)
-- [[Масштабирование паттерна Disposable в рамках проекта|Scaling-the-Disposable-pattern]] (18 октября 2018 г.)
-- [[Круглый стол по теме "Новые технологии: быть или не быть новым технологиям в существующих решениях"|Round-Table-New-Technologies-in-Existing-Projects]] (14 марта 2019 г.)
-- [[Чем значимые типы отличаются от ссылочных?|Difference-between-value-and-reference-types]] (16 июля 2019 г.)
-- [[Круглый стол "Поговорим о TDD"|Round-Table-TDD]] (14 декабря 2019 г.)
-- [[Круглый стол. Польза и вред прототипирования|Round-Table-Pros-and-Cons-Prototyping]] (19 ноября 2020 г.)
-- [[Круглый стол. Будущее.NET разработки|Round-Table-Future-NET-development]] (5 августа 2021 г.)
+- [Проектирование и разработка модульных приложений](Design-and-development-of-modular-applications) (21 февраля 2017 г.)
+- [Вдумчиво и подробно поговорим о практике, теории и инструментах поддержки модульности в .NET](Practice-theory-and-tools-in-NET-modules) (22 мая 2018 г.)
+- [Поговорим о Performance. Круглый стол.](Round-table-Talk-about-Performance) (18 сентября 2018 г.)
+- [Масштабирование паттерна Disposable в рамках проекта](Scaling-the-Disposable-pattern) (18 октября 2018 г.)
+- [Круглый стол по теме "Новые технологии: быть или не быть новым технологиям в существующих решениях"](Round-Table-New-Technologies-in-Existing-Projects) (14 марта 2019 г.)
+- [Чем значимые типы отличаются от ссылочных?](Difference-between-value-and-reference-types) (16 июля 2019 г.)
+- [Круглый стол "Поговорим о TDD"](Round-Table-TDD) (14 декабря 2019 г.)
+- [Круглый стол. Польза и вред прототипирования](Round-Table-Pros-and-Cons-Prototyping) (19 ноября 2020 г.)
+- [Круглый стол. Будущее.NET разработки](Round-Table-Future-NET-development) (5 августа 2021 г.)

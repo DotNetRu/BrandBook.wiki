@@ -4,7 +4,7 @@
 
 ---
 
-Доклад представил [[Руслан Каменский|Ruslan-Kaminsky]] в рамках [[Launch of .NET 8|SpbDotNet-95]].
+Доклад представил [Руслан Каменский](Ruslan-Kaminsky) в рамках [Launch of .NET 8](SpbDotNet-95).
 
 ## Слайды
 

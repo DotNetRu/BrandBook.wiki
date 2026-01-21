@@ -4,7 +4,7 @@
 
 ---
 
-Доклад представил [[Владислав Шакиров|Vladislav-Shakirov]] в рамках [[Октябрьский OmsFullStack Meetup|OmsDotNet-5]].
+Доклад представил [Владислав Шакиров](Vladislav-Shakirov) в рамках [Октябрьский OmsFullStack Meetup](OmsDotNet-5).
 
 ## Слайды
 

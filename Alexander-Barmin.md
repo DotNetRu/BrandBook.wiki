@@ -12,4 +12,4 @@ Lead Software Engineer в компании EPAM. До EPAM занимался р
 
 ## Доклады
 
-- [[.NET и Java: на сторонах ли разных силы мы?|DotNet-And-Java-Are-We-On-The-Sides-Of-Different-Forces]] (27 июля 2019 г.)
+- [.NET и Java: на сторонах ли разных силы мы?](DotNet-And-Java-Are-We-On-The-Sides-Of-Different-Forces) (27 июля 2019 г.)

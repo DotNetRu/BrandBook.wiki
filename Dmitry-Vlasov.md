@@ -8,4 +8,4 @@
 
 ## Доклады
 
-- [[Обзор Visual F# 4.0|Review-of-FSharp-4]] (25 августа 2015 г.)
+- [Обзор Visual F# 4.0](Review-of-FSharp-4) (25 августа 2015 г.)

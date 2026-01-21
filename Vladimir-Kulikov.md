@@ -14,4 +14,4 @@
 
 ## Доклады
 
-- [[Миграция приложений с SQL Server на PostgreSQL|Migrating-apps-from-SQL-Server-to-PostgreSQL]] (11 декабря 2018 г.)
+- [Миграция приложений с SQL Server на PostgreSQL](Migrating-apps-from-SQL-Server-to-PostgreSQL) (11 декабря 2018 г.)

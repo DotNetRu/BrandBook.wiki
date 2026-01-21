@@ -4,7 +4,7 @@
 
 ---
 
-Доклад представил [[Иван Калашников|Ivan-Kalashnikov]] в рамках [[Встречи MskDotNet №44|MskDotNet-44]].
+Доклад представил [Иван Калашников](Ivan-Kalashnikov) в рамках [Встречи MskDotNet №44](MskDotNet-44).
 
 ## Слайды
 

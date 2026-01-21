@@ -4,7 +4,7 @@
 
 ---
 
-Доклад представил [[Александр Шатилов|Alexander-Shatilov]] в рамках [[Встречи MskDotNet №32|MskDotNet-32]].
+Доклад представил [Александр Шатилов](Alexander-Shatilov) в рамках [Встречи MskDotNet №32](MskDotNet-32).
 
 ## Слайды
 

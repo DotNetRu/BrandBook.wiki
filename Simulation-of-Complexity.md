@@ -4,7 +4,7 @@
 
 ---
 
-Доклад представил [[Никита Данилов|Nikita-Danilov]] в рамках [[Встречи SarDotNet №2|SarDotNet-2]].
+Доклад представил [Никита Данилов](Nikita-Danilov) в рамках [Встречи SarDotNet №2](SarDotNet-2).
 
 ## Слайды
 

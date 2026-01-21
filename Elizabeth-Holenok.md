@@ -8,8 +8,8 @@
 
 ## Доклады
 
-- [[Переходим на Mono или как это было|Migration-to-Mono]] (12 сентября 2017 г.)
-- [[Используем AOT-компиляцию правильно|Use-AOT-compilation-right-way]] (22 мая 2018 г.)
-- [[Поговорим о Performance. Круглый стол.|Round-table-Talk-about-Performance]] (18 сентября 2018 г.)
-- [[Круглый стол по теме "Новые технологии: быть или не быть новым технологиям в существующих решениях"|Round-Table-New-Technologies-in-Existing-Projects]] (14 марта 2019 г.)
-- [[Круглый стол. Будущее.NET разработки|Round-Table-Future-NET-development]] (5 августа 2021 г.)
+- [Переходим на Mono или как это было](Migration-to-Mono) (12 сентября 2017 г.)
+- [Используем AOT-компиляцию правильно](Use-AOT-compilation-right-way) (22 мая 2018 г.)
+- [Поговорим о Performance. Круглый стол.](Round-table-Talk-about-Performance) (18 сентября 2018 г.)
+- [Круглый стол по теме "Новые технологии: быть или не быть новым технологиям в существующих решениях"](Round-Table-New-Technologies-in-Existing-Projects) (14 марта 2019 г.)
+- [Круглый стол. Будущее.NET разработки](Round-Table-Future-NET-development) (5 августа 2021 г.)

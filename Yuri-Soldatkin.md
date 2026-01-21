@@ -8,4 +8,4 @@
 
 ## Доклады
 
-- [[Контроль зависимостей между элементами структуры приложения|Dependencies-Control-between-Elements-of-Application-Structure]] (14 декабря 2019 г.)
+- [Контроль зависимостей между элементами структуры приложения](Dependencies-Control-between-Elements-of-Application-Structure) (14 декабря 2019 г.)

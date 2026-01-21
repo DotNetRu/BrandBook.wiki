@@ -4,9 +4,9 @@
 
 ## Доклады
 
-- [[Роман Просин|Roman-Prosin]] [[«Аутентификация и авторизация на платформе ASP.NET Core»|ASP-NET-Authentication-and-Authorization]]
-- [[Дмитрий Казаков|Dmitry-Kazakov]] [[«Оркестрация бесконечных задач, OrchestratR»|Orchestration-Infinite-Tasks-Orchestratr]]
+- [Роман Просин](Roman-Prosin) «[Аутентификация и авторизация на платформе ASP.NET Core](ASP-NET-Authentication-and-Authorization)»
+- [Дмитрий Казаков](Dmitry-Kazakov) «[Оркестрация бесконечных задач, OrchestratR](Orchestration-Infinite-Tasks-Orchestratr)»
 
 ## Место
 
-Встреча прошла в гостях у компании [[BCS]] во всемирной сети «Интернет».
+Встреча прошла в гостях у компании [BCS](BCS) во всемирной сети «Интернет».

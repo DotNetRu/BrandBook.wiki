@@ -14,5 +14,5 @@
 
 ## Доклады
 
-- [[Модель памяти .NET|Memory-Model]] (9 февраля 2017 г.)
-- [[Круглый стол «Будущее платформы .NET»|Round-Table-Future-of-NET-Platform]] (28 июля 2018 г.)
+- [Модель памяти .NET](Memory-Model) (9 февраля 2017 г.)
+- [Круглый стол «Будущее платформы .NET»](Round-Table-Future-of-NET-Platform) (28 июля 2018 г.)

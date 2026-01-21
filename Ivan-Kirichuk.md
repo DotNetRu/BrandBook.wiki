@@ -12,4 +12,4 @@ Fullstack разработчик. Занимается разработкой н
 
 ## Доклады
 
-- [[Background processes frameworks in ASP.NET|Background-processes-frameworks-in-ASP-NET]] (18 апреля 2019 г.)
+- [Background processes frameworks in ASP.NET](Background-processes-frameworks-in-ASP-NET) (18 апреля 2019 г.)

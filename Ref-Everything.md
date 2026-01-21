@@ -6,7 +6,7 @@ I believe so, as all those changes perfectly fit into the ongoing process of spe
 
 ---
 
-Доклад представил [[Konrad Kokosa|Konrad-Kokosa]] в рамках [[Встречи SpbDotNet №45|SpbDotNet-45]].
+Доклад представил [Konrad Kokosa](Konrad-Kokosa) в рамках [Встречи SpbDotNet №45](SpbDotNet-45).
 
 ## Слайды
 

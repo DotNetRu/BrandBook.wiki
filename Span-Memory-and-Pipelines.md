@@ -8,7 +8,7 @@ During the session we will see all of those APIs in action, understanding how th
 
 ---
 
-Доклад представил [[Raffaele Rialdi|Raffaele-Rialdi]] в рамках [[Встречи MskDotNet №41|MskDotNet-41]].
+Доклад представил [Raffaele Rialdi](Raffaele-Rialdi) в рамках [Встречи MskDotNet №41](MskDotNet-41).
 
 ## Слайды
 

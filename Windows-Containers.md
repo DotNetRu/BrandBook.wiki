@@ -4,7 +4,7 @@
 
 ---
 
-Доклад представил [[Александр Шаповал|Alexander-Shapoval]] в рамках [[Встречи SpbDotNet №16|SpbDotNet-16]].
+Доклад представил [Александр Шаповал](Alexander-Shapoval) в рамках [Встречи SpbDotNet №16](SpbDotNet-16).
 
 ## Слайды
 

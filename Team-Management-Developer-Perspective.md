@@ -4,7 +4,7 @@
 
 ---
 
-Доклад представил [[Михаил Галушко|Mikhail-Galushko]] в рамках [[Встречи SpbDotNet №51|SpbDotNet-51]].
+Доклад представил [Михаил Галушко](Mikhail-Galushko) в рамках [Встречи SpbDotNet №51](SpbDotNet-51).
 
 ## Слайды
 

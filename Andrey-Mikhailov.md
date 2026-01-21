@@ -8,4 +8,4 @@
 
 ## Доклады
 
-- [[Оптимизация Generics, которая не работает|Generics-Optimization-Which-Does-Not-Work]] (13 февраля 2020 г.)
+- [Оптимизация Generics, которая не работает](Generics-Optimization-Which-Does-Not-Work) (13 февраля 2020 г.)
