@@ -5,7 +5,6 @@
 Работает в компании [Microsoft](https://www.microsoft.com/)
 
 Sr. Technology Evangelist at Microsoft, SW and solution Architect, Developer, IoT & DIY Geek, Father, Husband, technocrat. Jan’s passions are IoT gadgets, IoT solutions, Big Data, Machine Learning, Cognitive Services, New Technologies (even bleeding edge), e-commerce, robotics, automation, coding etc.
-
 ## Контакты
 
 - Контакты: http://cz.linkedin.com/in/pospa/

@@ -7,7 +7,6 @@
 Разработчик С# с 2007 года, до этого 9 лет на C++. Обладатель статусов Microsoft: MCPD, MCTS, MCITP, MCP. Любит создавать и развивать desktop, web, mobile проекты.
 
 Организатор OmsDotNet – сообщества .NET разработчиков в Омске.
-
 ## Контакты
 
 - Контакты: http://dataspace.azurewebsites.net/PK/

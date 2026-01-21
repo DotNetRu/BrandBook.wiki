@@ -5,7 +5,6 @@
 Работает в компании [Vizard Team](https://www.facebook.com/dmitriy.chelovyan.7)
 
 Предприниматель. Дмитрий 5 лет создаёт проекты и продукты в сферах VR и AR.
-
 ## Контакты
 
 - Блог: https://www.facebook.com/dmitriy.chelovyan.7

@@ -5,7 +5,6 @@
 Работает в компании [MTS Digital](https://mts-digital.ru)
 
 Программист C# и баз данных, в компании MTS Digital занимается разработкой сервисов продуктового каталога
-
 ## Контакты
 
 - GitHub: https://github.com/dimasm61

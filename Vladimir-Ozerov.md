@@ -5,7 +5,6 @@
 Работает в компании [GridGain](http://www.gridgain.com/)
 
 Архитектор компании GridGain. Комитер и PMC member OSS-проекта Apache Ignite. Занимается вопросами распределенных вычислений, кэширования и репликации, интеграцией с .NET/C++, разработкой модулей для экосистемы Hadoop.
-
 ## Контакты
 
 - Twitter: https://twitter.com/devozerov

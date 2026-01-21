@@ -5,7 +5,6 @@
 Работает в компании [Positive Technologies](https://www.ptsecurity.com/)
 
 Backend разработчик, интересуется всем, что связано с C# и .NET, считает, что сообщество является одной из важных частей современной разработки.
-
 ## Контакты
 
 - Блог: https://arcadeprogramming.com/

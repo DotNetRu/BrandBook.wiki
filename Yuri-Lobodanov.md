@@ -5,7 +5,6 @@
 Работает в компании [Conteq](https://conteq.ru/)
 
 Sharepoint разработчик
-
 ## Контакты
 
 - Контакты: https://www.linkedin.com/in/yuriy-lobodanov-10b0a417a/

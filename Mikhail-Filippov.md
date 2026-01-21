@@ -5,7 +5,6 @@
 Работает в компании [JetBrains](https://www.jetbrains.com/)
 
 Разрабатывает на C#, ASP.NET для себя и для компании. Один из Разработчиков JetBrains Rider.
-
 ## Контакты
 
 - Twitter: https://twitter.com/filippovma

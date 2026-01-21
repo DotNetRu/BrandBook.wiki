@@ -5,7 +5,6 @@
 Работает в компании [ROKO Labs](https://www.rokolabs.com)
 
 Ведущий разработчик в ROKO Labs. 18 лет в сфере IT.
-
 ## Контакты
 
 - GitHub: https://github.com/akuzn1

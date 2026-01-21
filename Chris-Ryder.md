@@ -5,7 +5,6 @@
 Работает в компании [Gazprom Marketing & Trading Ltd (Gazprom Germania Group)](http://www.gazprom-mt.com)
 
 Development Team Lead, Digital Trading
-
 ## Контакты
 
 - Контакты: https://www.linkedin.com/in/chris-ryder-85a0844/

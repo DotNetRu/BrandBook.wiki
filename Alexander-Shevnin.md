@@ -5,7 +5,6 @@
 Работает в компании [Arcadia](https://www.arcadia.spb.ru/)
 
 Александр более 10 в индустрии, в Аркадии с 2012 года. Он успел пописать на C++, C#, TypeScript. Последние несколько лет занимается в основном web-приложениями на AngularJS и Angular.
-
 ## Контакты
 
 - Контакты: https://www.linkedin.com/in/alexandr-shevnin-85a12b56/

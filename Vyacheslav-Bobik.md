@@ -5,7 +5,6 @@
 Работает в компании [Okmeter](https://okmeter.io/)
 
 Разработчик .NET в прошлом, но до сих пор фанатеет от .NET и аббревиатур DDD, ES, CQRS.
-
 ## Контакты
 
 - Twitter: https://twitter.com/slavabobik

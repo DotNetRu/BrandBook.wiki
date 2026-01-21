@@ -5,7 +5,6 @@
 Работает в компании [ISsoft Solutions](https://issoft.by/)
 
 Артём работает в компании ISsoft Solutions более 7 лет. В основном в качестве Tech Lead'а. Любимые теги - .NET, Cloud, REST, DDD. Так же иногда погружается в Python и ML.
-
 ## Контакты
 
 - Блог: https://www.facebook.com/devinjacket

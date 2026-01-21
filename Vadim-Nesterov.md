@@ -5,7 +5,6 @@
 Работает в компании [Tinkoff](http://tinkoff.ru)
 
 .NET разработчик
-
 ## Контакты
 
 - Контакты: http://linkedin.com/in/alanok13

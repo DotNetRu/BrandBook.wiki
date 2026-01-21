@@ -5,7 +5,6 @@
 Работает в компании [Altenar](https://altenar.com/)
 
 .NET backend разработчик со стажем более 10 лет.
-
 ## Контакты
 
 - Контакты: https://www.linkedin.com/in/vladimir-kuropatka-1094448/

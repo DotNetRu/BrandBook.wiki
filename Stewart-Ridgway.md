@@ -5,7 +5,6 @@
 Работает в компании [Gazprom Marketing & Trading Ltd (Gazprom Germania Group)](http://www.gazprom-mt.com)
 
 Development Team Lead, Data & Analytics
-
 ## Контакты
 
 - Контакты: https://www.linkedin.com/in/stewart-ridgway-b686b718/

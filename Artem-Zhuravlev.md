@@ -5,7 +5,6 @@
 Работает в компании [DataArt](http://dataart.ru/)
 
 Разработчик в компании DataArt.
-
 ## Доклады
 
 - [OAuth для .NET](OAuth-for-NET) (23 июля 2016 г.)
