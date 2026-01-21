@@ -1,6 +1,6 @@
 ﻿# Встреча MskDotNet №26
 
-Встреча MskDotNet №26 состоялась 4 сентября 2018 г.
+Встреча Встреча MskDotNet №26 состоялась 4 сентября 2018 г.
 
 ## Доклады
 
@@ -9,4 +9,4 @@
 
 ## Место
 
-Встреча прошла в гостях у компании [RaiffeisenBank](RaiffeisenBank) по адресу: [Проспект Андропова 18, корпус 2](https://yandex.ru/maps/-/CBFIiCCiKC).
+Встреча прошла в гостях у [RaiffeisenBank](RaiffeisenBank) по адресу: [Проспект Андропова 18, корпус 2](https://yandex.ru/maps/-/CBFIiCCiKC).

@@ -8,6 +8,6 @@ DataArt — компания, занимающаяся аутсорсингом 
 
 ## Встречи
 
-- [Встреча SpbDotNet №2 (25 июня 2015 г.)](SpbDotNet-2)
-- [Встреча SpbDotNet №8 (22 декабря 2015 г.)](SpbDotNet-8)
 - [Встреча SpbDotNet №49 (15 августа 2019 г.)](SpbDotNet-49)
+- [Встреча SpbDotNet №8 (22 декабря 2015 г.)](SpbDotNet-8)
+- [Встреча SpbDotNet №2 (25 июня 2015 г.)](SpbDotNet-2)

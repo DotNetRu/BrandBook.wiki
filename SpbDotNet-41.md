@@ -1,6 +1,6 @@
 ﻿# Встреча SpbDotNet №41
 
-Встреча SpbDotNet №41 состоялась 28 февраля 2019 г.
+Встреча Встреча SpbDotNet №41 состоялась 28 февраля 2019 г.
 
 ## Доклады
 
@@ -9,4 +9,4 @@
 
 ## Место
 
-Встреча прошла в гостях у компании [Veeam](Veeam), [Sprintbox](Sprintbox) по адресу: [Санкт-Петербург, пр. Медиков, д.3, КДЦ «Club House»](https://maps.yandex.ru/-/CVHJv4NC).
+Встреча прошла в гостях у [Veeam](Veeam), [Sprintbox](Sprintbox) по адресу: [Санкт-Петербург, пр. Медиков, д.3, КДЦ «Club House»](https://maps.yandex.ru/-/CVHJv4NC).

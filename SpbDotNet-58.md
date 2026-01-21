@@ -1,6 +1,6 @@
 ﻿# Встреча SpbDotNet №58
 
-Встреча SpbDotNet №58 состоялась 12 марта 2020 г.
+Встреча Встреча SpbDotNet №58 состоялась 12 марта 2020 г.
 
 ## Доклады
 
@@ -9,4 +9,4 @@
 
 ## Место
 
-Встреча прошла в гостях у компании [SpeechPro](SpeechPro), [Intermedia](Intermedia), [Sprintbox](Sprintbox) по адресу: [Санкт-Петербург, ул. Льва Толстого, д. 1-3](https://yandex.ru/maps/-/CGSYVKlw).
+Встреча прошла в гостях у [SpeechPro](SpeechPro), [Intermedia](Intermedia), [Sprintbox](Sprintbox) по адресу: [Санкт-Петербург, ул. Льва Толстого, д. 1-3](https://yandex.ru/maps/-/CGSYVKlw).

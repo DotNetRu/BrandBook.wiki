@@ -1,6 +1,6 @@
 ﻿# Встреча MskDotNet №10
 
-Встреча MskDotNet №10 состоялась 25 мая 2017 г.
+Встреча Встреча MskDotNet №10 состоялась 25 мая 2017 г.
 
 ## Доклады
 
@@ -10,4 +10,4 @@
 
 ## Место
 
-Встреча прошла в гостях у компании [DeutscheBank](DeutscheBank) по адресу: [Москва, ул. Беговая, 3, строение 1](https://yandex.ru/maps/-/CBUxBRRNcA).
+Встреча прошла в гостях у [DeutscheBank](DeutscheBank) по адресу: [Москва, ул. Беговая, 3, строение 1](https://yandex.ru/maps/-/CBUxBRRNcA).

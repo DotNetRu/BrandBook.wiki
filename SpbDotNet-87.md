@@ -1,6 +1,6 @@
 ﻿# Встреча SpbDotNet №87
 
-Встреча SpbDotNet №87 состоялась 21 марта 2023 г.
+Встреча Встреча SpbDotNet №87 состоялась 21 марта 2023 г.
 
 ## Доклады
 
@@ -9,4 +9,4 @@
 
 ## Место
 
-Встреча прошла в гостях у конференции [FailoverBar](FailoverBar), [DotNext](DotNext) по адресу: [Санкт-Петербург, 7-я линия Васильевского острова, д. 42](https://yandex.ru/maps/-/CCUNRPvCgD).
+Встреча прошла в гостях у [FailoverBar](FailoverBar), [DotNext](DotNext) по адресу: [Санкт-Петербург, 7-я линия Васильевского острова, д. 42](https://yandex.ru/maps/-/CCUNRPvCgD).

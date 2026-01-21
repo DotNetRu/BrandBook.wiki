@@ -8,8 +8,8 @@ CUSTIS — российская ИТ-компания, оказывающая у
 
 ## Встречи
 
-- [Встреча MskDotNet №1 (11 августа 2016 г.)](MskDotNet-1)
-- [Встреча MskDotNet №5 (7 декабря 2016 г.)](MskDotNet-5)
-- [Встреча MskDotNet №20 (22 мая 2018 г.)](MskDotNet-20)
-- [Встреча MskDotNet №35 (19 апреля 2019 г.)](MskDotNet-35)
 - [MskDotNet Субботник 2019 (14 декабря 2019 г.)](MskDotNet-42)
+- [Встреча MskDotNet №35 (19 апреля 2019 г.)](MskDotNet-35)
+- [Встреча MskDotNet №20 (22 мая 2018 г.)](MskDotNet-20)
+- [Встреча MskDotNet №5 (7 декабря 2016 г.)](MskDotNet-5)
+- [Встреча MskDotNet №1 (11 августа 2016 г.)](MskDotNet-1)

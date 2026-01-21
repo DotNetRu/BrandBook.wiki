@@ -8,6 +8,6 @@ T-Systems является стратегическим подразделени
 
 ## Встречи
 
-- [Встреча SpbDotNet №33 (21 июня 2018 г.)](SpbDotNet-33)
-- [Встреча SpbDotNet №40 (7 февраля 2019 г.)](SpbDotNet-40)
 - [Встреча SpbDotNet №53 (17 октября 2019 г.)](SpbDotNet-53)
+- [Встреча SpbDotNet №40 (7 февраля 2019 г.)](SpbDotNet-40)
+- [Встреча SpbDotNet №33 (21 июня 2018 г.)](SpbDotNet-33)

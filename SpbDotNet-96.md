@@ -1,6 +1,6 @@
 ﻿# Встреча SpbDotNet №96
 
-Встреча SpbDotNet №96 состоялась 11 апреля 2024 г.
+Встреча Встреча SpbDotNet №96 состоялась 11 апреля 2024 г.
 
 ## Доклады
 
@@ -9,4 +9,4 @@
 
 ## Место
 
-Встреча прошла в гостях у конференции [DoubleGis](DoubleGis), [DotNext](DotNext) по адресу: [Санкт-Петербург, ул. Льва Толстого, д. 1-3](https://yandex.ru/maps/-/CGSYVKlw).
+Встреча прошла в гостях у [DoubleGis](DoubleGis), [DotNext](DotNext) по адресу: [Санкт-Петербург, ул. Льва Толстого, д. 1-3](https://yandex.ru/maps/-/CGSYVKlw).

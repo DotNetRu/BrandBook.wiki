@@ -1,6 +1,6 @@
 ﻿# Встреча OmsDotNet №1
 
-Встреча OmsDotNet №1 состоялась 7 февраля 2019 г.
+Встреча Встреча OmsDotNet №1 состоялась 7 февраля 2019 г.
 
 ## Доклады
 
@@ -9,4 +9,4 @@
 
 ## Место
 
-Встреча прошла в гостях у компании [RaiffeisenBank](RaiffeisenBank) по адресу: [Омск, Волочаевская ул. 9](https://yandex.ru/maps/-/CBR3vCV4SA).
+Встреча прошла в гостях у [RaiffeisenBank](RaiffeisenBank) по адресу: [Омск, Волочаевская ул. 9](https://yandex.ru/maps/-/CBR3vCV4SA).

@@ -1,6 +1,6 @@
 ﻿# MskDotNet QnA with Giorgio Sardo
 
-MskDotNet QnA with Giorgio Sardo состоялась 4 июня 2018 г.
+Встреча MskDotNet QnA with Giorgio Sardo состоялась 4 июня 2018 г.
 
 ## Доклады
 
@@ -8,4 +8,4 @@ MskDotNet QnA with Giorgio Sardo состоялась 4 июня 2018 г.
 
 ## Место
 
-Встреча прошла в гостях у компании [Microsoft](Microsoft) по адресу: [Москва, Берсеневская набережная, 6, ст. 3 ](https://yandex.ru/maps/-/CBUx5QsmLC).
+Встреча прошла в гостях у [Microsoft](Microsoft) по адресу: [Москва, Берсеневская набережная, 6, ст. 3 ](https://yandex.ru/maps/-/CBUx5QsmLC).

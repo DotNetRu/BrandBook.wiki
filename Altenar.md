@@ -8,6 +8,6 @@ https://altenar.com/ru/
 
 ## Встречи
 
-- [Встреча SpbDotNet №103 (14 ноября 2024 г.)](SpbDotNet-103)
-- [Встреча SpbDotNet №104 (5 декабря 2024 г.)](SpbDotNet-104)
 - [Встреча SpbDotNet №110 (29 мая 2025 г.)](SpbDotNet-110)
+- [Встреча SpbDotNet №104 (5 декабря 2024 г.)](SpbDotNet-104)
+- [Встреча SpbDotNet №103 (14 ноября 2024 г.)](SpbDotNet-103)

@@ -1,6 +1,6 @@
 ﻿# Октябрьский OmsFullStack Meetup
 
-Октябрьский OmsFullStack Meetup состоялась 17 октября 2019 г.
+Встреча Октябрьский OmsFullStack Meetup состоялась 17 октября 2019 г.
 
 ## Доклады
 
@@ -12,4 +12,4 @@
 
 ## Место
 
-Встреча прошла в гостях у компании [RaiffeisenBank](RaiffeisenBank) по адресу: [Омск, Маяковского ул. 74](https://yandex.ru/maps/-/CCRBAX5v).
+Встреча прошла в гостях у [RaiffeisenBank](RaiffeisenBank) по адресу: [Омск, Маяковского ул. 74](https://yandex.ru/maps/-/CCRBAX5v).

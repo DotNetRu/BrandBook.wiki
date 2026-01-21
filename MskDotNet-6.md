@@ -1,6 +1,6 @@
 ﻿# Встреча MskDotNet №6
 
-Встреча MskDotNet №6 состоялась 25 января 2017 г.
+Встреча Встреча MskDotNet №6 состоялась 25 января 2017 г.
 
 ## Доклады
 
@@ -9,4 +9,4 @@
 
 ## Место
 
-Встреча прошла в гостях у компании [SberbankTechnology](SberbankTechnology) по адресу: [Москва, Новоданиловская набережная, дом 10 (2 этаж)](https://yandex.ru/maps/-/CBUH42DK1C).
+Встреча прошла в гостях у [SberbankTechnology](SberbankTechnology) по адресу: [Москва, Новоданиловская набережная, дом 10 (2 этаж)](https://yandex.ru/maps/-/CBUH42DK1C).

@@ -8,7 +8,7 @@ https://ya.ru/
 
 ## Встречи
 
-- [Встреча MskDotNet №3 (13 октября 2016 г.)](MskDotNet-3)
-- [Встреча MskDotNet №18 (28 февраля 2018 г.)](MskDotNet-18)
-- [Встреча SpbDotNet №92 (21 ноября 2023 г.)](SpbDotNet-92)
 - [Встреча SpbDotNet №107 (27 марта 2025 г.)](SpbDotNet-107)
+- [Встреча SpbDotNet №92 (21 ноября 2023 г.)](SpbDotNet-92)
+- [Встреча MskDotNet №18 (28 февраля 2018 г.)](MskDotNet-18)
+- [Встреча MskDotNet №3 (13 октября 2016 г.)](MskDotNet-3)

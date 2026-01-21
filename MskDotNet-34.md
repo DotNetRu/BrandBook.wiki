@@ -1,6 +1,6 @@
 ﻿# Встреча MskDotNet №34
 
-Встреча MskDotNet №34 состоялась 28 марта 2019 г.
+Встреча Встреча MskDotNet №34 состоялась 28 марта 2019 г.
 
 ## Доклады
 
@@ -9,4 +9,4 @@
 
 ## Место
 
-Встреча прошла в гостях у компании [RaiffeisenBank](RaiffeisenBank) по адресу: [Проспект Андропова 18, корпус 2](https://yandex.ru/maps/-/CBFIiCCiKC).
+Встреча прошла в гостях у [RaiffeisenBank](RaiffeisenBank) по адресу: [Проспект Андропова 18, корпус 2](https://yandex.ru/maps/-/CBFIiCCiKC).

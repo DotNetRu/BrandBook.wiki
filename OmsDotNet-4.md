@@ -1,6 +1,6 @@
 ﻿# Встреча OmsDotNet №4
 
-Встреча OmsDotNet №4 состоялась 27 июня 2019 г.
+Встреча Встреча OmsDotNet №4 состоялась 27 июня 2019 г.
 
 ## Доклады
 
@@ -9,4 +9,4 @@
 
 ## Место
 
-Встреча прошла в гостях у компании [RaiffeisenBank](RaiffeisenBank) по адресу: [Омск, Маяковского ул. 74](https://yandex.ru/maps/-/CCRBAX5v).
+Встреча прошла в гостях у [RaiffeisenBank](RaiffeisenBank) по адресу: [Омск, Маяковского ул. 74](https://yandex.ru/maps/-/CCRBAX5v).

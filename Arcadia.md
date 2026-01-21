@@ -8,13 +8,13 @@ http://www.arcadia.spb.ru/
 
 ## Встречи
 
-- [Встреча SpbDotNet №24 (23 ноября 2017 г.)](SpbDotNet-24)
-- [Встреча SpbDotNet №27 (28 февраля 2018 г.)](SpbDotNet-27)
-- [Встреча SpbDotNet №31 (24 мая 2018 г.)](SpbDotNet-31)
-- [Встреча SpbDotNet №36 (25 октября 2018 г.)](SpbDotNet-36)
-- [Встреча SpbDotNet №38 (6 декабря 2018 г.)](SpbDotNet-38)
-- [Встреча SpbDotNet №42 (14 марта 2019 г.)](SpbDotNet-42)
-- [Встреча SpbDotNet №46 (27 июня 2019 г.)](SpbDotNet-46)
-- [Встреча SpbDotNet №63 (17 декабря 2020 г.)](SpbDotNet-63)
-- [Встреча SpbDotNet №69 (13 мая 2021 г.)](SpbDotNet-69)
 - [Встреча SpbDotNet №73 (21 июля 2021 г.)](SpbDotNet-73)
+- [Встреча SpbDotNet №69 (13 мая 2021 г.)](SpbDotNet-69)
+- [Встреча SpbDotNet №63 (17 декабря 2020 г.)](SpbDotNet-63)
+- [Встреча SpbDotNet №46 (27 июня 2019 г.)](SpbDotNet-46)
+- [Встреча SpbDotNet №42 (14 марта 2019 г.)](SpbDotNet-42)
+- [Встреча SpbDotNet №38 (6 декабря 2018 г.)](SpbDotNet-38)
+- [Встреча SpbDotNet №36 (25 октября 2018 г.)](SpbDotNet-36)
+- [Встреча SpbDotNet №31 (24 мая 2018 г.)](SpbDotNet-31)
+- [Встреча SpbDotNet №27 (28 февраля 2018 г.)](SpbDotNet-27)
+- [Встреча SpbDotNet №24 (23 ноября 2017 г.)](SpbDotNet-24)

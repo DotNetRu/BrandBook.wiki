@@ -1,6 +1,6 @@
 ﻿# Встреча MskDotNet №24
 
-Встреча MskDotNet №24 состоялась 24 июля 2018 г.
+Встреча Встреча MskDotNet №24 состоялась 24 июля 2018 г.
 
 ## Доклады
 
@@ -9,4 +9,4 @@
 
 ## Место
 
-Встреча прошла в гостях у компании [SberbankTechnology](SberbankTechnology) по адресу: [Москва, Новоданиловская набережная, дом 10 (2 этаж)](https://yandex.ru/maps/-/CBUH42DK1C).
+Встреча прошла в гостях у [SberbankTechnology](SberbankTechnology) по адресу: [Москва, Новоданиловская набережная, дом 10 (2 этаж)](https://yandex.ru/maps/-/CBUH42DK1C).

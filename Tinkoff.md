@@ -8,8 +8,8 @@ https://www.tinkoff.ru/
 
 ## Встречи
 
-- [Встреча MskDotNet №11 (20 июня 2017 г.)](MskDotNet-11)
-- [Встреча SpbDotNet №22 (27 июля 2017 г.)](SpbDotNet-22)
-- [Встреча MskDotNet №16 (19 декабря 2017 г.)](MskDotNet-16)
-- [Launch of .NET 6 (27 января 2022 г.)](SpbDotNet-80)
 - [Встреча SpbDotNet №90 (10 августа 2023 г.)](SpbDotNet-90)
+- [Launch of .NET 6 (27 января 2022 г.)](SpbDotNet-80)
+- [Встреча MskDotNet №16 (19 декабря 2017 г.)](MskDotNet-16)
+- [Встреча SpbDotNet №22 (27 июля 2017 г.)](SpbDotNet-22)
+- [Встреча MskDotNet №11 (20 июня 2017 г.)](MskDotNet-11)

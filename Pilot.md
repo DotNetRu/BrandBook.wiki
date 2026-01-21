@@ -8,5 +8,5 @@ https://vk.com/mtbc_pilot
 
 ## Встречи
 
-- [Встреча KryDotNet №1 (18 ноября 2017 г.)](KryDotNet-1)
 - [Встреча KryDotNet №2 (18 февраля 2018 г.)](KryDotNet-2)
+- [Встреча KryDotNet №1 (18 ноября 2017 г.)](KryDotNet-1)
