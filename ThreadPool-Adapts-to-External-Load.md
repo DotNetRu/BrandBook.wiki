@@ -8,13 +8,13 @@
 
 ## Демо
 
-[![Демо](https://opengraph.githubassets.com/4986e03188cac8aa4b9ac1bb96495c351082f931feefec672b170295d85d0b21/sidristij/threading-kit)](https://github.com/sidristij/threading-kit)
+[![Демо](https://opengraph.githubassets.com/d77d3c5bced40cb3ae1134150a93a28b532215657aacd5be15886bc6eb2f5aab/sidristij/threading-kit)](https://github.com/sidristij/threading-kit)
 
 ## Слайды
 
-[![Слайды](https://opengraph.githubassets.com/b9f73cc753188037de7b49fceadf12a1573e95ce7ac1b7f78e002c24a1142c5c/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/ThreadPool-Adapts-to-External-Load.pdf)
+[![Слайды](https://opengraph.githubassets.com/473b3e07250f36a8eef4d93c9fff009fa5a5c07866bce20b828b025f3dd63c00/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/ThreadPool-Adapts-to-External-Load.pdf)
 
 ## Видео
 
-https://www.youtube.com/watch?v=LbiuLwNJd1I
+[![Видео](https://i.ytimg.com/vi/LbiuLwNJd1I/sddefault.jpg)](https://www.youtube.com/watch?v=LbiuLwNJd1I)
 

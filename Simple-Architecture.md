@@ -8,13 +8,13 @@
 
 ## Демо
 
-[![Демо](https://opengraph.githubassets.com/dceb5d5ddd33061788b477a19a7eb22a54658257cfafc324628c04e0fbeb0cf0/m0j0/architecture-demo)](https://github.com/m0j0/architecture-demo)
+[![Демо](https://opengraph.githubassets.com/8ca60d7b78ba9a67977e2d79fc0ea61add788b1c48902e52d150837d03793ef6/m0j0/architecture-demo)](https://github.com/m0j0/architecture-demo)
 
 ## Слайды
 
-[![Слайды](https://opengraph.githubassets.com/d147c322f5d637aa93d749c6bb9b25aab2220fefb22689c3bf619ce07ba1764c/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/Simple-Architecture.pdf)
+[![Слайды](https://opengraph.githubassets.com/473b3e07250f36a8eef4d93c9fff009fa5a5c07866bce20b828b025f3dd63c00/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/Simple-Architecture.pdf)
 
 ## Видео
 
-https://www.youtube.com/watch?v=FfT45ZEoxJ8
+[![Видео](https://i.ytimg.com/vi/FfT45ZEoxJ8/sddefault.jpg)](https://www.youtube.com/watch?v=FfT45ZEoxJ8)
 

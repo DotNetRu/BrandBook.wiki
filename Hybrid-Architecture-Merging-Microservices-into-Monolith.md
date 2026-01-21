@@ -8,5 +8,5 @@
 
 ## Демо
 
-[![Демо](https://opengraph.githubassets.com/7d2b9221e94ac2789f8097dc406c83193d5daf03f9a8965921e27aaaf9e833be/sidristij/monolith)](https://github.com/sidristij/monolith)
+[![Демо](https://opengraph.githubassets.com/6408e803ebbcf9719da6e64d386228f98375dd9344f2dde0d3a4d31138ef0656/sidristij/monolith)](https://github.com/sidristij/monolith)
 

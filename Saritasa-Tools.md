@@ -8,11 +8,11 @@
 
 ## Демо
 
-[![Демо](https://avatars3.githubusercontent.com/u/22166162?s=400&v=4)](https://github.com/Saritasa/SaritasaTools)
+[![Демо](https://opengraph.githubassets.com/d5fee369cde29105c363c72fcceaf8bc58c45d1de1df259d3ab967887fba1050/saritasa-nest/saritasa-dotnet-tools)](https://github.com/Saritasa/SaritasaTools)
 
 ## Слайды
 
-[![Слайды](https://opengraph.githubassets.com/b9f73cc753188037de7b49fceadf12a1573e95ce7ac1b7f78e002c24a1142c5c/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/Saritasa-Tools.pdf)
+[![Слайды](https://opengraph.githubassets.com/473b3e07250f36a8eef4d93c9fff009fa5a5c07866bce20b828b025f3dd63c00/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/Saritasa-Tools.pdf)
 
 ## Видео
 

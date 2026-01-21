@@ -8,11 +8,11 @@
 
 ## Демо
 
-[![Демо](https://avatars0.githubusercontent.com/u/2802348?s=400&v=4)](https://github.com/grem0087/CleanArchitecture)
+[![Демо](https://opengraph.githubassets.com/d2443ae5749cf9934d9adef497f821ff4350e0f072da51a1af5769a6e1c2b143/grem0087/CleanArchitecture)](https://github.com/grem0087/CleanArchitecture)
 
 ## Слайды
 
-[![Слайды](https://opengraph.githubassets.com/b9f73cc753188037de7b49fceadf12a1573e95ce7ac1b7f78e002c24a1142c5c/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/Clean-Architectures.pdf)
+[![Слайды](https://opengraph.githubassets.com/473b3e07250f36a8eef4d93c9fff009fa5a5c07866bce20b828b025f3dd63c00/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/Clean-Architectures.pdf)
 
 ## Видео
 

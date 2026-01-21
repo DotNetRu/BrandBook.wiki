@@ -8,9 +8,9 @@
 
 ## Слайды
 
-[![Слайды](https://opengraph.githubassets.com/cdc8c10384245a6dc65701b8b0faa5a80df29da7525d6ab3379acb5de6b5701a/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/Secrets-and-Security-in-DotNet-Applications.pdf)
+[![Слайды](https://opengraph.githubassets.com/473b3e07250f36a8eef4d93c9fff009fa5a5c07866bce20b828b025f3dd63c00/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/Secrets-and-Security-in-DotNet-Applications.pdf)
 
 ## Видео
 
-https://www.youtube.com/watch?v=JS2fiyT5DNc
+[![Видео](https://i.ytimg.com/vi/JS2fiyT5DNc/sddefault.jpg)](https://www.youtube.com/watch?v=JS2fiyT5DNc)
 

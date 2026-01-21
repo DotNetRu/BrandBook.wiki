@@ -10,13 +10,13 @@
 
 ## Демо
 
-[![Демо](https://opengraph.githubassets.com/cd9669ee62601018dc90757db381e7f8326c4626f26e491169162130bc304988/epeshk/ConcurrencyToolkit)](https://github.com/epeshk/ConcurrencyToolkit)
+[![Демо](https://opengraph.githubassets.com/e67f69e5adc7bf309c16f8b029a4691c6a0eb7312aa747c7a40f2a9fc72ab89b/epeshk/ConcurrencyToolkit)](https://github.com/epeshk/ConcurrencyToolkit)
 
 ## Слайды
 
-[![Слайды](https://opengraph.githubassets.com/a023cd78c6adf5edfdbd8e8c097fa267b78ef3a9ba6e1f9510617ae7dc28365a/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/ConcurrencyToolkit.pdf)
+[![Слайды](https://opengraph.githubassets.com/473b3e07250f36a8eef4d93c9fff009fa5a5c07866bce20b828b025f3dd63c00/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/ConcurrencyToolkit.pdf)
 
 ## Видео
 
-https://www.youtube.com/watch?v=95eaqxTJqm4
+[![Видео](https://i.ytimg.com/vi/95eaqxTJqm4/sddefault.jpg)](https://www.youtube.com/watch?v=95eaqxTJqm4)
 

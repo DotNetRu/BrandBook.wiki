@@ -10,5 +10,5 @@ Please have your own computer no matter if Linux, Mac or Windows with Azure CLI 
 
 ## Демо
 
-[![Демо](https://avatars1.githubusercontent.com/u/2960707?s=400&v=4)](https://github.com/pospanet/docker2azure)
+[![Демо](https://opengraph.githubassets.com/8b3588ea81abccc8dab3a4098447922501f8fc4fa40c070d3289e0adf238d89a/pospanet/docker2azure)](https://github.com/pospanet/docker2azure)
 

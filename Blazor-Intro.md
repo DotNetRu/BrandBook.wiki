@@ -8,9 +8,9 @@
 
 ## Слайды
 
-[![Слайды](https://opengraph.githubassets.com/b9f73cc753188037de7b49fceadf12a1573e95ce7ac1b7f78e002c24a1142c5c/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/Blazor-Intro.pdf)
+[![Слайды](https://opengraph.githubassets.com/473b3e07250f36a8eef4d93c9fff009fa5a5c07866bce20b828b025f3dd63c00/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/Blazor-Intro.pdf)
 
 ## Видео
 
-https://www.youtube.com/watch?v=m9EvcieZj54
+[![Видео](https://i.ytimg.com/vi/m9EvcieZj54/sddefault.jpg)](https://www.youtube.com/watch?v=m9EvcieZj54)
 

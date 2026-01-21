@@ -10,13 +10,13 @@ C# 9 принёс нам давно ожидаемую возможность к
 
 ## Демо
 
-[![Демо](https://avatars.githubusercontent.com/u/5566206?s=400&v=4)](https://github.com/TessenR/BestPracticesSourceGeneratorsDemo)
+[![Демо](https://opengraph.githubassets.com/f6f6b4df084fbd33b7f823795fb39a1b992a3ca35e3c317b5df3ea7b495f8468/TessenR/BestPracticesSourceGeneratorsDemo)](https://github.com/TessenR/BestPracticesSourceGeneratorsDemo)
 
 ## Слайды
 
-[![Слайды](https://opengraph.githubassets.com/b9f73cc753188037de7b49fceadf12a1573e95ce7ac1b7f78e002c24a1142c5c/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/Source-Generators-in-Action.pdf)
+[![Слайды](https://opengraph.githubassets.com/473b3e07250f36a8eef4d93c9fff009fa5a5c07866bce20b828b025f3dd63c00/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/Source-Generators-in-Action.pdf)
 
 ## Видео
 
-https://www.youtube.com/watch?v=1Oszqg5Y82I
+[![Видео](https://i.ytimg.com/vi/1Oszqg5Y82I/sddefault.jpg)](https://www.youtube.com/watch?v=1Oszqg5Y82I)
 

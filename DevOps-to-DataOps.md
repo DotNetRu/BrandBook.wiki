@@ -14,9 +14,9 @@
 
 ## Слайды
 
-[![Слайды](https://opengraph.githubassets.com/4fb620ac06875b91a2c695d82abb53f4efc0f4d947831b3952daa390910d578d/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/DevOps-to-DataOps.pdf)
+[![Слайды](https://opengraph.githubassets.com/473b3e07250f36a8eef4d93c9fff009fa5a5c07866bce20b828b025f3dd63c00/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/DevOps-to-DataOps.pdf)
 
 ## Видео
 
-https://www.youtube.com/watch?v=1LP5TnJZnBg
+[![Видео](https://i.ytimg.com/vi/1LP5TnJZnBg/sddefault.jpg)](https://www.youtube.com/watch?v=1LP5TnJZnBg)
 

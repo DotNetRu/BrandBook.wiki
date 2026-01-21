@@ -12,9 +12,9 @@
 
 ## Слайды
 
-[![Слайды](https://opengraph.githubassets.com/1198bfde54ffcfd75acdd848ca1045140135fea1dbefc566b94505c6d90cfad7/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/Sql-Server-Developer-Tips.pdf)
+[![Слайды](https://opengraph.githubassets.com/473b3e07250f36a8eef4d93c9fff009fa5a5c07866bce20b828b025f3dd63c00/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/Sql-Server-Developer-Tips.pdf)
 
 ## Видео
 
-https://www.youtube.com/watch?v=y22zmNK5x4w
+[![Видео](https://i.ytimg.com/vi/y22zmNK5x4w/sddefault.jpg)](https://www.youtube.com/watch?v=y22zmNK5x4w)
 

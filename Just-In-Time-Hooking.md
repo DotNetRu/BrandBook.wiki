@@ -8,11 +8,11 @@
 
 ## Демо
 
-[![Демо](https://avatars1.githubusercontent.com/u/22812032?s=400&v=4)](https://github.com/GeorgePlotnikov/ClrAnalyzer)
+[![Демо](https://opengraph.githubassets.com/003d63a4d7a005b44e0d484f11fffc63f93874c5a95e4cefbd7e66c6f093376d/0xGeorgii/ClrAnalyzer)](https://github.com/GeorgePlotnikov/ClrAnalyzer)
 
 ## Слайды
 
-[![Слайды](https://opengraph.githubassets.com/b9f73cc753188037de7b49fceadf12a1573e95ce7ac1b7f78e002c24a1142c5c/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/Just-In-Time-Hooking.pdf)
+[![Слайды](https://opengraph.githubassets.com/473b3e07250f36a8eef4d93c9fff009fa5a5c07866bce20b828b025f3dd63c00/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/Just-In-Time-Hooking.pdf)
 
 ## Видео
 

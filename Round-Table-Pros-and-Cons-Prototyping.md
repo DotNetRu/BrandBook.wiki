@@ -8,5 +8,5 @@
 
 ## Видео
 
-[![Видео](https://i.ytimg.com/vi/4_YxT3fO5iQ/sddefault.jpg?sqp=-oaymwEmCOADEOgC8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGGUgZChZMA8=&rs=AOn4CLCV_jZTkjsQck8WDeDzBpp3HGzGAg)](https://youtu.be/4_YxT3fO5iQ)
+https://www.youtube.com/watch?v=4_YxT3fO5iQ
 

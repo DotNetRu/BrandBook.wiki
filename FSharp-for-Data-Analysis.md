@@ -8,11 +8,11 @@
 
 ## Демо
 
-[![Демо](https://avatars2.githubusercontent.com/u/9650543?s=400&v=4)](https://github.com/0xffAA/fsharp-dataanalysis-meetupmaterials)
+[![Демо](https://opengraph.githubassets.com/e72e3823083bc4ed249cef7f62217116f2f6fbfcdf95d10b3d9328d2a977de52/oxffaa/fsharp-dataanalysis-meetupmaterials)](https://github.com/0xffAA/fsharp-dataanalysis-meetupmaterials)
 
 ## Слайды
 
-[![Слайды](https://opengraph.githubassets.com/b9f73cc753188037de7b49fceadf12a1573e95ce7ac1b7f78e002c24a1142c5c/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/FSharp-for-Data-Analysis.pdf)
+[![Слайды](https://opengraph.githubassets.com/473b3e07250f36a8eef4d93c9fff009fa5a5c07866bce20b828b025f3dd63c00/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/FSharp-for-Data-Analysis.pdf)
 
 ## Видео
 

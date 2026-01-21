@@ -12,9 +12,9 @@
 
 ## Слайды
 
-[![Слайды](https://opengraph.githubassets.com/c33ecedfe5eb9ae605596df37c2a7ed2cb1902c94a0917cb73816ecf40f31271/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/Using-AOP-in-DotNet.pdf)
+[![Слайды](https://opengraph.githubassets.com/473b3e07250f36a8eef4d93c9fff009fa5a5c07866bce20b828b025f3dd63c00/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/Using-AOP-in-DotNet.pdf)
 
 ## Видео
 
-https://www.youtube.com/watch?v=1V-Ws1moGls
+[![Видео](https://i.ytimg.com/vi/1V-Ws1moGls/sddefault.jpg)](https://www.youtube.com/watch?v=1V-Ws1moGls)
 

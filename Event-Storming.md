@@ -12,5 +12,5 @@ https://miro.com/app/board/o9J_lL6GhHk=/
 
 ## Видео
 
-https://www.youtube.com/watch?v=n2RFyLi0sgc
+[![Видео](https://i.ytimg.com/vi/n2RFyLi0sgc/sddefault.jpg)](https://www.youtube.com/watch?v=n2RFyLi0sgc)
 

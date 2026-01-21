@@ -9,11 +9,11 @@
 
 ## Демо
 
-[![Демо](https://avatars3.githubusercontent.com/u/1502943?s=400&v=4)](https://github.com/kroniak/mongodb-benchmark-samples)
+[![Демо](https://opengraph.githubassets.com/a5f44d9b67318023a0c027c2266c274dd4e34d0e8bdb90c6d719efa991470e81/kroniak/mongodb-benchmark-samples)](https://github.com/kroniak/mongodb-benchmark-samples)
 
 ## Слайды
 
-[![Слайды](https://opengraph.githubassets.com/b9f73cc753188037de7b49fceadf12a1573e95ce7ac1b7f78e002c24a1142c5c/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/Battle-SQL-vs-DocumentDB.pdf)
+[![Слайды](https://opengraph.githubassets.com/473b3e07250f36a8eef4d93c9fff009fa5a5c07866bce20b828b025f3dd63c00/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/Battle-SQL-vs-DocumentDB.pdf)
 
 ## Видео
 

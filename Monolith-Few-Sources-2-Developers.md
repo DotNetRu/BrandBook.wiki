@@ -16,11 +16,11 @@
 
 ## Демо
 
-[![Демо](https://avatars2.githubusercontent.com/u/2479892?s=400&v=4)](https://github.com/DataArt/meetup-azure-monolith-migration)
+[![Демо](https://opengraph.githubassets.com/609b223787ded3f8d2cd55d970f5f1d1415c070dd23b79b41b729675d481b333/DataArt/meetup-azure-monolith-migration)](https://github.com/DataArt/meetup-azure-monolith-migration)
 
 ## Слайды
 
-[![Слайды](https://opengraph.githubassets.com/b9f73cc753188037de7b49fceadf12a1573e95ce7ac1b7f78e002c24a1142c5c/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/Monolith-Few-Sources-2-Developers.pdf)
+[![Слайды](https://opengraph.githubassets.com/473b3e07250f36a8eef4d93c9fff009fa5a5c07866bce20b828b025f3dd63c00/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/Monolith-Few-Sources-2-Developers.pdf)
 
 ## Видео
 

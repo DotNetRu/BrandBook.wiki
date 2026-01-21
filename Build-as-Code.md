@@ -11,13 +11,13 @@
 
 ## Демо
 
-[![Демо](https://opengraph.githubassets.com/a8c6163eb5f32df6f7e93e5117e2b6e0081ff9267b99793f3c3ecf044e06117f/kulakovt/Samples)](https://github.com/kulakovt/Samples/tree/master/BuildAsCode)
+[![Демо](https://opengraph.githubassets.com/caae6e8cef0e8e774259c029e665ea9219ebe4170b9a2d71f703a27ebf3ad235/kulakovt/Samples)](https://github.com/kulakovt/Samples/tree/master/BuildAsCode)
 
 ## Слайды
 
-[![Слайды](https://opengraph.githubassets.com/d147c322f5d637aa93d749c6bb9b25aab2220fefb22689c3bf619ce07ba1764c/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/Build-as-Code.pdf)
+[![Слайды](https://opengraph.githubassets.com/473b3e07250f36a8eef4d93c9fff009fa5a5c07866bce20b828b025f3dd63c00/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/Build-as-Code.pdf)
 
 ## Видео
 
-https://www.youtube.com/watch?v=yaQsQvPwlvg
+[![Видео](https://i.ytimg.com/vi/yaQsQvPwlvg/sddefault.jpg)](https://www.youtube.com/watch?v=yaQsQvPwlvg)
 

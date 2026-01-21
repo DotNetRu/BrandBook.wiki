@@ -8,11 +8,11 @@
 
 ## Демо
 
-[![Демо](https://avatars3.githubusercontent.com/u/40487664?s=400&v=4)](https://github.com/m08pvv/MemoryModelDemos)
+[![Демо](https://opengraph.githubassets.com/ab45d0827c7b1c39dc111ab071bfde558d7f442a37fb6571ec2add257166a3c7/m08pvv/MemoryModelDemos)](https://github.com/m08pvv/MemoryModelDemos)
 
 ## Слайды
 
-[![Слайды](https://opengraph.githubassets.com/b9f73cc753188037de7b49fceadf12a1573e95ce7ac1b7f78e002c24a1142c5c/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/Memory-Model.pdf)
+[![Слайды](https://opengraph.githubassets.com/473b3e07250f36a8eef4d93c9fff009fa5a5c07866bce20b828b025f3dd63c00/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/Memory-Model.pdf)
 
 ## Видео
 

@@ -12,9 +12,9 @@
 
 ## Слайды
 
-[![Слайды](https://opengraph.githubassets.com/c33ecedfe5eb9ae605596df37c2a7ed2cb1902c94a0917cb73816ecf40f31271/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/Native-AOT-Opportunities-and-Limitations.pdf)
+[![Слайды](https://opengraph.githubassets.com/473b3e07250f36a8eef4d93c9fff009fa5a5c07866bce20b828b025f3dd63c00/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/Native-AOT-Opportunities-and-Limitations.pdf)
 
 ## Видео
 
-https://www.youtube.com/watch?v=a0QJCt2wsZA
+[![Видео](https://i.ytimg.com/vi/a0QJCt2wsZA/sddefault.jpg)](https://www.youtube.com/watch?v=a0QJCt2wsZA)
 

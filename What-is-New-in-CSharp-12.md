@@ -8,9 +8,9 @@
 
 ## Слайды
 
-[![Слайды](https://opengraph.githubassets.com/a023cd78c6adf5edfdbd8e8c097fa267b78ef3a9ba6e1f9510617ae7dc28365a/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/What-is-New-in-CSharp-12.pdf)
+[![Слайды](https://opengraph.githubassets.com/473b3e07250f36a8eef4d93c9fff009fa5a5c07866bce20b828b025f3dd63c00/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/What-is-New-in-CSharp-12.pdf)
 
 ## Видео
 
-https://www.youtube.com/watch?v=L6ItJc2Av6Q
+[![Видео](https://i.ytimg.com/vi/L6ItJc2Av6Q/sddefault.jpg)](https://www.youtube.com/watch?v=L6ItJc2Av6Q)
 

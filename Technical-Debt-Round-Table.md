@@ -13,5 +13,5 @@
 
 ## Видео
 
-https://www.youtube.com/watch?v=KidaTDKxrlQ
+[![Видео](https://i.ytimg.com/vi/KidaTDKxrlQ/sddefault.jpg)](https://www.youtube.com/watch?v=KidaTDKxrlQ)
 

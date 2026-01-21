@@ -10,9 +10,9 @@
 
 ## Слайды
 
-https://github.com/DotNetRu/AuditBlobs/blob/master/slides/Pitfalls-of-Regular-Expressions.pdf
+[![Слайды](https://opengraph.githubassets.com/473b3e07250f36a8eef4d93c9fff009fa5a5c07866bce20b828b025f3dd63c00/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/Pitfalls-of-Regular-Expressions.pdf)
 
 ## Видео
 
-https://www.youtube.com/watch?v=r1EZ_daK6Yw
+[![Видео](https://i.ytimg.com/vi/r1EZ_daK6Yw/sddefault.jpg)](https://www.youtube.com/watch?v=r1EZ_daK6Yw)
 

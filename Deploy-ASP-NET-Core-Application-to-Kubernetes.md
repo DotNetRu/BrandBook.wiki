@@ -8,11 +8,11 @@ Kubernetes - это популярная платформа для развер�
 
 ## Демо
 
-[![Демо](https://avatars2.githubusercontent.com/u/28873881?s=400&v=4)](https://github.com/ddydeveloper/ng-task-management-system/tree/k8s)
+[![Демо](https://opengraph.githubassets.com/aa87cbfff14a26f977954a329d22f6628a09b8edb86eef836ce9c6631f6ac9d9/ddydeveloper/ng-task-management-system)](https://github.com/ddydeveloper/ng-task-management-system/tree/k8s)
 
 ## Слайды
 
-[![Слайды](https://opengraph.githubassets.com/b9f73cc753188037de7b49fceadf12a1573e95ce7ac1b7f78e002c24a1142c5c/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/Deploy-ASP-NET-Core-Application-to-Kubernetes.pdf)
+[![Слайды](https://opengraph.githubassets.com/473b3e07250f36a8eef4d93c9fff009fa5a5c07866bce20b828b025f3dd63c00/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/Deploy-ASP-NET-Core-Application-to-Kubernetes.pdf)
 
 ## Видео
 

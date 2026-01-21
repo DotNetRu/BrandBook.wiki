@@ -14,9 +14,9 @@
 
 ## Слайды
 
-[![Слайды](https://opengraph.githubassets.com/b84f92fe43d38dc3e856b8116a2cfc3ce5911f417d84200915d2c16150d762fa/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/Exceptions-Among-Exceptions.pdf)
+[![Слайды](https://opengraph.githubassets.com/473b3e07250f36a8eef4d93c9fff009fa5a5c07866bce20b828b025f3dd63c00/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/Exceptions-Among-Exceptions.pdf)
 
 ## Видео
 
-https://www.youtube.com/watch?v=m7XwI0cG8Uw
+[![Видео](https://i.ytimg.com/vi/m7XwI0cG8Uw/sddefault.jpg)](https://www.youtube.com/watch?v=m7XwI0cG8Uw)
 

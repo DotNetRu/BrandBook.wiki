@@ -8,9 +8,9 @@
 
 ## Слайды
 
-[![Слайды](https://opengraph.githubassets.com/66b579fc06185d78df6bc3de7236d2f4ecee7999f28eb34c0e0e64700a3468ea/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/What-is-New-in-EF-9.pdf)
+[![Слайды](https://opengraph.githubassets.com/473b3e07250f36a8eef4d93c9fff009fa5a5c07866bce20b828b025f3dd63c00/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/What-is-New-in-EF-9.pdf)
 
 ## Видео
 
-https://www.youtube.com/watch?v=j55LF6q2qIo
+[![Видео](https://i.ytimg.com/vi/j55LF6q2qIo/sddefault.jpg)](https://www.youtube.com/watch?v=j55LF6q2qIo)
 

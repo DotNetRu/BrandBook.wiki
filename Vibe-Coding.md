@@ -8,9 +8,9 @@
 
 ## Слайды
 
-[![Слайды](https://opengraph.githubassets.com/d0f76562429665aea93048d3823ac6f64c1c71cc315a6df3c789b1fd4b67647c/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/Vibe-Coding.pdf)
+[![Слайды](https://opengraph.githubassets.com/473b3e07250f36a8eef4d93c9fff009fa5a5c07866bce20b828b025f3dd63c00/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/Vibe-Coding.pdf)
 
 ## Видео
 
-https://www.youtube.com/watch?v=uq65bK7vvYQ
+[![Видео](https://i.ytimg.com/vi/uq65bK7vvYQ/sddefault.jpg)](https://www.youtube.com/watch?v=uq65bK7vvYQ)
 

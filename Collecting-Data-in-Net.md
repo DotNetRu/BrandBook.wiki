@@ -8,11 +8,11 @@
 
 ## Демо
 
-[![Демо](https://avatars3.githubusercontent.com/u/1869103?s=400&v=4)](https://github.com/ilabutin/spbdotnet2017)
+[![Демо](https://opengraph.githubassets.com/6c182164c192253e455252dd176f26979334ca242e3838072920b91c7cc76c84/ilabutin/spbdotnet-2017-collections)](https://github.com/ilabutin/spbdotnet2017)
 
 ## Слайды
 
-[![Слайды](https://opengraph.githubassets.com/b9f73cc753188037de7b49fceadf12a1573e95ce7ac1b7f78e002c24a1142c5c/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/Collecting-Data-in-Net.pdf)
+[![Слайды](https://opengraph.githubassets.com/473b3e07250f36a8eef4d93c9fff009fa5a5c07866bce20b828b025f3dd63c00/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/Collecting-Data-in-Net.pdf)
 
 ## Видео
 

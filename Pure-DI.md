@@ -8,13 +8,13 @@
 
 ## Демо
 
-[![Демо](https://opengraph.githubassets.com/5e16c6db5980b467e0deb533811b0093f4a7231ebd2ce5c41ac7162186dff288/DevTeam/Pure.DI)](https://github.com/DevTeam/Pure.DI)
+[![Демо](https://repository-images.githubusercontent.com/352249848/47338e8c-ddf8-41b0-88c8-595d9d68498c)](https://github.com/DevTeam/Pure.DI)
 
 ## Слайды
 
-[![Слайды](https://opengraph.githubassets.com/d147c322f5d637aa93d749c6bb9b25aab2220fefb22689c3bf619ce07ba1764c/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/Pure-DI.pdf)
+[![Слайды](https://opengraph.githubassets.com/473b3e07250f36a8eef4d93c9fff009fa5a5c07866bce20b828b025f3dd63c00/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/Pure-DI.pdf)
 
 ## Видео
 
-https://www.youtube.com/watch?v=mr9zmZhboNM
+[![Видео](https://i.ytimg.com/vi/mr9zmZhboNM/sddefault.jpg)](https://www.youtube.com/watch?v=mr9zmZhboNM)
 

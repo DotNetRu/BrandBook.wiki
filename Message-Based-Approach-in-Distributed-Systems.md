@@ -8,13 +8,13 @@
 
 ## Демо
 
-[![Демо](https://opengraph.githubassets.com/898cb96a97c6cc333485128e42ada86f3d5a349236a1f592c544b1b35b1238f5/ddydeveloper/distributed-system-messaging)](https://github.com/ddydeveloper/distributed-system-messaging)
+[![Демо](https://opengraph.githubassets.com/abe77a227fa39b3788dd0d45af77baf6f429b374259c903cd6d723b7060acd3c/ddydeveloper/distributed-system-messaging)](https://github.com/ddydeveloper/distributed-system-messaging)
 
 ## Слайды
 
-[![Слайды](https://opengraph.githubassets.com/b84f92fe43d38dc3e856b8116a2cfc3ce5911f417d84200915d2c16150d762fa/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/Message-Based-Approach-in-Distributed-Systems.pdf)
+[![Слайды](https://opengraph.githubassets.com/473b3e07250f36a8eef4d93c9fff009fa5a5c07866bce20b828b025f3dd63c00/DotNetRu/AuditBlobs)](https://github.com/DotNetRu/AuditBlobs/blob/master/slides/Message-Based-Approach-in-Distributed-Systems.pdf)
 
 ## Видео
 
-https://www.youtube.com/watch?v=-izdfoIznL4
+[![Видео](https://i.ytimg.com/vi/-izdfoIznL4/sddefault.jpg)](https://www.youtube.com/watch?v=-izdfoIznL4)
 
