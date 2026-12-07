@@ -5,6 +5,7 @@
 Работает в компании [МКБ](https://mkb.ru/)
 
 Макар интересуется темами banking, e-commerce, gamedev. На данный момент он работает в банке МКБ в роли тимлида.
+
 ## Контакты
 
 - GitHub: https://github.com/spbsmile

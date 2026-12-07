@@ -5,6 +5,7 @@
 Работает в компании [Xamarin (Microsoft)](https://www.xamarin.com/)
 
 Разработчик в компании Xamarin/Microsoft. Специализируется на разработке под Android и Windows. Имеет большой опыт от разработки корпоративных приложений, включая back-end, до геймдева на различных платформах.
+
 ## Контакты
 
 - Twitter: https://twitter.com/EgorBo

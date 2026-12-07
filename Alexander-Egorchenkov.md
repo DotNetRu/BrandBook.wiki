@@ -5,6 +5,7 @@
 Работает в компании [AliExpress Russia](https://aliexpress.ru/)
 
 У Александра более 5 лет опыта разработки коммерческих приложений на платформе .NET. Он работает backend разработчиком.
+
 ## Контакты
 
 - Контакты: https://www.linkedin.com/in/lifefreedom11

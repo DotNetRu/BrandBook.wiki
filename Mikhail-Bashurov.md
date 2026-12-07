@@ -5,6 +5,7 @@
 Работает в компании [EPAM](https://www.epam-group.ru/)
 
 Full stack разработчик на.NET и JS. Сейчас работает в EPAM. Получает удовольствие от красивого UI и зелёных тестов. Не чурается DBA и DevOps’а. Любит ASP.NET, React, Redux, Docker и PowerShell.
+
 ## Контакты
 
 - Twitter: https://twitter.com/SaitoNakamura

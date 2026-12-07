@@ -5,6 +5,7 @@
 Работает в компании [GridGain](http://www.gridgain.com/)
 
 Заведует .NET функционалом в Apache Ignite и GridGain. Сделал LINQ провайдер для кэша, async/await и поддержку generics для кластерных вычислений, распределённые сервисы, и другие штуки.
+
 ## Контакты
 
 - Блог: https://ptupitsyn.github.io/

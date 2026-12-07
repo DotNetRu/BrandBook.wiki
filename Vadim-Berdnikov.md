@@ -3,6 +3,7 @@
 [![Photo](./Vadim-Berdnikov/Vadim-Berdnikov-small.jpg)](./Vadim-Berdnikov/Vadim-Berdnikov.jpg)
 
 Студент и бэкенд-разработчик, но больше студент
+
 ## Контакты
 
 - GitHub: https://github.com/prtsie

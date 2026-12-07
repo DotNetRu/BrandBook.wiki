@@ -5,6 +5,7 @@
 Работает в компании [Microsoft Corporation](https://www.microsoft.com/)
 
 Senior Director, Partner App Experiences
+
 ## Контакты
 
 - Twitter: https://twitter.com/gisardo

@@ -5,6 +5,7 @@
 Работает в компании [IntelliEgg](http://intelliegg.com/)
 
 Организатор встреч SpbDotNet Community. Ранее занимался разработкой анализатора кода в Positive Technologies, работал Team Lead'ом в Acronis, Luxoft и Cezurity. Профессиональные интересы: статический и динамический анализ кода, информационная безопасность, автоматизация отладки кода, исследование внутреннего устройства .NET CLR.
+
 ## Контакты
 
 - Twitter: https://twitter.com/yu5k3

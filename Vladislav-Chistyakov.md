@@ -3,6 +3,7 @@
 [![Photo](./Vladislav-Chistyakov/Vladislav-Chistyakov-small.jpg)](./Vladislav-Chistyakov/Vladislav-Chistyakov.jpg)
 
 Влад Чистяков, больше известный в сети под ником VladD2 является одним из основателей сайта для программистов http://rsdn.org. В 2002-2004 году работал над проектом R# - метапрограммирование для C#. В 2006 примкнул к группе разработчиков гибридного языка программирования - Nemerle.
+
 ## Контакты
 
 - Блог: https://rsdn.org/account/info/73

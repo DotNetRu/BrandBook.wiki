@@ -5,6 +5,7 @@
 Работает в компании [Рекон Групп](https://www.returnpro.com)
 
 .NET backend разработчик и энтузиаст Web3
+
 ## Контакты
 
 - GitHub: https://github.com/sidiropulo

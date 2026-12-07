@@ -5,6 +5,7 @@
 Работает в компании [Arcadia](https://www.arcadia.spb.ru/)
 
 В Аркадии с 2006 года, руководитель проекта, Technical Product Owner. Основной опыт в области управления конфигурацией и разработки ПО под Windows.
+
 ## Контакты
 
 - Блог: http://www.tech-news.ru/

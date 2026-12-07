@@ -5,6 +5,7 @@
 Работает в компании [SolarLab](https://solarlab.ru)
 
 Работает в компании SolarLab
+
 ## Доклады
 
 - [Взаимодействие сервисов: независимые данные и event-driven архитектура](Microservices-Interaction) (29 августа 2025 г.)

@@ -3,6 +3,7 @@
 [![Photo](./Sergey-Ogorodnikov/Sergey-Ogorodnikov-small.jpg)](./Sergey-Ogorodnikov/Sergey-Ogorodnikov.jpg)
 
 Старший .NET разработчик с опытом от русских банков до американского фриланса.
+
 ## Контакты
 
 - GitHub: https://github.com/sergeyo

@@ -5,6 +5,7 @@
 Работает в компании [Ozon Tech](https://tech.ozon.ru/)
 
 Выпускник ИТМО, ФИТИП, пишет на C# с 2014 года.
+
 ## Контакты
 
 - Контакты: https://www.linkedin.com/in/sergey-kuzmin-05839b244/

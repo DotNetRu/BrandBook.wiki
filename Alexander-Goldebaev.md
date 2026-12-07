@@ -5,6 +5,7 @@
 Работает в компании [Золотое Яблоко](https://goldapple.ru)
 
 Бэкенд-разработчик на C#/.NET. Студент ИТМО, направление «Компьютерные технологии». Ведёт Telegram-канал Type-Safe Thoughts. Ментор на GetMentor и Solvery.
+
 ## Контакты
 
 - GitHub: https://github.com/Alexanderbtw

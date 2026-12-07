@@ -5,6 +5,7 @@
 Работает в компании [Arcadia](https://www.softwarecountry.com/)
 
 С 2000 года в разработке ПО; делал сетевые протоколы на C, десктопные приложения на C++ и C#, backend на C#, базы на SQL, frontend на Angular и TypeScript. В последнее время занимается BI и увлекается data science
+
 ## Контакты
 
 - Контакты: https://www.linkedin.com/in/slavickk/

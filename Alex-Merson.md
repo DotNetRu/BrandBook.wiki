@@ -5,6 +5,7 @@
 Работает в компании [Intermedia](https://www.intermedia.net/)
 
 Software Developer, Architect, PhD. Любит красивую архитектуру и увлекательный код. С интересом поглядывает в сторону функционального программирования.
+
 ## Контакты
 
 - Контакты: https://www.linkedin.com/in/alexey-merson

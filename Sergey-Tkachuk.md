@@ -5,6 +5,7 @@
 Работает в компании [Veeam](https://www.veeam.com/)
 
 SQL-разработчик, более 10 лет опыта, читает курсы по SQL Server.
+
 ## Контакты
 
 - Контакты: https://www.linkedin.com/in/sergei-tkachuk-7055a1177/

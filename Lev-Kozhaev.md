@@ -5,6 +5,7 @@
 Работает в компании [Paragon Software Group](https://www.paragon-software.com)
 
 Старший инженер-программист в Paragon Software Group.
+
 ## Контакты
 
 - GitHub: https://github.com/Sfinks7s1

@@ -5,6 +5,7 @@
 Работает в компании [SKAI](https://skai.online/)
 
 .NET-разработчик, специалист по разработке Web API, микросервисной архитектуре и HighLoad
+
 ## Контакты
 
 - Контакты: https://www.linkedin.com/in/andrei-porozhniakov/

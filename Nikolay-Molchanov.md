@@ -3,6 +3,7 @@
 [![Photo](./Nikolay-Molchanov/Nikolay-Molchanov-small.jpg)](./Nikolay-Molchanov/Nikolay-Molchanov.jpg)
 
 Руководитель центра компетенции .NET в Альфа-Банке
+
 ## Контакты
 
 - GitHub: https://github.com/kroniak

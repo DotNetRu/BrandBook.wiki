@@ -5,6 +5,7 @@
 Работает в компании [Veeam Software](https://www.veeam.com/ru/)
 
 Кирилл работает в Veeam Software 5 лет. За это время успел поработать с различными REST API платформами, начиная от WCF REST API, заканчивая .NET 5.
+
 ## Контакты
 
 - Хабрахабр: https://habr.com/ru/users/likhtarovich/

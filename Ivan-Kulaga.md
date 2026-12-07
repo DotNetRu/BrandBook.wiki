@@ -3,6 +3,7 @@
 [![Photo](./Ivan-Kulaga/Ivan-Kulaga-small.jpg)](./Ivan-Kulaga/Ivan-Kulaga.jpg)
 
 Team lead, Senior .NET/Azure Developer
+
 ## Контакты
 
 - Контакты: https://www.linkedin.com/in/ivan-kulaha

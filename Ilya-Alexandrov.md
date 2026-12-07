@@ -5,6 +5,7 @@
 Работает в компании [СоларЛаб](https://solarlab.ru/)
 
 Middle специалист по .NET
+
 ## Контакты
 
 - Блог: https://t.me/ilyaaalx

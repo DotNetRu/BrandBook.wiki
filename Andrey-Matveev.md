@@ -5,6 +5,7 @@
 Работает в компании [Тинькофф](https://www.tinkoff.ru/)
 
 7 лет в коммерческой разработке, не ограничивается только .NET, писал на java, php, javascript, python, c, elixir. Fullstack разработчик – от backend’а до web или мобильного приложения. Любит NoSQL базы данных.
+
 ## Контакты
 
 - Контакты: https://www.facebook.com/belendargot

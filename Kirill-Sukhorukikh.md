@@ -5,6 +5,7 @@
 Работает в компании [Softlight](https://career.habr.com/companies/softlight)
 
 Опыт работы: 9 лет, Должность: Senior fullstack-developer React/.NET
+
 ## Контакты
 
 - Контакты: https://www.linkedin.com/in/kirill-sukhorukikh-226b3a191

@@ -5,6 +5,7 @@
 Работает в компании [Cognitive Technologies](https://www.cognitive.ru/)
 
 .NET разработчик в Cognitive Technologies, активист MskDotNet
+
 ## Контакты
 
 - Контакты: https://vk.com/talrandel

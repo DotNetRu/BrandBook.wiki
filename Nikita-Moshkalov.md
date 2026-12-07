@@ -5,6 +5,7 @@
 Работает в компании [АО "Айко"](https://iiko.ru/)
 
 Разработчик АО "Айко", преподаватель, Mobile Broadcast Expert
+
 ## Контакты
 
 - Контакты: https://vk.com/cltanuki

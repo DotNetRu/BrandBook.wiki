@@ -5,6 +5,7 @@
 Работает в компании [NP4 GmbH](https://www.np4.net/)
 
 Senior Software Developer. Опыт разработки на C# более 15 лет. Занимается бэк-эндом, консольными и десктопными приложениями. Работал в Nero над проектом Nero Burning Rom и в Tuneup Utilities над системными утилитами для Windows.
+
 ## Контакты
 
 - Контакты: https://www.linkedin.com/in/yury-malich-936861102/

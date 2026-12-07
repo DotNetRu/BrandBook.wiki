@@ -5,6 +5,7 @@
 Работает в компании [EPAM](http://www.epam.com/)
 
 Lead Software Engineer в компании EPAM, где разрабатывает облачную платформу для рынка частных инвестиций (private capital market). В свободное от AWS, Docker и остального кровавого энтерпрайза время занимается обучением студентов.
+
 ## Контакты
 
 - Блог: https://devandfun.blogspot.com/

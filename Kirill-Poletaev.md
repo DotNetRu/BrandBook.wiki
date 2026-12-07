@@ -5,6 +5,7 @@
 Работает в компании [Главпункт](https://glavpunkt.ru/)
 
 DevOps в душе, Full Stack на практике, автор методологии Shawerma Driven Development, адепт Abandonware и Downgrade движения.
+
 ## Контакты
 
 - Twitter: https://twitter.com/mrdeadtoast

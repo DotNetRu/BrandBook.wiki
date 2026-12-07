@@ -5,6 +5,7 @@
 Работает в компании [Directum](https://www.directum.ru/)
 
 Елена Щелкунова — full-stack разработчик (C# / Typescript (React)) со стажем с 2010 г.
+
 ## Доклады
 
 - [Современный фреймворк для тестирования: TUnit](TUnit-Modern-Testing-Framework) (29 января 2026 г.)

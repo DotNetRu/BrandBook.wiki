@@ -5,6 +5,7 @@
 Работает в компании [ABBYY](https://www.abbyy.com/)
 
  Senior .NET разработчик в компании ABBYY в команде Common Cloud, вне работы является активистом MskDotNet community. В сферу профессиональных интересов входит разработка распределенных cloud-native веб-сервисов и всё с этим связанное.
+
 ## Контакты
 
 - Контакты: https://www.facebook.com/tezjarl

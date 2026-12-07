@@ -5,6 +5,7 @@
 Работает в компании [OpenIDE](https://openide.ru/)
 
 CEO в компании OpenIDE
+
 ## Контакты
 
 - GitHub: https://github.com/revenant20

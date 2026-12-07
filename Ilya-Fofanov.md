@@ -3,6 +3,7 @@
 [![Photo](./Ilya-Fofanov/Ilya-Fofanov-small.jpg)](./Ilya-Fofanov/Ilya-Fofanov.jpg)
 
 Илья начал карьеру программиста, когда был студентом, — с участия в конкурсе Microsoft Imagine Cup. Работает с платформой .NET Framework с 2003 года. Занимается разработкой программного обеспечения более 7 лет. Специализируется на разработке десктопных приложений под Windows на Windows Presentation Foundation. Отвечал за разработку программного обеспечения для автоматов по продаже билетов на пригородные электропоезда. Сертифицированный специалист по Windows Presentation Foundation и Windows Communication Foundation.
+
 ## Контакты
 
 - Блог: http://www.engineerspock.com/

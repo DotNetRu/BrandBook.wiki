@@ -5,6 +5,7 @@
 Работает в компании [ViaCode](https://viacode.com/)
 
 Христианин. Любит думать. Меняет мир.
+
 ## Контакты
 
 - Блог: https://georgeplotnikov.github.io/

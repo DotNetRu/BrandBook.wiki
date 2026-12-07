@@ -5,6 +5,7 @@
 Работает в компании [Dodo Brands](https://dodois.com/)
 
 Chief Architect (Dodo Brands). Работает в Dodo Pizza 6 лет. Долгое время занимался инфраструктурой и новыми технологиями. Теперь развивает архитектуру.
+
 ## Контакты
 
 - Контакты: https://t.me/spacentropy

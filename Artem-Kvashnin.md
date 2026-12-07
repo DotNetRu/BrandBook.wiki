@@ -3,6 +3,7 @@
 [![Photo](./Artem-Kvashnin/Artem-Kvashnin-small.jpg)](./Artem-Kvashnin/Artem-Kvashnin.jpg)
 
 Senior Software Developer. Пишет на C# со школы, работал над проектами для таких крупных заказчиков как JTI и Nestle.
+
 ## Контакты
 
 - Хабрахабр: https://habr.com/ru/users/1kvin

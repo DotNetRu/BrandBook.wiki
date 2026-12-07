@@ -5,6 +5,7 @@
 Работает в компании [Proffsmagasinet](https://www.proffsmagasinet.se/)
 
 Начинал как C# разработчик, но перешёл на светлую сторону силы
+
 ## Контакты
 
 - Twitter: https://twitter.com/atsapura

@@ -5,6 +5,7 @@
 Работает в компании [Positive Technologies](http://www.ptsecurity.ru/)
 
 Team Lead и Security Researcher в компании Positive Technologies. Принимает непосредственное участие в разработке анализатора защищенности приложений Application Inspector. Является участником и администратором проекта RSDN.
+
 ## Контакты
 
 - Twitter: https://twitter.com/kochetkov_v

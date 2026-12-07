@@ -5,6 +5,7 @@
 Работает в компании [CUSTIS](http://www.custis.ru/)
 
 .NET разработчик в CUSTIS. Организатор .NET сообщества в Москве.
+
 ## Контакты
 
 - Twitter: https://twitter.com/YuliaFast

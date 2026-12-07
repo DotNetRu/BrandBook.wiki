@@ -5,6 +5,7 @@
 Работает в компании [Softlight](https://softlightllc.com)
 
 .NET разработчик
+
 ## Доклады
 
 - [69 оттенков prompt-а](Sixty-Nine-Shades-of-Prompt) (18 февраля 2026 г.)

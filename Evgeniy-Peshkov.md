@@ -7,6 +7,7 @@
 Спикер DotNext, DUMP, CodeFest, .NET Summit.
 
 Интересуется lock-free алгоритмами и структурами данных, внутренним устройством .NET и операционных систем.
+
 ## Контакты
 
 - Блог: https://t.me/epeshkblog/

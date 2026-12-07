@@ -5,6 +5,7 @@
 Работает в компании [Luxoft](https://www.luxoft.ru/)
 
 Занимается разработкой ПО на платформе .Net/C#. Сейчас в компании Luxoft, Boeing Account.
+
 ## Доклады
 
 - [Обзор Xamarin Forms](Overview-Xamarin-Forms) (10 октября 2019 г.)
