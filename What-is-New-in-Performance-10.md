@@ -10,3 +10,11 @@
 
 Доклад представил [Ренат Тазиев](Renat-Taziev) в рамках [Запуск .NET 10](SpbDotNet-115).
 
+## Слайды
+
+https://github.com/DotNetRu/AuditBlobs/blob/master/slides/What-is-New-in-Performance-10.pdf
+
+## Видео
+
+https://www.youtube.com/watch?v=NJY7ZynzTCg
+

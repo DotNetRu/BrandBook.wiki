@@ -8,13 +8,18 @@ DotNext — крупнейшая в России конференция, пос�
 
 ## Встречи
 
+- [Встреча SpbDotNet №120 (20 августа 2026 г.)](SpbDotNet-120)
+- [Встреча SpbDotNet №119 (27 мая 2026 г.)](SpbDotNet-119)
+- [Встреча SpbDotNet №118 (16 апреля 2026 г.)](SpbDotNet-118)
+- [Встреча SpbDotNet №117 (26 марта 2026 г.)](SpbDotNet-117)
+- [Встреча SpbDotNet №116 (26 февраля 2026 г.)](SpbDotNet-116)
 - [Запуск .NET 10 (29 января 2026 г.)](SpbDotNet-115)
 - [Встреча SpbDotNet №114 (11 декабря 2025 г.)](SpbDotNet-114)
 - [Встреча SpbDotNet №113 (25 ноября 2025 г.)](SpbDotNet-113)
 - [Встреча SpbDotNet №112 (13 ноября 2025 г.)](SpbDotNet-112)
 - [Встреча SpbDotNet №111 (16 сентября 2025 г.)](SpbDotNet-111)
-- [Встреча SpbDotNet №110 (29 мая 2025 г.)](SpbDotNet-110)
 - [Встреча SevDotNet №1 (29 мая 2025 г.)](SevDotNet-1)
+- [Встреча SpbDotNet №110 (29 мая 2025 г.)](SpbDotNet-110)
 - [Встреча SpbDotNet №109 (18 апреля 2025 г.)](SpbDotNet-109)
 - [Запуск .NET 9 (13 февраля 2025 г.)](SpbDotNet-106)
 - [Встреча SpbDotNet №105 (23 января 2025 г.)](SpbDotNet-105)

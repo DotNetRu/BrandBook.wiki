@@ -8,6 +8,8 @@ https://tech.kontur.ru
 
 ## Встречи
 
+- [Встреча SpbDotNet №121 (22 октября 2026 г.)](SpbDotNet-121)
+- [Встреча SpbDotNet №117 (26 марта 2026 г.)](SpbDotNet-117)
 - [Встреча SpbDotNet №111 (16 сентября 2025 г.)](SpbDotNet-111)
 - [Встреча SpbDotNet №109 (18 апреля 2025 г.)](SpbDotNet-109)
 - [Launch of .NET 6 (27 января 2022 г.)](SpbDotNet-80)

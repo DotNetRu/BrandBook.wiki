@@ -6,3 +6,11 @@
 
 Доклад представил [Дмитрий Мамченко](Dmitry-Mamchenko) в рамках [Запуск .NET 10](SpbDotNet-115).
 
+## Слайды
+
+https://github.com/DotNetRu/AuditBlobs/blob/master/slides/What-is-New-in-STJ-10.pdf
+
+## Видео
+
+https://www.youtube.com/watch?v=zXQlwuqLlXg
+

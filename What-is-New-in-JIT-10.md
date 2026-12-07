@@ -6,3 +6,11 @@
 
 Доклад представил [Дмитрий Егоров](Dmitry-Egorov) в рамках [Запуск .NET 10](SpbDotNet-115).
 
+## Слайды
+
+https://github.com/DotNetRu/AuditBlobs/blob/master/slides/What-is-New-in-JIT-10.pdf
+
+## Видео
+
+https://www.youtube.com/watch?v=jKA1_ii81Ss
+

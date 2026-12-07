@@ -1,7 +1,15 @@
-﻿Встреч: 115, Докладчиков: 166, Докладов: 276, Друзей: 32, Мест: 36
+﻿Встреч: 123, Докладчиков: 173, Докладов: 291, Друзей: 32, Мест: 39
 
 ## Встречи
 
+- [Встреча SpbDotNet №123 (10 декабря 2026 г.)](SpbDotNet-123): _[Светлана Мелешкина](Svetlana-Meleshkina)_, _[Андрей Порожняков](Andrey-Porozhnyakov)_
+- [Встреча SpbDotNet №122 (23 ноября 2026 г.)](SpbDotNet-122): _[Руслан Сафин](Ruslan-Safin)_, _[Александр Гольдебаев](Alexander-Goldebaev)_
+- [Встреча SpbDotNet №121 (22 октября 2026 г.)](SpbDotNet-121): _[Анатолий Кулаков](Anatoly-Kulakov)_, _[Иван Сорокин](Ivan-Sorokin)_, _[Фёдор Сазонов](Fyodor-Sazonov)_, _[Олег Чирухин](Oleg-Chirukhin)_
+- [Встреча SpbDotNet №120 (20 августа 2026 г.)](SpbDotNet-120): _[Павел Федотовский](Pavel-Fedotovsky)_, _[Дмитрий Иванов](Dmitry-Ivanov)_
+- [Встреча SpbDotNet №119 (27 мая 2026 г.)](SpbDotNet-119): _[Александр Илларионов](Alexander-Illarionov)_, _[Светлана Мелешкина](Svetlana-Meleshkina)_
+- [Встреча SpbDotNet №118 (16 апреля 2026 г.)](SpbDotNet-118): _[Николай Савенко](Nikolay-Savenko)_, _[Дмитрий Егоров](Dmitry-Egorov)_
+- [Встреча SpbDotNet №117 (26 марта 2026 г.)](SpbDotNet-117): _[Александр Гольдебаев](Alexander-Goldebaev)_, _[Дмитрий Гордеев](Dmitry-Gordeev)_
+- [Встреча SpbDotNet №116 (26 февраля 2026 г.)](SpbDotNet-116): _[Георгий Круглов](Georgy-Kruglov)_, _[Юрий Малич](Yuri-Malich)_
 - [Запуск .NET 10 (29 января 2026 г.)](SpbDotNet-115): _[Руслан Каменский](Ruslan-Kaminsky)_, _[Макар Забиякин](Makar-Zabiyakin)_, _[Елена Щелкунова](Elena-Shchelkunova)_, _[Дмитрий Корзанов](Dmitry-Korzanov)_, _[Сергей Петров](Sergey-Petrov)_, _[Дмитрий Мамченко](Dmitry-Mamchenko)_, _[Руслан Новрузов](Ruslan-Novruzov)_, _[Дмитрий Егоров](Dmitry-Egorov)_, _[Антон Воронцов](Anton-Vorontsov)_, _[Ренат Тазиев](Renat-Taziev)_, _[Лев Кожаев](Lev-Kozhaev)_, _[Вадим Бердников](Vadim-Berdnikov)_, _[Николай Кочубеев](Nikolay-Kochubeev)_, _[Георгий Гуцол](George-Gutsol)_
 - [Встреча SpbDotNet №114 (11 декабря 2025 г.)](SpbDotNet-114): _[Георгий Тормозов](Georgy-Tormozov)_, _[Дмитрий Нестерук](Dmitri-Nesteruk)_
 - [Встреча SpbDotNet №113 (25 ноября 2025 г.)](SpbDotNet-113): _[Дмитрий Егоров](Dmitry-Egorov)_, _[Руслан Каменский](Ruslan-Kaminsky)_
@@ -125,29 +133,29 @@
 [![IT Global Meetup](./Friends/ITGM-small.png)](./ITGM)
 [![Arcadia](./Friends/Arcadia-small.png)](./Arcadia)
 [![Veeam Software](./Friends/Veeam-small.png)](./Veeam)
-[![Intermedia](./Friends/Intermedia-small.png)](./Intermedia)
 [![Контур](./Friends/Kontur-small.png)](./Kontur)
+[![Intermedia](./Friends/Intermedia-small.png)](./Intermedia)
 [![Nexign](./Friends/Nexign-small.png)](./Nexign)
-[![EPAM](./Friends/EPAM-small.png)](./EPAM)
 [![ИТМО](./Friends/ITMO-small.png)](./ITMO)
+[![EPAM](./Friends/EPAM-small.png)](./EPAM)
 [![ATI.SU](./Friends/AtiSu-small.png)](./AtiSu)
+[![Altenar](./Friends/Altenar-small.png)](./Altenar)
+[![Т-Банк](./Friends/Tinkoff-small.png)](./Tinkoff)
 [![Luxoft](./Friends/Luxoft-small.png)](./Luxoft)
-[![DataArt](./Friends/DataArt-small.png)](./DataArt)
-[![T-Systems](./Friends/T-Systems-small.png)](./T-Systems)
 [![Sprintbox](./Friends/Sprintbox-small.png)](./Sprintbox)
 [![Selectel](./Friends/Selectel-small.png)](./Selectel)
-[![Тинькофф](./Friends/Tinkoff-small.png)](./Tinkoff)
-[![Altenar](./Friends/Altenar-small.png)](./Altenar)
+[![DataArt](./Friends/DataArt-small.png)](./DataArt)
+[![T-Systems](./Friends/T-Systems-small.png)](./T-Systems)
 [![Яндекс](./Friends/Yandex-small.png)](./Yandex)
-[![Ozon Tech](./Friends/Ozon-small.png)](./Ozon)
-[![Монополия](./Friends/Monopoly-small.png)](./Monopoly)
 [![Microsoft Corporation](./Friends/Microsoft-small.png)](./Microsoft)
+[![Монополия](./Friends/Monopoly-small.png)](./Monopoly)
+[![Ozon Tech](./Friends/Ozon-small.png)](./Ozon)
 [![IT-Бар «Failover Bar»](./Friends/FailoverBar-small.png)](./FailoverBar)
 [![SEMrush](./Friends/SEMrush-small.png)](./SEMrush)
 [![EMC](./Friends/EMC-small.png)](./EMC)
 [![Gazprom Marketing & Trading Ltd (Gazprom Germania Group)](./Friends/GazpromMt-small.png)](./GazpromMt)
-[![Крок](./Friends/Croc-small.png)](./Croc)
 [![PVS-Studio](./Friends/Pvs-small.png)](./Pvs)
+[![Крок](./Friends/Croc-small.png)](./Croc)
 [![2ГИС](./Friends/DoubleGis-small.png)](./DoubleGis)
 [![АО «Альфа-Банк»](./Friends/AlfaBank-small.png)](./AlfaBank)
 [![Бар «Union»](./Friends/UnionBar-small.png)](./UnionBar)

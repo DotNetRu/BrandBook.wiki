@@ -8,6 +8,7 @@ https://ya.ru/
 
 ## Встречи
 
+- [Встреча SpbDotNet №120 (20 августа 2026 г.)](SpbDotNet-120)
 - [Встреча SpbDotNet №107 (27 марта 2025 г.)](SpbDotNet-107)
 - [Встреча SpbDotNet №92 (21 ноября 2023 г.)](SpbDotNet-92)
 - [Встреча MskDotNet №18 (28 февраля 2018 г.)](MskDotNet-18)

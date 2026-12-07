@@ -8,6 +8,8 @@ https://itmo.ru/
 
 ## Встречи
 
+- [Встреча SpbDotNet №123 (10 декабря 2026 г.)](SpbDotNet-123)
+- [Встреча SpbDotNet №116 (26 февраля 2026 г.)](SpbDotNet-116)
 - [Встреча SpbDotNet №113 (25 ноября 2025 г.)](SpbDotNet-113)
 - [Встреча SpbDotNet №104 (5 декабря 2024 г.)](SpbDotNet-104)
 - [Встреча SpbDotNet №101 (4 октября 2024 г.)](SpbDotNet-101)

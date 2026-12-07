@@ -14,5 +14,6 @@ TeamLead, .NET Developer (MCSD). В промышленной разработк�
 
 ## Доклады
 
+- [DotNext 2025: Оффлайн-нетворкинг, кофе и код](DotNext-Offline-Networking) (18 февраля 2026 г.)
 - [EF Core для работы с MongoDB: Стоит ли использовать MongoDBProvider?](EF-Core-for-MongoDB) (29 августа 2025 г.)
 - [Что нового в EF Core 9, а также работа с NoSQL (MongoDB Provider)](What-is-New-in-EF-9) (13 февраля 2025 г.)

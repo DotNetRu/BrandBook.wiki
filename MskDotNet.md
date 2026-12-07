@@ -66,7 +66,7 @@
 [![Odin (Ingram Micro)](./Friends/Odin-small.png)](./Odin)
 [![Microsoft Corporation](./Friends/Microsoft-small.png)](./Microsoft)
 [![Ozon Tech](./Friends/Ozon-small.png)](./Ozon)
-[![Тинькофф](./Friends/Tinkoff-small.png)](./Tinkoff)
+[![Т-Банк](./Friends/Tinkoff-small.png)](./Tinkoff)
 [![Яндекс](./Friends/Yandex-small.png)](./Yandex)
 [![Rambler&Co](./Friends/Rambler-small.png)](./Rambler)
 [![Deutsche Bank](./Friends/DeutscheBank-small.png)](./DeutscheBank)
